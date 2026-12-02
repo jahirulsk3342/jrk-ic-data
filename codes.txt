@@ -1,0 +1,2706 @@
+KLM8G1GETF-B041 | Samsung | eMMC 5.1 | 8 | -- | BGA-153 | Verified
+KLMAG1JETD-B041 | Samsung | eMMC 5.1 | 16 | -- | BGA-153 | Verified
+KLMBG2JETD-B041 | Samsung | eMMC 5.1 | 32 | -- | BGA-153 | Verified
+KLMCG4JETD-B041 | Samsung | eMMC 5.1 | 64 | -- | BGA-153 | Verified
+KLMDG8JETD-B041 | Samsung | eMMC 5.1 | 128 | -- | BGA-153 | Verified
+KLMEG8UERM-B041 | Samsung | eMMC 5.1 | 256 | -- | BGA-153 | Verified
+KLM8G1GEND-B031 | Samsung | eMMC 5.0 | 8 | -- | BGA-153 | Verified
+KLMAG1GEND-B031 | Samsung | eMMC 5.0 | 16 | -- | BGA-153 | Verified
+KLMBG2GEND-B031 | Samsung | eMMC 5.0 | 32 | -- | BGA-153 | Verified
+KLMCG4GEND-B031 | Samsung | eMMC 5.0 | 64 | -- | BGA-153 | Verified
+KLUBG2JETZ-B0B1 | Samsung | UFS 2.1 | 32 | -- | BGA-95 | Verified
+KLUCG4J1EB-B0B1 | Samsung | UFS 2.1 | 64 | -- | BGA-95 | Verified
+KLUDG8J1EB-B0B1 | Samsung | UFS 2.1 | 128 | -- | BGA-95 | Verified
+KLUEG8U1EB-B0B1 | Samsung | UFS 2.1 | 256 | -- | BGA-95 | Verified
+KLUCG4UHDB-C2D1 | Samsung | UFS 3.1 | 64 | -- | BGA-95 | Verified
+KLUDG8UHDB-C2D1 | Samsung | UFS 3.1 | 128 | -- | BGA-95 | Verified
+KLUEG8UHDB-C2D1 | Samsung | UFS 3.1 | 256 | -- | BGA-95 | Verified
+KLUFG8UHDB-C2D1 | Samsung | UFS 3.1 | 512 | -- | BGA-95 | Verified
+KLUDG4UHDC-B0VP | Samsung | UFS 3.1 | 128 | -- | BGA-95 | Verified
+KLUCG2U1EB-B0B1 | Samsung | UFS 2.2 | 64 | -- | BGA-95 | Verified
+KM2V7001CM-B706 | Samsung | uMCP (UFS 2.1 + LPDDR4X) | 128 | 6 | BGA-254 | Verified
+KM5H70010M | Samsung | uMCP (UFS + LPDDR4X) | 64 | 3 | BGA-254 | Verified
+KM2B8001CM-BB01 | Samsung | uMCP (UFS 2.1 + LPDDR4X) | 256 | 6 | BGA-254 | Verified
+KMDD60018M-B320 | Samsung | eMCP (eMMC 5.1 + LPDDR4X) | 32 | 3 | 254FBGA | Verified
+KM5V7001DM-B706 | Samsung | uMCP (UFS 2.2 + LPDDR4X) | 128 | 6 | BGA-254 | Verified
+KM8V8001JM-B813 | Samsung | uMCP (UFS 2.1 + LPDDR4X) | 128 | 8 | BGA-254 | Verified
+KMDH6001DA-B422 | Samsung | eMCP (eMMC + LPDDR3) | 64 | 4 | BGA-221 | Verified
+KMDP6001DA-B425 | Samsung | eMCP | 64 | 4 | 254FBGA | Verified
+KMFE10012M-B214 | Samsung | eMCP | 16 | 1 | 221FBGA | Verified
+K3UH6H60AM-EGCL | Samsung | LPDDR4X RAM | -- | 6 | BGA-200 | Verified
+K3UH7H70MM-EGCL | Samsung | LPDDR4X RAM | -- | 8 | BGA-200 | Verified
+K3UFXFX0EM-EGCF | Samsung | LPDDR5 RAM | -- | 8 | BGA-315 | Verified
+K3UFXFX0BM-BGCN | Samsung | LPDDR5 RAM | -- | 12 | BGA-315 | Verified
+K4F8E3S4HM-MGCJ | Samsung | LPDDR4 RAM | -- | 4 | BGA-178 | Verified
+H26M41204HPR | SK Hynix | eMMC 5.0 | 8 | -- | BGA-153 | Verified
+H26M52208FPR | SK Hynix | eMMC 5.1 | 16 | -- | BGA-153 | Verified
+H26M64208EMR | SK Hynix | eMMC 5.1 | 32 | -- | BGA-153 | Verified
+H26M78208CMR | SK Hynix | eMMC 5.1 | 64 | -- | BGA-153 | Verified
+H26M88008AMR | SK Hynix | eMMC 5.1 | 128 | -- | BGA-153 | Verified
+H26M41208HPR | SK Hynix | eMMC 5.1 | 8 | -- | BGA-153 | Verified
+H9TQ64A8GTMCUR-KUM | SK Hynix | eMCP (eMMC + LPDDR3) | 8 | 1 | BGA-221 | Verified
+H9TQ17ABJTMCUR-KUM | SK Hynix | eMCP (eMMC + LPDDR3) | 16 | 2 | BGA-221 | Verified
+H9TQ26ADFTMCUR-KUM | SK Hynix | eMCP (eMMC + LPDDR3) | 32 | 3 | BGA-221 | Verified
+H9TQ52ADFTMCUR-KUM | SK Hynix | eMCP (eMMC + LPDDR3) | 64 | 3 | BGA-221 | Verified
+H9TQ27ADFTMCUR-KUM | SK Hynix | eMCP (eMMC + LPDDR3) | 32 | 3 | BGA-221 | Verified
+H9TQ17ADFTMCUR-KUM | SK Hynix | eMCP (eMMC + LPDDR3) | 16 | 3 | BGA-221 | Verified
+H9HQ16AFAMMDAR-KEM | SK Hynix | uMCP (UFS 2.1 + LPDDR4X) | 128 | 8 | BGA-254 | Verified
+H9HQ17AFAMMDAR-KEM | SK Hynix | uMCP (UFS 2.1 + LPDDR4X) | 128 | 8 | BGA-254 | Verified
+H9HQ15AECMMDAR-KEM | SK Hynix | uMCP (UFS 2.1 + LPDDR4X) | 128 | 6 | BGA-254 | Verified
+H9HQ16AGCMMDAR-KEM | SK Hynix | uMCP (UFS + LPDDR4X) | 128 | 12 | BGA-254 | Verified
+HN8GTET1X034N | SK Hynix | UFS 3.1 | 128 | -- | BGA-95 | Verified
+H9HCNNNBLUMMLXR-NEE | SK Hynix | LPDDR4X RAM | -- | 4 | BGA-200 | Verified
+H9HCNNNFBUMMLXR-NEE | SK Hynix | LPDDR4X RAM | -- | 6 | BGA-200 | Verified
+H54G46AYRBX267 | SK Hynix | LPDDR5 RAM | -- | 8 | BGA-315 | Verified
+H9DA2GH2AJAMCR-KHH | SK Hynix | LPDDR3 RAM | -- | 1 | BGA-178 | Verified
+H9DA3GH2AJAMCR-KHH | SK Hynix | LPDDR3 RAM | -- | 1.5 | BGA-178 | Verified
+H9DA4GH2AJAMCR-KHH | SK Hynix | LPDDR3 RAM | -- | 2 | BGA-178 | Verified
+H9DA6GH2AJAMCR-KHH | SK Hynix | LPDDR3 RAM | -- | 3 | BGA-178 | Verified
+H9DA8GH2AJAMCR-KHH | SK Hynix | LPDDR3 RAM | -- | 4 | BGA-178 | Verified
+H9HCNNNBJTMLAR-NEE | SK Hynix | LPDDR4 RAM | -- | 3 | BGA-200 | Verified
+H9HCNNNBLTMLAR-NEE | SK Hynix | LPDDR4 RAM | -- | 4 | BGA-200 | Verified
+H9HCNNNCLTMLAR-NEE | SK Hynix | LPDDR4 RAM | -- | 6 | BGA-200 | Verified
+H9HCNNNBJUMMLXR-NEE | SK Hynix | LPDDR4X RAM | -- | 3 | BGA-200 | Verified
+H9HCNNNCPTMLXR-NEE | SK Hynix | LPDDR4X RAM | -- | 8 | BGA-200 | Verified
+H9HCNNNDBUMMLXR-NEE | SK Hynix | LPDDR4X RAM | -- | 12 | BGA-200 | Verified
+H9JCNNNBJ3MLYR-N6A | SK Hynix | LPDDR5 RAM | -- | 6 | BGA-315 | Verified
+H9JCNNNCP3MLXR-NLE | SK Hynix | LPDDR5 RAM | -- | 8 | BGA-315 | Verified
+H9JCNNNDP3MLXR-NLE | SK Hynix | LPDDR5 RAM | -- | 12 | BGA-315 | Verified
+H9JCNNNEP3MLXR-NLE | SK Hynix | LPDDR5 RAM | -- | 16 | BGA-315 | Verified
+H54G36AYRBX248 | SK Hynix | LPDDR5 RAM | -- | 6 | BGA-315 | Verified
+H54G56AYRBX267 | SK Hynix | LPDDR5 RAM | -- | 12 | BGA-315 | Verified
+H26M88002AMR | SK Hynix | eMMC 5.1 | 128 | -- | BGA-153 | Verified
+H26M78103CCR | SK Hynix | eMMC 5.1 | 64 | -- | BGA-153 | Verified
+H26M74002HMR | SK Hynix | eMMC 5.1 | 64 | -- | BGA-153 | Verified
+H26M64103EMR | SK Hynix | eMMC 5.1 | 32 | -- | BGA-153 | Verified
+H9TQ64AAETACUR-KUM | SK Hynix | eMCP (eMMC + LPDDR3) | 8 | 1.5 | BGA-221 | Verified
+H9TQ64ABJTMCUR-KUM | SK Hynix | eMCP (eMMC + LPDDR3) | 8 | 2 | BGA-221 | Verified
+H9TQ17AAETACUR-KUM | SK Hynix | eMCP (eMMC + LPDDR3) | 16 | 1.5 | BGA-221 | Verified
+H9TQ17ABJTBCUR-KUM | SK Hynix | eMCP (eMMC + LPDDR3) | 16 | 2 | BGA-221 | Verified
+H9TQ17ADFTMC | SK Hynix | eMCP | 16 | 3 | 221FBGA | Verified
+H9TQ26ABJTMCUR-KUM | SK Hynix | eMCP (eMMC + LPDDR3) | 32 | 2 | BGA-221 | Verified
+H9TQ26ACLTMCUR-KUM | SK Hynix | eMCP (eMMC + LPDDR3) | 32 | 4 | BGA-221 | Verified
+H9TQ27ACLTACUR-KUM | SK Hynix | eMCP (eMMC + LPDDR3) | 32 | 4 | BGA-221 | Verified
+H9TQ52ACLTMC | SK Hynix | eMCP (eMMC + LPDDR4) | 64 | 4 | BGA-221 | Verified
+H9TP17A8JDAC | SK Hynix | eMCP (eMMC + LPDDR2) | 16 | 1 | BGA-162 | Verified
+H9TP32A8JDAC | SK Hynix | eMCP (eMMC + LPDDR2) | 32 | 2 | BGA-162 | Verified
+H9HP19ABUMMDAR-KEM | SK Hynix | eMCP (eMMC + LPDDR4X) | 16 | 2 | BGA-254 | Verified
+H9HP27ABUMMDAR-KEM | SK Hynix | eMCP (eMMC + LPDDR4X) | 32 | 2 | BGA-254 | Verified
+H9HP27ADAMADAR-KMM | SK Hynix | eMCP (eMMC + LPDDR4X) | 32 | 3 | BGA-254 | Verified
+H9HP52ADAMADAR-KMM | SK Hynix | eMCP (eMMC + LPDDR4X) | 64 | 3 | 254FBGA | Verified
+H9HP52ACPMMDAR-KMM | SK Hynix | eMCP (eMMC + LPDDR4X) | 64 | 4 | BGA-254 | Verified
+H9HP53ACPMMDAR-KMM | SK Hynix | eMCP (eMMC + LPDDR4X) | 64 | 4 | BGA-254 | Verified
+H9HP52AECMMDAR-KMM | SK Hynix | eMCP (eMMC + LPDDR4X) | 64 | 6 | BGA-254 | Verified
+H9HP53AECMMDAR-KMM | SK Hynix | eMCP (eMMC + LPDDR4X) | 64 | 6 | BGA-254 | Verified
+H9HQ53ADAMMDAR-KEM | SK Hynix | uMCP (UFS 2.1 + LPDDR4X) | 64 | 3 | BGA-254 | Verified
+H9HQ53ACPMMDAR-KEM | SK Hynix | uMCP (UFS 2.1 + LPDDR4X) | 64 | 4 | BGA-254 | Verified
+H9HQ53AECMMDAR-KEM | SK Hynix | uMCP (UFS 2.1 + LPDDR4X) | 64 | 6 | BGA-254 | Verified
+H9HQ54ACPMMDAR-KEM | SK Hynix | uMCP (UFS 2.2 + LPDDR4X) | 64 | 4 | BGA-254 | Verified
+H9HQ54AECMMDAR-KEM | SK Hynix | uMCP (UFS 2.2 + LPDDR4X) | 64 | 6 | BGA-254 | Verified
+H9HR15JFA3MEVR-K6M | SK Hynix | uMCP (UFS 3.1 + LPDDR5) | 128 | 8 | BGA-297 | Verified
+H28U62301AMR | SK Hynix | UFS 2.1 | 32 | -- | 254FBGA | Verified
+H28U74301AMR | SK Hynix | UFS 2.1 | 256 | -- | BGA-153 | Verified
+H28U88301AMR | SK Hynix | UFS 2.1 | 128 | -- | BGA-153 | Verified
+H28U8G4T2MMR | SK Hynix | UFS 4.0 | 512 | -- | BGA-153 | Verified
+HN8G96IZGKX031 | SK Hynix | UFS 2.2 | 64 | -- | BGA-153 | Verified
+HN8T05DEHKX073N | SK Hynix | UFS 3.1 | 128 | -- | BGA-153 | Verified
+HN8T15DEHKX075 | SK Hynix | UFS 3.1 | 256 | -- | BGA-153 | Verified
+HN8T35DZHKKX079 | SK Hynix | UFS 3.1 | 1024 | -- | BGA-153 | Verified
+MTFC4GAKAJCN-4M IT | Micron | eMMC 5.1 | 4 | -- | BGA-153 | Verified
+MTFC8GAKAJCN-4M IT | Micron | eMMC 5.1 | 8 | -- | BGA-153 | Verified
+MTFC16GAKAEJP-AIT | Micron | eMMC 5.1 | 16 | -- | BGA-153 | Verified
+MTFC32GAKAEJP-AIT | Micron | eMMC 5.1 | 32 | -- | BGA-153 | Verified
+MTFC64GAKAJCN-4M IT | Micron | eMMC 5.1 | 64 | -- | BGA-153 | Verified
+MTFC128GAOAJCN-4M IT | Micron | eMMC 5.1 | 128 | -- | BGA-153 | Verified
+MTFC32GAKABJP-AIT | Micron | UFS 2.1 | 32 | -- | 153 VFBGA | Verified
+MTFC64GAKAEJP-AIT | Micron | eMMC 5.0 | 64 | -- | BGA-153 | Verified
+MTFC128GAOAEJP-AIT | Micron | eMMC | 128 | -- | BGA-153 | Verified
+MTFC256GAOANAM-WT | Micron | UFS 3.1 | 256 | -- | BGA-153 | Verified
+MT53D512M64D4NW-046 | Micron | LPDDR4X RAM | -- | 4 | BGA-200 | Verified
+MT53D1024M64D8NW-046 | Micron | LPDDR4X RAM | -- | 8 | BGA-200 | Verified
+MT62F1G64D8CH-031 | Micron | LPDDR5 RAM | -- | 8 | BGA-315 | Verified
+THGBMHT0C8LBAIG | Kioxia | eMMC 5.1 | 128 | -- | BGA-153 | Verified
+THGBMJT0C8LBAU8 | Kioxia | eMMC 5.1 | 128 | -- | BGA-153 | Verified
+THGBMHG7C2LBAU8 | Kioxia | eMMC 5.1 | 16 | -- | BGA-153 | Verified
+THGBMHG8C4LBAIR | Kioxia | eMMC 5.1 | 32 | -- | BGA-153 | Verified
+THGBMJG8C2LBAIL | Kioxia | eMMC 5.1 | 32 | -- | BGA-153 | Verified
+THGJFGT0T45BAIR | Kioxia | UFS 2.1 | 128 | -- | BGA-95 | Verified
+THGJFGT1T45BAIR | Kioxia | UFS 2.1 | 256 | -- | 153FBGA | Verified
+THGJFLT1E45BAIR | Kioxia | UFS 3.1 | 256 | -- | 153FBGA | Verified
+THGJFLT2E45BAIR | Kioxia | UFS 3.1 | 512 | -- | 153FBGA | Verified
+SDINADF4-8G | SanDisk | eMMC 5.1 | 8 | -- | BGA-153 | Verified
+SDINADF4-16G | SanDisk | eMMC 5.1 | 16 | -- | BGA-153 | Verified
+SDINADF4-32G | SanDisk | eMMC 5.1 | 32 | -- | BGA-153 | Verified
+SDINADF4-64G | SanDisk | eMMC 5.1 | 64 | -- | BGA-153 | Verified
+SDINADF4-128G | SanDisk | eMMC 5.1 | 128 | -- | BGA-153 | Verified
+SDINBDA4-64G | SanDisk | eMMC 5.1 | 64 | -- | BGA-153 | Verified
+SDINBDA4-128G | SanDisk | eMMC 5.1 | 128 | -- | BGA-153 | Verified
+SDINBDA4-256G | SanDisk | eMMC 5.1 | 256 | -- | BGA-153 | Verified
+SDINDDH4-64G | SanDisk | UFS 2.1 | 64 | -- | BGA-153 | Verified
+SDINDDH4-128G | SanDisk | UFS 2.1 | 128 | -- | BGA-153 | Verified
+KLM2G1HE3F-B001 | Samsung | eMMC 4.5 | 2 | -- | BGA-153 | Verified
+KLM4G1FE3B-B001 | Samsung | eMMC 4.41 | 4 | -- | BGA-153 | Verified
+KLM8G1WE4A-A001 | Samsung | eMMC 4.41 | 8 | -- | 169FBGA | Verified
+KLUFG8R1EB-B0B1 | Samsung | UFS 2.1 | 512 | -- | BGA-95 | Verified
+KMK7X000VM-B314 | Samsung | eMCP (eMMC + LPDDR3) | 8 | 1 | BGA-162 | Verified
+K4F4E3S4HM-MGCJ | Samsung | LPDDR4 RAM | -- | 2 | BGA-178 | Verified
+H26M31003GMR | SK Hynix | eMMC 4.5 | 4 | -- | 153FBGA | Verified
+H26M51002KPR | SK Hynix | eMMC 5.1 | 16 | -- | BGA-153 | Verified
+MTFC2GAKAJCN-4M IT | Micron | eMMC 5.1 | 2 | -- | BGA-153 | Verified
+MTFC256GAOAJCN-4M IT | Micron | eMMC 5.1 | 256 | -- | BGA-153 | Verified
+MTFC512GAOANAM-WT | Micron | UFS 3.1 | 512 | -- | BGA-153 | Verified
+MT53D256M64D4NW-046 | Micron | LPDDR4X RAM | -- | 2 | BGA-200 | Verified
+MT53D768M64D8NW-046 | Micron | LPDDR4X RAM | -- | 6 | BGA-200 | Verified
+THGBMBG5D1KBAIL | Kioxia | eMMC 5.0 | 4 | -- | 153FBGA | Verified
+THGBMJG9C8LBAU8 | Kioxia | eMMC 5.1 | 64 | -- | BGA-153 | Verified
+THGJFLT3E45BAIR | Kioxia | UFS 3.1 | 1024 | -- | 153FBGA | Verified
+SDIN5D2-2G | SanDisk | eMMC 4.5 | 2 | -- | BGA-153 | Verified
+SDINADF4-256G | SanDisk | eMMC 5.1 | 256 | -- | BGA-153 | Verified
+SDINDDH4-256G | SanDisk | UFS 2.1 | 256 | -- | BGA-153 | Verified
+SDINDDH4-512G | SanDisk | UFS 3.1 | 512 | -- | BGA-153 | Verified
+EMMC04G-M657 | Kingston | eMMC 5.1 | 4 | -- | BGA-153 | Verified
+EMMC08G-ML36 | Kingston | eMMC 5.1 | 8 | -- | BGA-153 | Verified
+EMMC16G-TB28 | Kingston | eMMC 5.1 | 16 | -- | BGA-153 | Verified
+EMMC32G-TA28 | Kingston | eMMC 5.1 | 32 | -- | BGA-153 | Verified
+EMMC64G-TY29 | Kingston | eMMC 5.1 | 64 | -- | BGA-153 | Verified
+EMMC128-TY29 | Kingston | eMMC 5.1 | 128 | -- | BGA-153 | Verified
+KLUDG8RHEE-B2D1 | Samsung | UFS 4.0 | 128 | -- | BGA-95 | Verified
+KLUEG8RHEE-B2D1 | Samsung | UFS 4.0 | 256 | -- | BGA-95 | Verified
+KLUFG8RHEE-B2D1 | Samsung | UFS 4.0 | 512 | -- | BGA-95 | Verified
+KLUFG8J1EB-B0B1 | Samsung | UFS 2.1 | 512 | -- | BGA-95 | Verified
+KLUDG4U1EB-B0B1 | Samsung | UFS 2.2 | 128 | -- | BGA-95 | Verified
+KLMDG8GEND-B031 | Samsung | eMMC 5.0 | 128 | -- | BGA-153 | Verified
+KLM8G1WEMB-B031 | Samsung | eMMC 5.0 | 8 | -- | BGA-153 | Verified
+KLMAG2WEMB-B031 | Samsung | eMMC 5.0 | 16 | -- | BGA-153 | Verified
+KLMAG1HE3F-B001 | Samsung | eMMC 4.5 | 16 | -- | BGA-153 | Verified
+KMVTU000LM-B503 | Samsung | eMCP (eMMC + LPDDR) | 16 | 0.0625 | BGA-153 | Verified
+KMK7U000VM-B309 | Samsung | eMCP (eMMC + LPDDR3) | 8 | 1 | BGA-162 | Verified
+KMQ310013M-B419 | Samsung | eMCP | 16 | 2 | 221FBGA | Verified
+K4U6E3D4AM-MGCL | Samsung | LPDDR4X RAM | -- | 6 | BGA-200 | Verified
+K4U6E3S4AM-MGCL | Samsung | LPDDR4X RAM | -- | 6 | BGA-200 | Verified
+K4UBE3D4AM-MGCL | Samsung | LPDDR4X RAM | -- | 8 | BGA-200 | Verified
+MTFC64GAOANAM-WT | Micron | UFS 3.1 | 64 | -- | BGA-153 | Verified
+MTFC128GAOANAM-WT | Micron | UFS 3.1 | 128 | -- | BGA-153 | Verified
+MT53D2048M64D8NW-046 | Micron | LPDDR4X RAM | -- | 16 | BGA-200 | Verified
+MT62F2G64D8CH-031 | Micron | LPDDR5 RAM | -- | 16 | BGA-315 | Verified
+THGJFLT4E45BAIR | Kioxia | UFS 3.1 | 1024 | -- | 153FBGA | Verified
+THGJFGT2T45BAIR | Kioxia | UFS 2.1 | 512 | -- | 153FBGA | Verified
+SDIN5D2-4G | SanDisk | eMMC 4.5 | 4 | -- | BGA-153 | Verified
+SDIN5D2-8G | SanDisk | eMMC 4.5 | 8 | -- | BGA-153 | Verified
+SDIN5D2-16G | SanDisk | eMMC 4.5 | 16 | -- | BGA-153 | Verified
+SDIN5D2-32G | SanDisk | eMMC 4.5 | 32 | -- | BGA-153 | Verified
+SDINBDA4-512G | SanDisk | eMMC 5.1 | 512 | -- | BGA-153 | Verified
+EMMC256-TY29 | Kingston | eMMC 5.1 | 256 | -- | BGA-153 | Verified
+KLMFG8JETD-B041 | Samsung | eMMC 5.1 | 512 | -- | BGA-153 | Verified
+KLUFG8U1EB-B0B1 | Samsung | UFS 2.2 | 512 | -- | BGA-95 | Verified
+KLUGG8UHDB-C2D1 | Samsung | UFS 3.1 | 1024 | -- | BGA-95 | Verified
+KLUGG8RHEE-B2D1 | Samsung | UFS 4.0 | 1024 | -- | BGA-95 | Verified
+KLUBG2J1EB-B0B1 | Samsung | UFS 2.1 | 32 | -- | BGA-95 | Verified
+KLUCG4J1CB-B0B1 | Samsung | UFS 2.1 | 64 | -- | BGA-95 | Verified
+KMQD60013M-B318 | Samsung | eMCP (eMMC + LPDDR3) | 32 | 2 | BGA-221 | Verified
+KMQE60013M-B318 | Samsung | eMCP | 16 | 2 | 221FBGA | Verified
+KMKJS000VM-B309 | Samsung | eMCP (eMMC + LPDDR2) | 4 | 1 | BGA-221 | Verified
+KMN5X000ZM-B203 | Samsung | eMCP (eMMC + LPDDR2) | 4 | 0.5 | BGA-186 | Verified
+KMRX1000BM-B614 | Samsung | eMCP (eMMC + LPDDR3) | 32 | 3 | BGA-162 | Verified
+KMR21000BM-B809 | Samsung | eMCP | 32 | 3 | 221FBGA | Verified
+KM5V8001DM-B706 | Samsung | uMCP (UFS 2.2 + LPDDR4X) | 256 | 8 | BGA-254 | Verified
+K4F6E3S4HM-MGCJ | Samsung | LPDDR4 RAM | -- | 3 | BGA-178 | Verified
+K4F2E3S4HM-MGCJ | Samsung | LPDDR4 RAM | -- | 1 | BGA-178 | Verified
+K3UFXFX0DM-BGCN | Samsung | LPDDR5 RAM | -- | 16 | BGA-315 | Verified
+K4UHE3D4AM-MGCL | Samsung | LPDDR4X RAM | -- | 12 | BGA-200 | Verified
+MTFC8GAKAEJP-AIT | Micron | eMMC 5.1 | 8 | -- | BGA-153 | Verified
+MTFC64GAOAEJP-AIT | Micron | eMMC | 64 | -- | BGA-153 | Verified
+MTFC256GAOAEJP-AIT | Micron | eMMC | 256 | -- | BGA-153 | Verified
+MTFC1TAOANAM-WT | Micron | UFS 3.1 | 1024 | -- | BGA-153 | Verified
+MTFC32GAOANAM-WT | Micron | UFS 3.1 | 32 | -- | BGA-153 | Verified
+MT53D384M64D4NW-046 | Micron | LPDDR4X RAM | -- | 3 | BGA-200 | Verified
+MT53D1536M64D8NW-046 | Micron | LPDDR4X RAM | -- | 12 | BGA-200 | Verified
+MT62F512M64D8CH-031 | Micron | LPDDR5 RAM | -- | 4 | BGA-315 | Verified
+MT62F768M64D8CH-031 | Micron | LPDDR5 RAM | -- | 6 | BGA-315 | Verified
+MT62F1G32D4CH-031 | Micron | LPDDR5 RAM | -- | 4 | BGA-315 | Verified
+THGJFMT0T45BAIR | Kioxia | UFS 2.2 | 128 | -- | BGA-95 | Verified
+THGJFMT1T45BAIR | Kioxia | UFS 2.2 | 256 | -- | 153FBGA | Verified
+THGJFMT2T45BAIR | Kioxia | UFS 2.2 | 512 | -- | 153FBGA | Verified
+THGJFMT3T45BAIR | Kioxia | UFS 2.2 | 1024 | -- | 153FBGA | Verified
+THGJFLT0E45BAIR | Kioxia | UFS 3.1 | 128 | -- | BGA-95 | Verified
+THGJFGT3T45BAIR | Kioxia | UFS 2.1 | 1024 | -- | 153FBGA | Verified
+THGBMBG6D1KBAIL | Kioxia | eMMC 5.0 | 8 | -- | 153FBGA | Verified
+THGBMBG7D2KBAIL | Kioxia | eMMC 4.5 | 16 | -- | BGA-153 | Verified
+THGBMHT0C4LBAIG | Kioxia | eMMC 5.1 | 128 | -- | BGA-153 | Verified
+THGBMJG7C2LBAIL | Kioxia | eMMC 5.0 | 16 | -- | BGA-153 | Verified
+SDINBDG4-64G | SanDisk | eMMC 5.1 | 64 | -- | BGA-153 | Verified
+SDINBDG4-128G | SanDisk | eMMC 5.1 | 128 | -- | BGA-153 | Verified
+SDINBDG4-256G | SanDisk | eMMC 5.1 | 256 | -- | BGA-153 | Verified
+SDINBDG4-512G | SanDisk | eMMC 5.1 | 512 | -- | BGA-153 | Verified
+SDINBDG4-1T | SanDisk | eMMC 5.1 | 1024 | -- | BGA-153 | Verified
+SDINBDA4-32G | SanDisk | eMMC 5.1 | 32 | -- | BGA-153 | Verified
+SDINDDH4-32G | SanDisk | UFS 2.1 | 32 | -- | BGA-153 | Verified
+SDINADF4-4G | SanDisk | eMMC 5.1 | 4 | -- | BGA-153 | Verified
+EMMC16G-TB29 | Kingston | eMMC 5.1 | 16 | -- | BGA-153 | Verified
+EMMC32G-TY29 | Kingston | eMMC 5.1 | 32 | -- | BGA-153 | Verified
+EMMC64G-TA28 | Kingston | eMMC 5.1 | 64 | -- | BGA-153 | Verified
+EMMC128-TA28 | Kingston | eMMC 5.1 | 128 | -- | BGA-153 | Verified
+EMMC256-TA28 | Kingston | eMMC 5.1 | 256 | -- | BGA-153 | Verified
+JS29F64G08AAME1 | Intel / Micron | NAND Flash | 8 | -- | TSOP-48 | Verified
+UFS32G-TXA7 | Kingston | UFS 2.1 | 32 | -- | FBGA-153 | Verified
+UFS64G-TXA7 | Kingston | UFS 2.1 | 64 | -- | FBGA-153 | Verified
+UFS64G-CY14 | Kingston | UFS 3.1 | 64 | -- | FBGA-153 | Verified
+UFS128-CY14 | Kingston | UFS 3.1 | 128 | -- | FBGA-153 | Verified
+UFS256-CY14 | Kingston | UFS 3.1 | 256 | -- | FBGA-153 | Verified
+UFS64G-TY7B | Kingston | UFS 2.2 | 64 | -- | FBGA-153 | Verified
+UFS128-TY7B | Kingston | UFS 2.2 | 128 | -- | FBGA-153 | Verified
+UFS256-TY7B | Kingston | UFS 2.2 | 256 | -- | FBGA-153 | Verified
+C128K81CXC-090AA | Kingston | UFS 3.1 | 128 | -- | FBGA-153 | Verified
+C256K81CXC-090AA | Kingston | UFS 3.1 | 256 | -- | FBGA-153 | Verified
+SD5DH24A-4G | SanDisk | eMCP (eMMC + LPDDR1) | 4 | 0.5 | BGA-153 | Verified
+SD5DH26A-4G | SanDisk | eMCP (eMMC + LPDDR1) | 4 | 0.75 | BGA-153 | Verified
+SD7DP24C-4G | SanDisk | eMCP (eMMC + LPDDR2) | 4 | 0.5 | BGA-153 | Verified
+SD5D28B-8G | SanDisk | eMCP (eMMC + LPDDR2) | 8 | 1 | BGA-153 | Verified
+SDADF4AP-16G | SanDisk | eMCP (eMMC + LPDDR3) | 16 | 2 | BGA-153 | Verified
+SDADL2BP-32G | SanDisk | eMCP (eMMC + LPDDR3) | 32 | 2 | BGA-153 | Verified
+SDADA4CR-64G | SanDisk | eMCP (eMMC + LPDDR4X) | 64 | 4 | BGA-153 | Verified
+SDADA4CR-128G | SanDisk | eMCP (eMMC + LPDDR4X) | 128 | 4 | BGA-153 | Verified
+SDIN7DP2-4G | SanDisk | eMMC | 4 | -- | BGA-153 | Verified
+SDIN8DE1-8G | SanDisk | eMMC | 8 | -- | BGA-153 | Verified
+SDIN8DE2-8G | SanDisk | eMMC | 8 | -- | BGA-153 | Verified
+SDIN9DS2-8G | SanDisk | eMMC | 8 | -- | BGA-153 | Verified
+SDIN7DP4-16G | SanDisk | eMMC | 16 | -- | BGA-153 | Verified
+SDIN9DS2-16G | SanDisk | eMMC | 16 | -- | BGA-153 | Verified
+SDINADB4-16G | SanDisk | eMMC | 16 | -- | BGA-153 | Verified
+SDIN8DE4-32G | SanDisk | eMMC | 32 | -- | BGA-153 | Verified
+SDIN9DS2-32G | SanDisk | eMMC | 32 | -- | BGA-153 | Verified
+SDIN8DE4-64G | SanDisk | eMMC | 64 | -- | BGA-153 | Verified
+SDIN9DS2-64G | SanDisk | eMMC | 64 | -- | BGA-153 | Verified
+SDIN8CE4-128G | SanDisk | eMMC | 128 | -- | BGA-153 | Verified
+SDINBDD4-32G | SanDisk | eMMC | 32 | -- | BGA-153 | Verified
+SDINBDD4-64G | SanDisk | eMMC 5.1 | 64 | -- | BGA-153 | Verified
+SDINBDD4-128G | SanDisk | eMMC 5.1 | 128 | -- | BGA-153 | Verified
+SDINBDD4-256G | SanDisk | eMMC 5.1 | 256 | -- | BGA-153 | Verified
+SDINBDA6-64G | SanDisk | eMMC | 64 | -- | BGA-153 | Verified
+SDINEDK4-512G | SanDisk | UFS 3.0 | 512 | -- | BGA-153 | Verified
+SDINFDO4-512G | SanDisk | UFS | 512 | -- | 254FBGA | Verified
+THGBMHG8C2LBAIL | Kioxia | eMMC 5.1 | 32 | -- | 153FBGA | Verified
+THGBMFG7C2LBAIL | Kioxia | eMMC 5.1 | 16 | -- | 153FBGA | Verified
+THGBMJT0B3BBAIS | Kioxia | eMMC 5.0 | 128 | -- | 169FBGA | Verified
+THGBMBG8D4KBAIR | Kioxia | eMMC | 32 | -- | 153FBGA | Verified
+THGAF8G8T23BAIL | Kioxia | UFS 2.1 | 32 | -- | FBGA-153 | Verified
+THGAF8G9T43BAIR | Kioxia | UFS 2.1 | 64 | -- | FBGA-153 | Verified
+THGAF8T0T43BAIR | Kioxia | UFS 3.1 | 128 | -- | 153FBGA | Verified
+THGAF8T1T83BAIR | Kioxia | UFS 3.1 | 256 | -- | 153FBGA | Verified
+THGJFCT0T44BAIL | Kioxia | UFS 3.0 | 128 | -- | FBGA-153 | Verified
+THGJFCT1T84BAIC | Kioxia | UFS 3.0 | 256 | -- | FBGA-153 | Verified
+THGJFCT2T84BAIC | Kioxia | UFS 3.0 | 512 | -- | FBGA-153 | Verified
+THGJFAT0T44BAIL | Kioxia | UFS 3.1 | 128 | -- | FBGA-153 | Verified
+THGJFAT1T84BAIR | Kioxia | UFS 3.1 | 256 | -- | FBGA-153 | Verified
+THGJFAT2T84BAIR | Kioxia | UFS 3.1 | 512 | -- | FBGA-153 | Verified
+THGJFGT1E45BAIP | Kioxia | UFS 3.1 | 256 | -- | FBGA-153 | Verified
+THGJFGT2T85BAIU | Kioxia | UFS 3.1 | 512 | -- | FBGA-153 | Verified
+THGJFHT3TB4BAIG | Kioxia | UFS 3.1 | 1024 | -- | FBGA-153 | Verified
+THGJFJT0E25BAIP | Kioxia | UFS 4.0 | 128 | -- | FBGA-153 | Verified
+THGJFJT1E45BATP | Kioxia | UFS 4.0 | 256 | -- | FBGA-153 | Verified
+THGJFJT2T85BAT0 | Kioxia | UFS 4.0 | 512 | -- | FBGA-153 | Verified
+MTFC64GAOAMEA-WT | Micron | UFS 2.1 | 64 | -- | 153-ball FBGA | Verified
+MTFC128GAOAMEA-WT | Micron | UFS 2.1 | 128 | -- | 153-ball FBGA | Verified
+MTFC256GAOAMAM-WT | Micron | UFS 2.1 | 256 | -- | 153-ball FBGA | Verified
+MTFC64GAXAUEA-WT | Micron | UFS 2.2 | 64 | -- | 153-ball FBGA | Verified
+MTFC128GAXAUEA-WT | Micron | UFS 2.2 | 128 | -- | 153-ball FBGA | Verified
+MTFC256GAXAUEA-WT | Micron | UFS 2.2 | 256 | -- | 153-ball FBGA | Verified
+MTFC64GASAOEA-WT | Micron | UFS 2.1 | 64 | -- | 153-ball FBGA | Verified
+MTFC128GASAOEA-WT | Micron | UFS 2.1 | 128 | -- | 153-ball FBGA | Verified
+MTFC256GASAOAM-WT | Micron | UFS 2.1 | 256 | -- | 153-ball FBGA | Verified
+MTFC128GARATEK-WT | Micron | UFS 2.1 | 128 | -- | 153-ball FBGA | Verified
+MTFC128GAXATEA-WT | Micron | UFS 2.2 | 128 | -- | 153-ball FBGA | Verified
+MTFC128GAXATHF-WT | Micron | UFS 2.2 | 128 | -- | 153-ball FBGA | Verified
+MTFC256GAXATEA-WT | Micron | UFS 2.2 | 256 | -- | 153-ball FBGA | Verified
+MTFC256GAXATHF-WT | Micron | UFS 2.2 | 256 | -- | 153-ball FBGA | Verified
+MTFC32GASAONS-AIT | Micron | UFS 2.1 | 32 | -- | 153-ball FBGA | Verified
+MTFC64GASAONS-AIT | Micron | UFS 2.1 | 64 | -- | 153-ball FBGA | Verified
+MTFC128GASAONS-AIT | Micron | UFS 2.1 | 128 | -- | 153-ball FBGA | Verified
+MTFC256GASAONS-AIT | Micron | UFS 2.1 | 256 | -- | 153-ball FBGA | Verified
+SDINEDK4-64G | SanDisk | UFS 3.0 | 64 | -- | 11.5x13 | Verified
+SDINEDK4-128G | SanDisk | UFS 3.0 | 128 | -- | 11.5x13 | Verified
+SDINEDK4-256G | SanDisk | UFS 3.0 | 256 | -- | 11.5x13 | Verified
+SDINEDK4-256G-P | SanDisk | UFS 3.0 | 256 | -- | 11.5x13 | Verified
+SDINFDK4-128G | SanDisk | UFS 3.1 | 128 | -- | 11.5x13 | Verified
+SDINFDK4-256G | SanDisk | UFS 3.1 | 256 | -- | 11.5x13 | Verified
+MTFC2GAOAJCN-4M IT | Micron | eMMC 5.1 | 2 | -- | BGA-153 | Verified
+MTFC4GAOAJCN-4M IT | Micron | eMMC 5.1 | 4 | -- | BGA-153 | Verified
+MTFC8GAOAJCN-4M IT | Micron | eMMC 5.1 | 8 | -- | BGA-153 | Verified
+MTFC16GAKAJCN-4M IT | Micron | eMMC 5.1 | 16 | -- | BGA-153 | Verified
+MTFC16GAOAJCN-4M IT | Micron | eMMC 5.1 | 16 | -- | BGA-153 | Verified
+MTFC32GAKAJCN-4M IT | Micron | eMMC 5.1 | 32 | -- | BGA-153 | Verified
+MTFC32GAOAJCN-4M IT | Micron | eMMC 5.1 | 32 | -- | BGA-153 | Verified
+MTFC64GAOAJCN-4M IT | Micron | eMMC 5.1 | 64 | -- | BGA-153 | Verified
+MTFC128GAKAJCN-4M IT | Micron | eMMC 5.1 | 128 | -- | BGA-153 | Verified
+MTFC256GAKAJCN-4M IT | Micron | eMMC 5.1 | 256 | -- | BGA-153 | Verified
+EMMC04G-ML36 | Kingston | eMMC 5.1 | 4 | -- | BGA-153 | Verified
+EMMC04G-TB28 | Kingston | eMMC 5.1 | 4 | -- | BGA-153 | Verified
+EMMC04G-TB29 | Kingston | eMMC 5.1 | 4 | -- | BGA-153 | Verified
+EMMC04G-TA28 | Kingston | eMMC 5.1 | 4 | -- | BGA-153 | Verified
+EMMC04G-TY29 | Kingston | eMMC 5.1 | 4 | -- | BGA-153 | Verified
+EMMC08G-M657 | Kingston | eMMC 5.1 | 8 | -- | BGA-153 | Verified
+EMMC08G-TB28 | Kingston | eMMC 5.1 | 8 | -- | BGA-153 | Verified
+EMMC08G-TB29 | Kingston | eMMC 5.1 | 8 | -- | BGA-153 | Verified
+EMMC08G-TA28 | Kingston | eMMC 5.1 | 8 | -- | BGA-153 | Verified
+EMMC08G-TY29 | Kingston | eMMC 5.1 | 8 | -- | BGA-153 | Verified
+EMMC16G-M657 | Kingston | eMMC 5.1 | 16 | -- | BGA-153 | Verified
+EMMC16G-ML36 | Kingston | eMMC 5.1 | 16 | -- | BGA-153 | Verified
+EMMC16G-TA28 | Kingston | eMMC 5.1 | 16 | -- | BGA-153 | Verified
+EMMC16G-TY29 | Kingston | eMMC 5.1 | 16 | -- | BGA-153 | Verified
+EMMC32G-M657 | Kingston | eMMC 5.1 | 32 | -- | BGA-153 | Verified
+EMMC32G-ML36 | Kingston | eMMC 5.1 | 32 | -- | BGA-153 | Verified
+EMMC32G-TB28 | Kingston | eMMC 5.1 | 32 | -- | BGA-153 | Verified
+EMMC32G-TB29 | Kingston | eMMC 5.1 | 32 | -- | BGA-153 | Verified
+EMMC64G-M657 | Kingston | eMMC 5.1 | 64 | -- | BGA-153 | Verified
+EMMC64G-ML36 | Kingston | eMMC 5.1 | 64 | -- | BGA-153 | Verified
+EMMC64G-TB28 | Kingston | eMMC 5.1 | 64 | -- | BGA-153 | Verified
+EMMC64G-TB29 | Kingston | eMMC 5.1 | 64 | -- | BGA-153 | Verified
+EMMC128-M657 | Kingston | eMMC 5.1 | 128 | -- | BGA-153 | Verified
+EMMC128-ML36 | Kingston | eMMC 5.1 | 128 | -- | BGA-153 | Verified
+EMMC128-TB28 | Kingston | eMMC 5.1 | 128 | -- | BGA-153 | Verified
+EMMC128-TB29 | Kingston | eMMC 5.1 | 128 | -- | BGA-153 | Verified
+EMMC256-M657 | Kingston | eMMC 5.1 | 256 | -- | BGA-153 | Verified
+EMMC256-ML36 | Kingston | eMMC 5.1 | 256 | -- | BGA-153 | Verified
+EMMC256-TB28 | Kingston | eMMC 5.1 | 256 | -- | BGA-153 | Verified
+EMMC256-TB29 | Kingston | eMMC 5.1 | 256 | -- | BGA-153 | Verified
+SDINADF4-2G | SanDisk | eMMC 5.1 | 2 | -- | BGA-153 | Verified
+SDINADF4-512G | SanDisk | eMMC 5.1 | 512 | -- | BGA-153 | Verified
+SDINBDA4-2G | SanDisk | eMMC 5.1 | 2 | -- | BGA-153 | Verified
+SDINBDA4-4G | SanDisk | eMMC 5.1 | 4 | -- | BGA-153 | Verified
+SDINBDA4-8G | SanDisk | eMMC 5.1 | 8 | -- | BGA-153 | Verified
+SDINBDA4-16G | SanDisk | eMMC 5.1 | 16 | -- | BGA-153 | Verified
+SDINDDH4-2G | SanDisk | UFS 3.1 | 2 | -- | BGA-153 | Verified
+SDINDDH4-4G | SanDisk | UFS 3.1 | 4 | -- | BGA-153 | Verified
+SDINDDH4-8G | SanDisk | UFS 3.1 | 8 | -- | BGA-153 | Verified
+SDINDDH4-16G | SanDisk | UFS 3.1 | 16 | -- | BGA-153 | Verified
+SDINBDG4-2G | SanDisk | eMMC 5.1 | 2 | -- | BGA-153 | Verified
+SDINBDG4-4G | SanDisk | eMMC 5.1 | 4 | -- | BGA-153 | Verified
+SDINBDG4-8G | SanDisk | eMMC 5.1 | 8 | -- | 153FBGA | Verified
+SDINBDG4-16G | SanDisk | eMMC 5.1 | 16 | -- | BGA-153 | Verified
+SDINBDG4-32G | SanDisk | eMMC 5.1 | 32 | -- | BGA-153 | Verified
+SDINADF4-1T | SanDisk | eMMC 5.1 | 1024 | -- | BGA-153 | Verified
+SDINBDA4-1T | SanDisk | eMMC 5.1 | 1024 | -- | BGA-153 | Verified
+SDINDDH4-1T | SanDisk | UFS 3.1 | 1024 | -- | BGA-153 | Verified
+SDIN5D2-64G | SanDisk | eMMC 4.5 | 64 | -- | BGA-153 | Verified
+H26M31003HPR | SK Hynix | eMMC 5.0 | 4 | -- | BGA-153 | Verified
+H26M31003FPR | SK Hynix | eMMC 5.0 | 4 | -- | BGA-153 | Verified
+H26M31003EMR | SK Hynix | eMMC 5.0 | 4 | -- | BGA-153 | Verified
+H26M31003CMR | SK Hynix | eMMC 5.0 | 4 | -- | BGA-153 | Verified
+H26M31003AMR | SK Hynix | eMMC 5.0 | 4 | -- | BGA-153 | Verified
+H26M41204FPR | SK Hynix | eMMC 5.0 | 8 | -- | BGA-153 | Verified
+H26M41204EMR | SK Hynix | eMMC 5.0 | 8 | -- | BGA-153 | Verified
+H26M41204CMR | SK Hynix | eMMC 5.0 | 8 | -- | BGA-153 | Verified
+H26M41204AMR | SK Hynix | eMMC 5.0 | 8 | -- | BGA-153 | Verified
+H26M41208FPR | SK Hynix | eMMC 5.0 | 8 | -- | BGA-153 | Verified
+H26M41208EMR | SK Hynix | eMMC 5.0 | 8 | -- | BGA-153 | Verified
+H26M41208CMR | SK Hynix | eMMC 5.0 | 8 | -- | BGA-153 | Verified
+H26M41208AMR | SK Hynix | eMMC 5.0 | 8 | -- | BGA-153 | Verified
+H26M51002HPR | SK Hynix | eMMC 5.1 | 16 | -- | BGA-153 | Verified
+H26M51002FPR | SK Hynix | eMMC 5.1 | 16 | -- | BGA-153 | Verified
+H26M51002EMR | SK Hynix | eMMC 5.1 | 16 | -- | BGA-153 | Verified
+H26M51002CMR | SK Hynix | eMMC 5.1 | 16 | -- | BGA-153 | Verified
+H26M51002AMR | SK Hynix | eMMC 5.1 | 16 | -- | BGA-153 | Verified
+H26M52208HPR | SK Hynix | eMMC 5.1 | 16 | -- | BGA-153 | Verified
+H26M52208EMR | SK Hynix | eMMC 5.1 | 16 | -- | BGA-153 | Verified
+H26M52208CMR | SK Hynix | eMMC 5.1 | 16 | -- | BGA-153 | Verified
+H26M52208AMR | SK Hynix | eMMC 5.1 | 16 | -- | BGA-153 | Verified
+H26M64208HPR | SK Hynix | eMMC 5.1 | 32 | -- | BGA-153 | Verified
+H26M64208FPR | SK Hynix | eMMC 5.1 | 32 | -- | BGA-153 | Verified
+H26M64208CMR | SK Hynix | eMMC 5.1 | 32 | -- | BGA-153 | Verified
+H26M64208AMR | SK Hynix | eMMC 5.1 | 32 | -- | BGA-153 | Verified
+H26M64103HPR | SK Hynix | eMMC 5.1 | 32 | -- | BGA-153 | Verified
+H26M64103FPR | SK Hynix | eMMC 5.1 | 32 | -- | BGA-153 | Verified
+H26M64103CMR | SK Hynix | eMMC 5.1 | 32 | -- | BGA-153 | Verified
+H26M64103AMR | SK Hynix | eMMC 5.1 | 32 | -- | BGA-153 | Verified
+H26M78208HPR | SK Hynix | eMMC 5.1 | 64 | -- | BGA-153 | Verified
+H26M78208FPR | SK Hynix | eMMC 5.1 | 64 | -- | BGA-153 | Verified
+H26M78208EMR | SK Hynix | eMMC 5.1 | 64 | -- | BGA-153 | Verified
+H26M78208AMR | SK Hynix | eMMC 5.1 | 64 | -- | BGA-153 | Verified
+H26M78103HPR | SK Hynix | eMMC 5.1 | 64 | -- | BGA-153 | Verified
+H26M78103FPR | SK Hynix | eMMC 5.1 | 64 | -- | BGA-153 | Verified
+H26M78103EMR | SK Hynix | eMMC 5.1 | 64 | -- | BGA-153 | Verified
+H26M78103CMR | SK Hynix | eMMC 5.1 | 64 | -- | BGA-153 | Verified
+H26M78103AMR | SK Hynix | eMMC 5.1 | 64 | -- | BGA-153 | Verified
+H26M74002HPR | SK Hynix | eMMC 5.1 | 64 | -- | BGA-153 | Verified
+H26M74002FPR | SK Hynix | eMMC 5.1 | 64 | -- | BGA-153 | Verified
+H26M74002EMR | SK Hynix | eMMC 5.1 | 64 | -- | BGA-153 | Verified
+H26M74002CMR | SK Hynix | eMMC 5.1 | 64 | -- | BGA-153 | Verified
+H26M74002AMR | SK Hynix | eMMC 5.1 | 64 | -- | BGA-153 | Verified
+H26M88008HPR | SK Hynix | eMMC 5.1 | 128 | -- | BGA-153 | Verified
+H26M88008FPR | SK Hynix | eMMC 5.1 | 128 | -- | BGA-153 | Verified
+H26M88008EMR | SK Hynix | eMMC 5.1 | 128 | -- | BGA-153 | Verified
+H26M88008CMR | SK Hynix | eMMC 5.1 | 128 | -- | BGA-153 | Verified
+H26M88002HPR | SK Hynix | eMMC 5.1 | 128 | -- | BGA-153 | Verified
+H26M88002FPR | SK Hynix | eMMC 5.1 | 128 | -- | BGA-153 | Verified
+H26M88002EMR | SK Hynix | eMMC 5.1 | 128 | -- | BGA-153 | Verified
+H26M88002CMR | SK Hynix | eMMC 5.1 | 128 | -- | BGA-153 | Verified
+H9HP19ADAMMDAR-KMM | SK Hynix | eMCP (eMMC + LPDDR4X) | 16 | 3 | BGA-254 | Verified
+H9HP19ACPMMDAR-KMM | SK Hynix | eMCP (eMMC + LPDDR4X) | 16 | 4 | BGA-254 | Verified
+H9HP19AECMMDAR-KMM | SK Hynix | eMCP (eMMC + LPDDR4X) | 16 | 6 | BGA-254 | Verified
+H9HP27ADAMMDAR-KMM | SK Hynix | eMCP (eMMC + LPDDR4X) | 32 | 3 | BGA-254 | Verified
+H9HP27ACPMMDAR-KMM | SK Hynix | eMCP (eMMC + LPDDR4X) | 32 | 4 | BGA-254 | Verified
+H9HP27AECMMDAR-KMM | SK Hynix | eMCP (eMMC + LPDDR4X) | 32 | 6 | BGA-254 | Verified
+H9HP52ABUMMDAR-KEM | SK Hynix | eMCP (eMMC + LPDDR4X) | 64 | 2 | BGA-254 | Verified
+H9HP52ADAMMDAR-KMM | SK Hynix | eMCP (eMMC + LPDDR4X) | 64 | 3 | BGA-254 | Verified
+H9HP53ABUMMDAR-KEM | SK Hynix | eMCP (eMMC + LPDDR4X) | 64 | 2 | BGA-254 | Verified
+H9HP53ADAMMDAR-KMM | SK Hynix | eMCP (eMMC + LPDDR4X) | 64 | 3 | BGA-254 | Verified
+H9HQ53ABUMMDAR-KEM | SK Hynix | uMCP (UFS 2.1 + LPDDR4X) | 64 | 2 | BGA-254 | Verified
+H9HQ54ABUMMDAR-KEM | SK Hynix | uMCP (UFS 2.2 + LPDDR4X) | 64 | 2 | BGA-254 | Verified
+H9HQ54ADAMMDAR-KEM | SK Hynix | uMCP (UFS 2.2 + LPDDR4X) | 64 | 3 | BGA-254 | Verified
+JS29F16G08AAME1 | Intel / Micron | NAND Flash | 2 | -- | TSOP-48 | Verified
+JS29F16G08ACME1 | Intel / Micron | NAND Flash | 2 | -- | TSOP-48 | Verified
+JS29F32G08AAME1 | Intel / Micron | NAND Flash | 4 | -- | TSOP-48 | Verified
+JS29F32G08ACME1 | Intel / Micron | NAND Flash | 4 | -- | TSOP-48 | Verified
+JS29F64G08ACME1 | Intel / Micron | NAND Flash | 8 | -- | TSOP-48 | Verified
+JS29F128G08AAME1 | Intel / Micron | NAND Flash | 16 | -- | TSOP-48 | Verified
+JS29F128G08ACME1 | Intel / Micron | NAND Flash | 16 | -- | TSOP-48 | Verified
+JS29F256G08AAME1 | Intel / Micron | NAND Flash | 32 | -- | TSOP-48 | Verified
+JS29F256G08ACME1 | Intel / Micron | NAND Flash | 32 | -- | TSOP-48 | Verified
+JS29F512G08AAME1 | Intel / Micron | NAND Flash | 64 | -- | TSOP-48 | Verified
+JS29F512G08ACME1 | Intel / Micron | NAND Flash | 64 | -- | TSOP-48 | Verified
+MT53D256M64D8NW-046 | Micron | LPDDR4X RAM | -- | 2 | BGA-200 | Verified
+MT53D384M64D8NW-046 | Micron | LPDDR4X RAM | -- | 3 | BGA-200 | Verified
+MT53D512M64D8NW-046 | Micron | LPDDR4X RAM | -- | 4 | BGA-200 | Verified
+MT53D768M64D4NW-046 | Micron | LPDDR4X RAM | -- | 6 | BGA-200 | Verified
+MT53D1024M64D4NW-046 | Micron | LPDDR4X RAM | -- | 8 | BGA-200 | Verified
+MT53D1536M64D4NW-046 | Micron | LPDDR4X RAM | -- | 12 | BGA-200 | Verified
+MT53D2048M64D4NW-046 | Micron | LPDDR4X RAM | -- | 16 | BGA-200 | Verified
+KLM8G1HE3F-B001 | Samsung | eMMC 4.5 | 8 | -- | BGA-153 | Verified
+KLM4G1HE3F-B001 | Samsung | eMMC 4.5 | 4 | -- | BGA-153 | Verified
+KLUCG4UHDC-B0VP | Samsung | UFS 3.1 | 64 | -- | BGA-95 | Verified
+KLUEG8UHDC-B0VP | Samsung | UFS 3.1 | 256 | -- | BGA-95 | Verified
+KLUDG8U1EB-B0B1 | Samsung | UFS 2.2 | 128 | -- | BGA-95 | Verified
+THGBMBG5D1KBAIR | Kioxia | eMMC 4.5 | 4 | -- | BGA-153 | Verified
+THGBMBG6D1KBAIR | Kioxia | eMMC 4.5 | 8 | -- | BGA-153 | Verified
+THGBMBG7D2KBAIR | Kioxia | eMMC 4.5 | 16 | -- | BGA-153 | Verified
+THGBMBG8D4KBAIL | Kioxia | eMMC 4.5 | 32 | -- | BGA-153 | Verified
+THGBMHT0C8LBAU8 | Kioxia | eMMC 5.1 | 128 | -- | BGA-153 | Verified
+THGBMHG7C2LBAIR | Kioxia | eMMC 5.1 | 16 | -- | BGA-153 | Verified
+THGBMHG8C4LBAU8 | Kioxia | eMMC 5.1 | 32 | -- | BGA-153 | Verified
+THGBMJG8C2LBAU8 | Kioxia | eMMC 5.1 | 32 | -- | BGA-153 | Verified
+KLM4G1FETE-B041 | Samsung | eMMC 5.1 | 4 | -- | BGA-153 | Verified
+KLMBG4WEBC-B031 | Samsung | eMMC | 32 | -- | BGA-153 | Verified
+KLMCG8WEBC-B031 | Samsung | eMMC | 64 | -- | BGA-153 | Verified
+KLM4G1YEMD-C031 | Samsung | eMMC | 4 | -- | BGA-153 | Verified
+KLMAG1JENB-B041 | Samsung | eMMC 5.1 | 16 | -- | BGA-153 | Verified
+KLMBG4JENB-B041 | Samsung | eMMC 5.1 | 32 | -- | BGA-153 | Verified
+KLM8G2FEJA-A001 | Samsung | eMMC 4.41 | 8 | -- | BGA-169 | Verified
+KLM8G2FE3B-B001 | Samsung | eMMC 4.41 | 8 | -- | BGA-153 | Verified
+KLMAG2GEF4A-A001 | Samsung | eMMC 4.41 | 16 | -- | BGA-169 | Verified
+KLMAG4FE3B-A001 | Samsung | eMMC 4.41 | 16 | -- | BGA-169 | Verified
+KLMBG4GE4A-A001 | Samsung | eMMC 4.41 | 32 | -- | BGA-169 | Verified
+KLMBG8FE4B-B001 | Samsung | eMMC 4.41 | 32 | -- | BGA-153 | Verified
+KLMCG8GE4A-A001 | Samsung | eMMC 4.41 | 64 | -- | BGA-169 | Verified
+KLM4G1YE4C-B001 | Samsung | eMMC 4.41 | 4 | -- | BGA-153 | Verified
+KLMCG8WE4A-A001 | Samsung | eMMC 4.41 | 64 | -- | BGA-169 | Verified
+KLMAG2GE2A-A001 | Samsung | eMMC 4.5 | 16 | -- | BGA-169 | Verified
+KLMBG4GEAC-B001 | Samsung | eMMC 4.5 | 32 | -- | BGA-153 | Verified
+KLM8G1GEAC-B001 | Samsung | eMMC 4.5 | 8 | -- | BGA-153 | Verified
+KLMAG2GEAC-B001 | Samsung | eMMC 4.5 | 16 | -- | BGA-153 | Verified
+KLM4G1FEAC-B031 | Samsung | eMMC 5.0 | 4 | -- | BGA-153 | Verified
+KLM8G1GEAC-B031 | Samsung | eMMC 5.0 | 8 | -- | BGA-153 | Verified
+KLMAG2GEND-B031 | Samsung | eMMC 5.0 | 16 | -- | BGA-153 | Verified
+KMJ5U000WM | Samsung | eMCP | 4 | 0.75 | -- | Verified
+KMVUS000LA | Samsung | eMCP | 8 | 0.0625 | 153FBGA | Verified
+KMJ7U000WM | Samsung | eMCP | 8 | 0.75 | -- | Verified
+KML5U000HM | Samsung | eMCP | 4 | 1 | -- | Verified
+KMN5U000ZM | Samsung | eMCP (eMMC + LPDDR2) | 4 | 0.5 | -- | Verified
+KMKUS000VM | Samsung | eMCP (eMMC + LPDDR2) | 8 | 1 | -- | Verified
+KMK7U000VM | Samsung | eMCP (eMMC + LPDDR2) | 8 | 1 | -- | Verified
+KMK8U000VM | Samsung | eMCP (eMMC + LPDDR2) | 16 | 1 | -- | Verified
+KMI8U000MM | Samsung | eMCP (eMMC + LPDDR2) | 16 | 2 | -- | Verified
+KMN9W000RM | Samsung | eMCP (eMMC + LPDDR2) | 2 | 0.25 | -- | Verified
+KMN9W000XM | Samsung | eMCP (eMMC + LPDDR2) | 2 | 0.25 | -- | Verified
+KMQ7U000SM | Samsung | eMCP (eMMC + LPDDR3) | 8 | 1 | -- | Verified
+KMQ8U000SM | Samsung | eMCP (eMMC + LPDDR3) | 4 | 1 | -- | Verified
+KMF720012M-B214 | Samsung | eMCP (eMMC + LPDDR3) | 8 | 1 | -- | Verified
+KMFN10012M-B214 | Samsung | eMCP (eMMC + LPDDR3) | 8 | 1 | -- | Verified
+THGBMDG5D1LBAIL | Kioxia | eMMC 5.0 | 4 | -- | 153FBGA | Verified
+THGBMNG5D1LBAIT | Kioxia | eMMC 5.0 | 4 | -- | 153FBGA | Verified
+THGBMNG5D1LBAIL | Kioxia | eMMC 5.0 | 4 | -- | 153FBGA | Verified
+THGBMFG6C1LBAIL | Kioxia | eMMC 5.1 | 8 | -- | 153FBGA | Verified
+THGBMHG6C1LBAIL | Kioxia | eMMC 5.1 | 8 | -- | 153FBGA | Verified
+THGBMJG6C1LBAIL | Kioxia | eMMC 5.1 | 8 | -- | 153FBGA | Verified
+THGBMFG7C1LBAIL | Kioxia | eMMC 5.1 | 16 | -- | 153FBGA | Verified
+THGBMHG7C1LBAIL | Kioxia | eMMC 5.1 | 16 | -- | 153FBGA | Verified
+THGBMJG7C1LBAIL | Kioxia | eMMC 5.1 | 16 | -- | 153FBGA | Verified
+THGAMRG7T13BAIL | Kioxia | eMMC 5.1 | 16 | -- | 153FBGA | Verified
+THGAMRG8T13BAIL | Kioxia | eMMC 5.1 | 32 | -- | 153FBGA | Verified
+THGBMHG9C4LBAIR | Kioxia | eMMC 5.1 | 64 | -- | 153FBGA | Verified
+THGAMRG9T23BAIL | Kioxia | eMMC 5.1 | 64 | -- | 153FBGA | Verified
+THGAMRT0T43BAIR | Kioxia | eMMC 5.1 | 128 | -- | 153FBGA | Verified
+THGBMJG6C1LBAU7 | Kioxia | eMMC 5.1 | 8 | -- | 153FBGA | Verified
+THGBMJG7C2LBAU8 | Kioxia | eMMC 5.1 | 16 | -- | 153FBGA | Verified
+THGBMJG8C4LBAU8 | Kioxia | eMMC 5.1 | 32 | -- | 153FBGA | Verified
+JWA6O | Micron | eMMC | 8 | -- | BGA-153 | Verified
+JWB11 | Micron | eMMC | 8 | -- | BGA-153 | Verified
+JZ072 | Micron | eMMC | 8 | -- | BGA-153 | Verified
+JZ099 | Micron | eMMC | 8 | -- | BGA-153 | Verified
+JY941 | Micron | eMMC | 8 | -- | BGA-153 | Verified
+JY932 | Micron | eMCP (eMMC + LPDDR3) | 16 | 2 | 221-FBGA | Verified
+JY950 | Micron | eMMC | 16 | -- | BGA-153 | Verified
+JZ008 | Micron | eMMC | 16 | -- | BGA-153 | Verified
+JZ011 | Micron | eMMC | 16 | -- | BGA-153 | Verified
+JZ021 | Micron | eMMC | 16 | -- | BGA-153 | Verified
+JZ022 | Micron | eMMC | 16 | -- | BGA-153 | Verified
+JZ024 | Micron | eMMC | 16 | -- | BGA-153 | Verified
+JZ032 | Micron | eMMC | 16 | -- | BGA-153 | Verified
+JZ033 | Micron | eMMC | 16 | -- | BGA-153 | Verified
+JZ041 | Micron | eMMC | 16 | -- | BGA-153 | Verified
+JZ046 | Micron | eMMC | 16 | -- | BGA-153 | Verified
+JZ088 | Micron | eMMC | 16 | -- | BGA-153 | Verified
+JZ089 | Micron | eMMC | 16 | -- | BGA-153 | Verified
+JZ094 | Micron | eMMC | 16 | -- | BGA-153 | Verified
+JZ138 | Micron | eMMC | 16 | -- | BGA-153 | Verified
+JZ932 | Micron | eMMC | 16 | -- | BGA-153 | Verified
+JZ003 | Micron | eMMC | 32 | -- | BGA-153 | Verified
+JZ004 | Micron | eMMC | 32 | -- | BGA-153 | Verified
+JZ007 | Micron | eMMC | 32 | -- | BGA-153 | Verified
+JZ012 | Micron | eMMC | 32 | -- | BGA-153 | Verified
+JZ013 | Micron | eMMC | 32 | -- | BGA-153 | Verified
+JZ014 | Micron | eMMC | 32 | -- | BGA-153 | Verified
+JZ015 | Micron | eMCP | 32 | 3 | BGA-153 | Verified
+JZ016 | Micron | eMMC | 32 | -- | BGA-153 | Verified
+JZ017 | Micron | eMMC | 32 | -- | BGA-153 | Verified
+JZ018 | Micron | eMMC | 32 | -- | BGA-153 | Verified
+JZ019 | Micron | eMMC | 32 | -- | BGA-153 | Verified
+JZ025 | Micron | eMMC | 32 | -- | BGA-153 | Verified
+JZ029 | Micron | eMMC | 32 | -- | BGA-153 | Verified
+JZ030 | Micron | eMMC | 32 | -- | BGA-153 | Verified
+JZ031 | Micron | eMMC | 32 | -- | BGA-153 | Verified
+JZ035 | Micron | eMMC | 32 | -- | BGA-153 | Verified
+JZ036 | Micron | eMMC | 32 | -- | BGA-153 | Verified
+JZ038 | Micron | eMMC | 32 | -- | BGA-153 | Verified
+JZ042 | Micron | eMMC | 32 | -- | BGA-153 | Verified
+JZ045 | Micron | eMMC | 32 | -- | BGA-153 | Verified
+JZ050 | Micron | eMMC | 32 | -- | BGA-153 | Verified
+JZ051 | Micron | eMMC | 32 | -- | BGA-153 | Verified
+JZ083 | Micron | eMMC | 32 | -- | BGA-153 | Verified
+JZ087 | Micron | eMMC | 32 | -- | BGA-153 | Verified
+JZ092 | Micron | eMMC | 32 | -- | BGA-153 | Verified
+JZ023 | Micron | eMMC | 64 | -- | BGA-153 | Verified
+JZ040 | Micron | eMMC | 64 | -- | BGA-153 | Verified
+JZ043 | Micron | eMMC | 64 | -- | BGA-153 | Verified
+JZ047 | Micron | eMMC | 64 | -- | BGA-153 | Verified
+JZ048 | Micron | eMMC | 64 | -- | BGA-153 | Verified
+JZ049 | Micron | eMMC | 64 | -- | BGA-153 | Verified
+JZ052 | Micron | eMMC | 64 | -- | BGA-153 | Verified
+JZ053 | Micron | eMMC | 64 | -- | BGA-153 | Verified
+JZ054 | Micron | eMMC | 64 | -- | BGA-153 | Verified
+JZ055 | Micron | eMMC | 64 | -- | BGA-153 | Verified
+JZ060 | Micron | eMMC | 64 | -- | BGA-153 | Verified
+JZ062 | Micron | eMMC | 64 | -- | BGA-153 | Verified
+JZ066 | Micron | eMMC | 64 | -- | BGA-153 | Verified
+JZ069 | Micron | eMMC | 64 | -- | BGA-153 | Verified
+JZ075 | Micron | eMMC | 64 | -- | BGA-153 | Verified
+JZ086 | Micron | eMMC | 64 | -- | BGA-153 | Verified
+JZ090 | Micron | eMMC | 64 | -- | BGA-153 | Verified
+JZ095 | Micron | eMMC | 64 | -- | BGA-153 | Verified
+JZ109 | Micron | eMMC | 64 | -- | BGA-153 | Verified
+JZ128 | Micron | eMMC | 64 | -- | BGA-153 | Verified
+JZ160 | Micron | eMMC | 64 | -- | BGA-153 | Verified
+JZ167 | Micron | eMMC | 64 | -- | BGA-153 | Verified
+JZ168 | Micron | eMMC | 64 | -- | BGA-153 | Verified
+JZ177 | Micron | eMMC | 64 | -- | BGA-153 | Verified
+JZ178 | Micron | eMMC | 64 | -- | BGA-153 | Verified
+JZ179 | Micron | eMMC | 64 | -- | BGA-153 | Verified
+JZ185 | Micron | eMMC | 64 | -- | BGA-153 | Verified
+JZ186 | Micron | eMMC | 64 | -- | BGA-153 | Verified
+JZ481 | Micron | eMMC | 64 | -- | BGA-153 | Verified
+JZ056 | Micron | eMMC | 128 | -- | BGA-153 | Verified
+JZ057 | Micron | eMMC | 128 | -- | BGA-153 | Verified
+JZ064 | Micron | eMMC | 128 | -- | BGA-153 | Verified
+JZ065 | Micron | eMMC | 128 | -- | BGA-153 | Verified
+JZ084 | Micron | eMMC | 128 | -- | BGA-153 | Verified
+JZ085 | Micron | eMMC | 128 | -- | BGA-153 | Verified
+JZ100 | Micron | eMMC | 128 | -- | BGA-153 | Verified
+JZ103 | Micron | eMMC | 128 | -- | BGA-153 | Verified
+JZ150 | Micron | eMMC | 128 | -- | BGA-153 | Verified
+JZ151 | Micron | eMMC | 128 | -- | BGA-153 | Verified
+JZ152 | Micron | eMMC | 128 | -- | BGA-153 | Verified
+JZ153 | Micron | eMMC | 128 | -- | BGA-153 | Verified
+JZ154 | Micron | eMMC | 128 | -- | BGA-153 | Verified
+JZ159 | Micron | eMMC | 128 | -- | BGA-153 | Verified
+JZ180 | Micron | eMMC | 128 | -- | BGA-153 | Verified
+JZ187 | Micron | eMMC | 128 | -- | BGA-153 | Verified
+JZ188 | Micron | eMMC | 128 | -- | BGA-153 | Verified
+JZ242 | Micron | eMMC | 128 | -- | BGA-153 | Verified
+JZ266 | Micron | eMMC | 128 | -- | BGA-153 | Verified
+JZ341 | Micron | eMMC | 128 | -- | BGA-153 | Verified
+JZ360 | Micron | eMMC | 128 | -- | BGA-153 | Verified
+JZ369 | Micron | eMMC | 128 | -- | BGA-153 | Verified
+JZ385 | Micron | eMMC | 128 | -- | BGA-153 | Verified
+JZ386 | Micron | eMMC | 128 | -- | BGA-153 | Verified
+JZ387 | Micron | eMMC | 128 | -- | BGA-153 | Verified
+JZ417 | Micron | eMMC | 128 | -- | BGA-153 | Verified
+JZ435 | Micron | eMMC | 128 | -- | BGA-153 | Verified
+JZ496 | Micron | eMMC | 128 | -- | BGA-153 | Verified
+JZ068 | Micron | eMMC | 256 | -- | BGA-153 | Verified
+JZ348 | Micron | eMMC | 256 | -- | BGA-153 | Verified
+JZ418 | Micron | eMMC | 256 | -- | BGA-153 | Verified
+JZ479 | Micron | eMMC | 256 | -- | BGA-153 | Verified
+JZ540 | Micron | eMMC | 256 | -- | BGA-153 | Verified
+JZ566 | Micron | eMMC | 256 | -- | BGA-153 | Verified
+JZ067 | Micron | eMMC 5.1 | 128 | -- | BGA-153 | Verified
+YMEC6A2TB1A2C3 | YMTC | eMMC 5.1 | 32 | -- | BGA-153 | Verified
+YMEC7A2TB1A2C3 | YMTC | eMMC 5.1 | 64 | -- | BGA-153 | Verified
+YMEC8A2TB1A2C3 | YMTC | eMMC 5.1 | 128 | -- | BGA-153 | Verified
+YMEC9A2TB3A2C3 | YMTC | eMMC 5.1 | 256 | -- | BGA-153 | Verified
+YMEC7A21B2A2C3 | YMTC | eMMC 5.1 | 64 | -- | BGA-153 | Verified
+YMUS9A1TC3A2C1 | YMTC | UFS | 256 | -- | BGA-153 | Verified
+16EMCP08-EL3CV100 | Kingston | eMCP | 16 | 1 | -- | Verified
+16EMCP16-EL3CV100 | Kingston | eMCP | 16 | 2 | -- | Verified
+16EMCP08-EL3BT527 | Kingston | eMCP | 16 | 1 | -- | Verified
+16EMCP16-EL3BT527 | Kingston | eMCP | 16 | 2 | -- | Verified
+16EMCP16-EL3DT527 | Kingston | eMCP | 16 | 2 | -- | Verified
+16EMCP16-NL3DT527 | Kingston | eMCP | 16 | 2 | -- | Verified
+16EMCP16-NL3E527 | Kingston | eMCP | 16 | 2 | -- | Verified
+16EMCP16-ML3BM500 | Kingston | eMCP | 16 | 2 | -- | Verified
+16MCP16-EGM610 | Kingston | eMCP | 16 | 2 | -- | Verified
+16MCP16-NL3DT527 | Kingston | eMCP | 16 | 2 | -- | Verified
+16MCP16-NL3E527 | Kingston | eMCP | 16 | 2 | -- | Verified
+16MCP16-ML3BM500 | Kingston | eMCP | 16 | 2 | -- | Verified
+16MCP16-3GM610 | Kingston | eMCP | 16 | 2 | -- | Verified
+16EMCP08-EL3DT527 | Kingston | eMCP | 16 | 1 | -- | Verified
+16EMCP16-EL3DTB28 | Kingston | eMCP | 16 | 2 | -- | Verified
+16EMCP08-NL3DT527 | Kingston | eMCP | 16 | 1 | -- | Verified
+KMDX60018M | Samsung | eMCP | 32 | 3 | -- | Verified
+KMGD6001BM | Samsung | eMCP | 32 | 3 | -- | Verified
+KMGX6001BM | Samsung | eMCP | 32 | 3 | -- | Verified
+KMR21000BM | Samsung | eMCP | 32 | 3 | -- | Verified
+KMRD60014M | Samsung | eMCP | 32 | 4 | -- | Verified
+KMRX1000BM | Samsung | eMCP | 32 | 3 | -- | Verified
+KMRX10014M | Samsung | eMCP | 32 | 4 | -- | Verified
+KMRX60014M | Samsung | eMCP | 32 | 4 | -- | Verified
+KMI4Z000MM | Samsung | eMCP | 32 | 2 | -- | Verified
+KMQ4Z0013M | Samsung | eMCP | 32 | 2 | -- | Verified
+KMR4Z0001A | Samsung | eMCP | 32 | 2 | -- | Verified
+KMR4Z0001M | Samsung | eMCP | 32 | 2 | -- | Verified
+KM4X6001KM | Samsung | eMCP | 32 | 2 | -- | Verified
+SDADL28P-32G | SanDisk | eMCP | 32 | 2 | BGA-153 | Verified
+FEMDNN004G-58A42 | FORESEE | eMMC | 4 | -- | FBGA-153 | Verified
+FEMDNN008G-08A39 | FORESEE | eMMC 5.1 | 8 | -- | FBGA-153 | Verified
+FEMDNN016G-58A43 | FORESEE | eMMC | 16 | -- | FBGA-153 | Verified
+FEMDNN032G-58K73 | FORESEE | eMMC | 32 | -- | FBGA-153 | Verified
+FEMDNN064G-58K72 | FORESEE | eMMC | 64 | -- | FBGA-153 | Verified
+FEMDNN064G-C9A61 | FORESEE | eMMC 5.1 | 64 | -- | FBGA-153 | Verified
+FEMDNN064G-A3A56 | FORESEE | eMMC 5.1 | 64 | -- | FBGA153 | Verified
+FEMDNN256G-A3A56 | FORESEE | eMMC 5.1 | 256 | -- | FBGA153 | Verified
+NCEMASLD-32G | FORESEE | eMMC | 32 | -- | FBGA-153 | Verified
+KM2L9001CM-B518 | Samsung | uMCP (UFS + LPDDR4X) | 128 | 6 | -- | Verified
+KM3V6001CM-B705 | Samsung | uMCP (UFS 2.1) | 128 | 4 | 254FBGA | Verified
+KM8L9001JM-B624 | Samsung | uMCP (UFS 2.2) | 128 | 8 | 254FBGA | Verified
+KM8F9001JM-B813 | Samsung | uMCP (UFS) | 256 | 8 | -- | Verified
+KM8F8001JM-B813 | Samsung | uMCP (UFS) | 256 | 8 | -- | Verified
+KM8F9001JN-B813 | Samsung | uMCP (UFS) | 256 | 8 | -- | Verified
+KM8F9001MM-B830 | Samsung | uMCP (UFS 2.2 + LPDDR4X) | 256 | 12 | -- | Verified
+KM8F8001JM-BC01 | Samsung | uMCP (UFS) | 256 | 8 | -- | Verified
+K4UCE3Q4AA-MGCL | Samsung | LPDDR4X RAM | -- | 8 | BGA-200 | Verified
+KM5H80018M-B424 | Samsung | uMCP (UFS 2.1 + LPDDR4X) | 64 | 3 | BGA-254 | Verified
+KMHC40010M-A810 | Samsung | uMCP (UFS + LPDDR4) | 64 | 4 | BGA-254 | Verified
+KM2V8001CM-B707 | Samsung | uMCP (UFS 2.1 + LPDDR4X) | 128 | 6 | BGA-254 | Verified
+KMAS9001PM-BC02 | Samsung | uMCP (UFS 3.1 + LPDDR5) | 256 | 8 | BGA-297 | Verified
+KMAG9001PM-B814 | Samsung | uMCP (UFS 3.1 + LPDDR5) | 128 | 8 | BGA-297 | Verified
+KM5V7001DM-B621 | Samsung | uMCP (UFS 2.1 + LPDDR4X) | 128 | 4 | BGA-254 | Verified
+KM5P8001DM-B424 | Samsung | uMCP (UFS 2.1 + LPDDR4X) | 64 | 4 | BGA-254 | Verified
+KM8V7001JM-B810 | Samsung | uMCP (UFS 2.1 + LPDDR4X) | 128 | 8 | BGA-254 | Verified
+KM8V8001LM-B813 | Samsung | uMCP (UFS 2.1 + LPDDR4X) | 128 | 10 | BGA-254 | Verified
+KM2F8001CM-B707 | Samsung | uMCP (UFS 2.1 + LPDDR4X) | 256 | 6 | BGA-254 | Verified
+KM5V8001DM-B622 | Samsung | uMCP (UFS 2.1 + LPDDR4X) | 128 | 4 | BGA-254 | Verified
+KM8V9001JM-B813 | Samsung | uMCP (UFS 2.2 + LPDDR4X) | 128 | 8 | BGA-254 | Verified
+H9HQ16ACPMMDAR-KEM | SK Hynix | uMCP (UFS 2.1 + LPDDR4X) | 128 | 4 | BGA-254 | Verified
+H9HQ53AECMMDAR-KMM | SK Hynix | uMCP (UFS 2.1 + LPDDR4X) | 64 | 6 | BGA-254 | Verified
+H9HQ15AECMADAR-KEM | SK Hynix | uMCP (UFS 2.1 + LPDDR4X) | 128 | 6 | BGA-254 | Verified
+H9HQ54ADKMMDAR-KEM | SK Hynix | uMCP (UFS 2.2 + LPDDR4X) | 64 | 3 | BGA-254 | Verified
+H9HQ16AECMMDAR-KMM | SK Hynix | uMCP (UFS 2.1 + LPDDR4X) | 128 | 6 | BGA-254 | Verified
+H9HQ16AECMMDAR-KEM | SK Hynix | uMCP (UFS 2.1 + LPDDR4X) | 128 | 6 | BGA-254 | Verified
+H9HQ21AFAMADAR-KEM | SK Hynix | uMCP (UFS 2.1 + LPDDR4X) | 256 | 8 | BGA-254 | Verified
+H9HQ15AFAMBDAR-KEM | SK Hynix | uMCP (UFS 2.1 + LPDDR4X) | 128 | 8 | BGA-254 | Verified
+MT29VZZZBD9FQKPR-046 W.G9J | Micron | uMCP (UFS + LPDDR4X) | 128 | 6 | BGA-254 | Verified
+MT29VZZZCDAFQKWL-046 W.G0L | Micron | uMCP (UFS 2.1 + LPDDR4X) | 256 | 8 | BGA-254 | Verified
+MT29VZZZAD8FQKSL-046 W.12H | Micron | uMCP (UFS + LPDDR4X) | 64 | 4 | BGA-254 | Verified
+MT29VZZZBD9GQFPR-046 W.9Q9 | Micron | eMCP (eMMC + LPDDR4X) | 128 | 6 | BGA-254 | Verified
+MT29VZZZCD9FQKPR-046 W.G9L | Micron | uMCP (UFS 2.1 + LPDDR4X) | 128 | 8 | BGA-254 | Verified
+MT29VZZZAD9FQFSM-046 W.G9K | Micron | uMCP (UFS + LPDDR4X) | 128 | 4 | BGA-254 | Verified
+MT30AZZZDDAZTPEQ-031 W.13Q | Micron | uMCP (UFS 3.1 + LPDDR5) | 256 | 12 | BGA-297 | Verified
+H9HQ22AECMMD | SK Hynix | uMCP | 512 | 6 | BGA-254 | Verified
+H9QT1G6DN6 | SK Hynix | uMCP | 256 | 8 | BGA-254 | ANDAZA
+H9HP16AECMMDAR | SK Hynix | eMCP | 128 | 6 | BGA-254 | Verified
+H9HQ15AFAMBD | SK Hynix | uMCP | 128 | 8 | BGA-254 | Verified
+H9HQ16AFAMMDAR | SK Hynix | uMCP | 128 | 8 | BGA-254 | Verified
+H9QT0G6CN6 | SK Hynix | uMCP | 128 | 8 | BGA-254 | ANDAZA
+H9QT0GECN6 | SK Hynix | uMCP | 128 | 6 | BGA-254 | ANDAZA
+KM3V6001CA | Samsung | eMCP (eMMC 5.1) | 128 | 6 | 254FBGA | Verified
+KM3V6001CB | Samsung | eMCP (eMMC 5.1) | 128 | 6 | 254FBGA | Verified
+KM5L9000CM | Samsung | uMCP | 128 | 6 | 254FBGA | Verified
+KM8L9001JA | Samsung | uMCP | 128 | 8 | 254FBGA | Verified
+FEMDNN128G-A3A56 | FORESEE | eMMC 5.1 | 128 | -- | FBGA153 | Verified
+H26T87001CMR | SK Hynix | eMMC | 128 | -- | BGA-153 | Verified
+HN8T061ZGK | SK Hynix | UFS | 128 | -- | BGA-153 | Verified
+HN8T062EHK | SK Hynix | UFS | 128 | -- | BGA-153 | Verified
+KLMDG4UCTA | Samsung | eMMC 5.1 | 128 | -- | BGA-153 | Verified
+KLMDG4UCTB | Samsung | eMMC 5.1 | 128 | -- | BGA-153 | Verified
+KLUDG4UHDB | Samsung | UFS | 128 | -- | BGA-95 | Verified
+KLUDG8J1EB | Samsung | UFS | 128 | -- | BGA-95 | Verified
+KLUDG8V1EE | Samsung | UFS | 128 | -- | BGA-95 | Verified
+KLUDGAG1BD | Samsung | UFS | 128 | -- | BGA-95 | Verified
+SDINADFA-128 | SanDisk | eMMC | 128 | -- | BGA-153 | Verified
+YMEC8A2TB3A2C3 | YMTC | eMMC 5.1 | 128 | -- | BGA-153 | Verified
+THGBF7T0L8LBATA | Kioxia | UFS | 128 | -- | FBGA-153 | Verified
+H9AG9G5ANB | SK Hynix | eMCP | 64 | -- | BGA-221 | Verified
+H9HP52ACPMMD | SK Hynix | eMCP | 64 | 4 | BGA-254 | Verified
+H9HP52ADAMAD | SK Hynix | eMCP | 64 | 3 | BGA-254 | Verified
+H9HP52AECMMD | SK Hynix | eMCP | 64 | 6 | BGA-254 | Verified
+H9HP53ACPMMD | SK Hynix | eMCP | 64 | 4 | BGA-254 | Verified
+H9HQ53ADAMMD | SK Hynix | uMCP | 64 | 3 | BGA-254 | Verified
+H9TQ53ACLTMC | SK Hynix | eMCP | 64 | 4 | BGA-221 | Verified
+H9AG8GDMNB | SK Hynix | eMCP | 32 | 3 | BGA-221 | Verified
+H9HP26ACPMMD | SK Hynix | eMCP | 32 | 4 | BGA-254 | Verified
+H9HP27ADAMAD | SK Hynix | eMCP | 32 | 3 | BGA-254 | Verified
+H9TQ26ACLTMCUR | SK Hynix | eMCP | 32 | 4 | BGA-221 | Verified
+H9TQ26ADFTACUR | SK Hynix | eMCP | 32 | 3 | BGA-221 | Verified
+H9TQ26ADFTBCUR | SK Hynix | eMCP | 32 | 3 | BGA-221 | Verified
+H9TQ27ADFTMCUR | SK Hynix | eMCP | 32 | 3 | BGA-221 | Verified
+KM4X60002M | Samsung | eMCP | 32 | 3 | -- | Verified
+H9HP27ABUMMD | SK Hynix | eMCP | 32 | 2 | BGA-254 | Verified
+H9TQ26ABJTMCUR | SK Hynix | eMCP | 32 | 2 | BGA-221 | Verified
+H9TQ26ABLDMCUR | SK Hynix | eMCP | 32 | 2 | BGA-221 | Verified
+KMQX10013M | Samsung | eMCP | 32 | 2 | -- | Verified
+TYR0IH331667RB | Toshiba | eMCP | 32 | 2 | -- | Verified
+H9TQ17ABJTACUR | SK Hynix | eMCP | 16 | 2 | BGA-221 | Verified
+H9TQ17ABJTBCUR | SK Hynix | eMCP | 16 | 2 | BGA-221 | Verified
+H9TQ17ABJTMCUR | SK Hynix | eMCP | 16 | 2 | BGA-221 | Verified
+H9TQ17ADFTACUR | SK Hynix | eMCP | 16 | 3 | BGA-221 | Verified
+H9TQ18ABJTMCUR | SK Hynix | eMCP | 16 | 2 | BGA-221 | Verified
+KMGE6001BM | Samsung | eMCP | 16 | 3 | -- | Verified
+KMQ310013M | Samsung | eMCP | 16 | 2 | -- | Verified
+KMQ820013M | Samsung | eMCP | 16 | 2 | 221FBGA | Verified
+KMQE10013M | Samsung | eMCP | 16 | 2 | 221FBGA | Verified
+KMR310001M | Samsung | eMCP | 16 | 2 | -- | Verified
+KMR31000BA | Samsung | eMCP | 16 | 3 | -- | Verified
+KMR820001M | Samsung | eMCP | 16 | 2 | -- | Verified
+KMR8X0001A | Samsung | eMCP | 16 | 2 | -- | Verified
+KMRE1000BM | Samsung | eMCP | 16 | 3 | -- | Verified
+KMQ310013B | Samsung | eMCP | 16 | 2 | -- | Verified
+H26M64208FMR | SK Hynix | eMMC | 32 | -- | BGA-153 | Verified
+H28U64222MMR | SK Hynix | UFS | 16 | -- | BGA-153 | Verified
+KLMBG4GEND | Samsung | eMMC 5.0 | 32 | -- | BGA-153 | Verified
+KLMBG4WEBD | Samsung | eMMC | 32 | -- | BGA-153 | Verified
+KLUBG4G1BD | Samsung | UFS | 32 | -- | BGA-95 | Verified
+KLUBG4G1CE | Samsung | UFS | 32 | -- | BGA-95 | Verified
+KMVWU000LM | Samsung | eMCP | 32 | 0.0625 | -- | Verified
+SDINADFA-32 | SanDisk | eMMC | 32 | -- | BGA-153 | Verified
+THGBMFG8C4LBAIR | Kioxia | eMMC 5.1 | 32 | -- | BGA-153 | Verified
+YMUS6A4TB1A2C1 | YMTC | UFS | 32 | -- | BGA-153 | Verified
+KMDH6001DM-B422 | Samsung | eMCP (eMMC 5.1 + LPDDR4X) | 64 | 4 | 254FBGA | Verified
+KMDV6001DM-B620 | Samsung | eMCP (eMMC 5.1 + LPDDR4X) | 128 | 4 | 254FBGA | Verified
+KMGP6001BM-B514 | Samsung | eMCP | 64 | 3 | 221FBGA | Verified
+KMH60011CM-B515 | Samsung | eMCP | 64 | 3 | -- | Verified
+KMRC1000BM-B809 | Samsung | eMCP (eMMC 5.1 + LPDDR3) | 64 | 3 | 221FBGA | Verified
+KMRC10014M-B809 | Samsung | eMCP | 64 | 4 | 221FBGA | Verified
+KMR8X0001M-B608 | Samsung | eMCP | 16 | 2 | -- | Verified
+KMR820001M-B609 | Samsung | eMCP | 16 | 2 | -- | Verified
+KMQ31000SM-B417 | Samsung | eMCP | 16 | 2 | -- | Verified
+KMQ310006A-B419 | Samsung | eMCP | 16 | 2 | -- | Verified
+KMFE60012M-B214 | Samsung | eMCP | 16 | 1 | 221FBGA | Verified
+KMFN60012M-B214 | Samsung | eMCP | 8 | 1 | -- | Verified
+KLMAG2WE4A-A001 | Samsung | eMMC 4.41 | 16 | -- | BGA-169 | Verified
+TYR0IH331677RB | Toshiba | eMCP | 32 | 2 | -- | Verified
+TYEOHH221659RA | Toshiba | eMCP | 32 | 2 | -- | Verified
+TYEOHH221657RA | Toshiba | eMCP | 32 | 2 | -- | Verified
+TYEOHH221658RA | Toshiba | eMCP | 32 | 2 | -- | Verified
+TYEOHH221668RA | Toshiba | eMCP | 32 | 2 | -- | Verified
+TYE0HH221668RA | Toshiba | eMCP | 32 | 2 | -- | Verified
+TYE0HH231659RA | Toshiba | eMCP | 32 | 2 | -- | Verified
+TYD0HH231632RC | Toshiba | eMCP | 32 | 2 | -- | Verified
+TYD0HH121662RA | Toshiba | eMCP | 32 | 2 | -- | Verified
+TYE01H231658RA | Toshiba | eMCP | 32 | 2 | -- | Verified
+SDADF4AP-32G | SanDisk | eMCP | 32 | 2 | BGA-153 | Verified
+SDADL2AP-16G | SanDisk | eMCP | 16 | 2 | BGA-153 | Verified
+16EMCP08-EL3DTB28 | Kingston | eMCP | 16 | 1 | -- | Verified
+16EMCP08-NL3E527 | Kingston | eMCP | 16 | 1 | -- | Verified
+KLUF8RFDA | Samsung | UFS 3.1 | 512 | -- | BGA-95 | Verified
+SDINFD04-512G | SanDisk | UFS 3.1 | 512 | -- | BGA-153 | Verified
+KLMEG8UCTA | Samsung | eMMC 5.1 | 256 | -- | BGA-153 | Verified
+KLUEG4U1ED | Samsung | UFS 3.0 | 256 | -- | BGA-95 | Verified
+KLUEG8U1EA | Samsung | UFS 2.1 | 256 | -- | BGA-95 | Verified
+KLUF8RHDA | Samsung | UFS 3.1 | 256 | -- | BGA-95 | Verified
+KM5V0001DM | Samsung | uMCP | 256 | 8 | BGA-254 | Verified
+H9TQ64A8GTMC | SK Hynix | eMCP | 8 | 1 | BGA-221 | Verified
+H9TQ64ABJTMC | SK Hynix | eMCP | 8 | 2 | BGA-221 | Verified
+JZ216 | Micron | eMMC 5.1 | 128 | -- | BGA-153 | Verified
+JZ736 | Micron | eMMC 5.1 | 128 | -- | BGA-153 | Verified
+JZ828 | Micron | eMMC 5.1 | 128 | -- | BGA-153 | Verified
+KLMDG4JETD | Samsung | eMMC 5.1 | 128 | -- | BGA-153 | Verified
+KLMDG8JENB | Samsung | eMMC 5.0 | 128 | -- | BGA-153 | Verified
+KLUDG4U1EA | Samsung | UFS 2.1 | 128 | -- | BGA-95 | Verified
+KLUF4RHDA | Samsung | UFS 3.1 | 512 | -- | BGA-95 | Verified
+MTFC128GAKAECN | Micron | eMMC 5.1 | 128 | -- | BGA-153 | Verified
+MTFC128GAPALNS | Micron | eMMC 5.1 | 128 | -- | BGA-153 | Verified
+NW267 | Micron | eMMC 5.1 | 128 | -- | -- | Verified
+NW658 | Micron | eMMC 5.1 | 128 | -- | -- | Verified
+THGAF4G9N4LBAIR | Kioxia | UFS 2.1 | 64 | -- | FBGA-153 | Verified
+H9TQ32A6BTMC | SK Hynix | eMCP | 4 | -- | BGA-221 | Verified
+JWA38 | Micron | eMMC 5.1 | 64 | -- | BGA-153 | Verified
+JWB27 | Micron | eMMC 5.1 | 64 | -- | BGA-153 | Verified
+JZ115 | Micron | eMMC 5.1 | 64 | -- | BGA-153 | Verified
+JZ512 | Micron | eMMC 5.1 | 64 | -- | BGA-153 | Verified
+JZ671 | Micron | eMMC 5.1 | 64 | -- | BGA-153 | Verified
+H26M62002JPR | SK Hynix | eMMC 5.1 | 32 | -- | FBGA-153 | Verified
+H26M78208CMRQ | SK Hynix | eMMC 5.1 | 64 | -- | FBGA-153 | Verified
+H26M78208CMRA | SK Hynix | eMMC 5.1 | 64 | -- | FBGA-153 | Verified
+H26M78208CMRI | SK Hynix | eMMC 5.1 | 64 | -- | FBGA-153 | Verified
+H26M78208CMRN | SK Hynix | eMMC 5.1 | 64 | -- | FBGA-153 | Verified
+H26M64208EMRQ | SK Hynix | eMMC 5.1 | 32 | -- | FBGA-153 | Verified
+H26M64208EMRA | SK Hynix | eMMC 5.1 | 32 | -- | FBGA-153 | Verified
+H26M64208EMRI | SK Hynix | eMMC 5.1 | 32 | -- | FBGA-153 | Verified
+H26M64208EMRN | SK Hynix | eMMC 5.1 | 32 | -- | FBGA-153 | Verified
+H26M52208FPRQ | SK Hynix | eMMC 5.1 | 16 | -- | FBGA-153 | Verified
+H26M52208FPRA | SK Hynix | eMMC 5.1 | 16 | -- | FBGA-153 | Verified
+H26M52208FPRI | SK Hynix | eMMC 5.1 | 16 | -- | FBGA-153 | Verified
+H26M52208FPRN | SK Hynix | eMMC 5.1 | 16 | -- | FBGA-153 | Verified
+H26M41208HPRQ | SK Hynix | eMMC 5.1 | 8 | -- | FBGA-153 | Verified
+H26M41208HPRA | SK Hynix | eMMC 5.1 | 8 | -- | FBGA-153 | Verified
+H26M41208HPRI | SK Hynix | eMMC 5.1 | 8 | -- | FBGA-153 | Verified
+H26M41208HPRN | SK Hynix | eMMC 5.1 | 8 | -- | FBGA-153 | Verified
+NW640 | Micron | eMCP | 32 | 3 | -- | Verified
+SDIN9DW4-32G | SanDisk | eMMC | 32 | -- | BGA-153 | Verified
+H9HP19ABUMMDAR | SK Hynix | eMCP | 16 | 2 | BGA-254 | Verified
+H9TQ17ABJTAC | SK Hynix | eMMC 5.0 | 16 | -- | 153FBGA | Verified
+H9TQ17ABJTBC | SK Hynix | eMMC 5.1 | 16 | -- | 153FBGA | Verified
+H9TQ17ABJTMC | SK Hynix | eMCP | 16 | 2 | 221FBGA | Verified
+H9TQ17ADJTMC | SK Hynix | eMCP | 16 | 3 | BGA-221 | Verified
+JW836 | Micron | eMMC 5.0 | 16 | -- | BGA-153 | Verified
+JW856 | Micron | eMMC 5.1 | 16 | -- | BGA-153 | Verified
+JY058 | Micron | eMCP | 16 | 1 | BGA-153 | Verified
+JY976 | Micron | eMMC 5.1 | 16 | -- | BGA-153 | Verified
+JY997 | Micron | eMMC 5.1 | 16 | -- | BGA-153 | Verified
+JZ881 | Micron | eMMC 5.1 | 16 | -- | BGA-153 | Verified
+MTFC16GAKAECN | Micron | eMMC 5.0 | 16 | -- | BGA-153 | Verified
+MTFC16GAPALBH | Micron | eMMC 5.1 | 16 | -- | BGA-153 | Verified
+KLMAG1JENB | Samsung | eMMC 5.1 | 16 | -- | BGA-153 | Verified
+KLMAG1JETD | Samsung | eMMC 5.1 | 16 | -- | BGA-153 | Verified
+KLMAG2GE4A | Samsung | eMMC 5.0 | 16 | -- | BGA-153 | Verified
+KLMAG2GEAC | Samsung | eMMC 5.0 | 16 | -- | BGA-153 | Verified
+KLMAG2GEND | Samsung | eMMC 5.0 | 16 | -- | BGA-153 | Verified
+KLMAG2GESD | Samsung | eMMC 5.1 | 16 | -- | BGA-153 | Verified
+KLMAG2JENB | Samsung | eMMC 5.0 | 16 | -- | BGA-153 | Verified
+KLMAG4FEJA | Samsung | eMMC 5.0 | 16 | -- | BGA-153 | Verified
+KMF820012M | Samsung | eMCP | 16 | 2 | -- | Verified
+KMQ310013A | Samsung | eMCP | 16 | 1 | -- | Verified
+KMQX0005A | Samsung | eMCP | 16 | 2 | -- | Verified
+NW351 | Micron | eMMC 5.1 | 16 | -- | -- | Verified
+SDIN9DW4-16G | SanDisk | eMMC | 16 | -- | BGA-153 | Verified
+KLMAG4FE4B-B002 | Samsung | eMMC | 16 | -- | BGA-153 | Verified
+KLMAG4FEAB-B002 | Samsung | eMMC | 16 | -- | BGA-153 | Verified
+KLMAG2GEAC-B002 | Samsung | eMMC | 16 | -- | BGA-153 | Verified
+KLMAG2WEPD-B031 | Samsung | eMMC | 16 | -- | BGA-153 | Verified
+KLMAG4FEAC-B002 | Samsung | eMMC | 16 | -- | BGA-153 | Verified
+KLMAG2GEND-B032 | Samsung | eMMC | 16 | -- | BGA-153 | Verified
+KLMAG1JENB-B031 | Samsung | eMMC | 16 | -- | BGA-153 | Verified
+KLMAGUETD-B041 | Samsung | eMMC | 16 | -- | BGA-153 | Verified
+THGBM8G7A2JBAIR | Kioxia | eMMC | 16 | -- | 153FBGA | Verified
+THGBM8G7A2JBAIS | Kioxia | eMMC | 16 | -- | 153FBGA | Verified
+THGBM8G7A4JBAIR | Kioxia | eMMC | 16 | -- | 153FBGA | Verified
+THGBM8G7A4JBAIS | Kioxia | eMMC | 16 | -- | 153FBGA | Verified
+THGBM8G7C2KBAIJ | Kioxia | eMMC | 16 | -- | 153FBGA | Verified
+THGBM8G7D2KBAIJ | Kioxia | eMMC | 16 | -- | 153FBGA | Verified
+THGBM8G7D2KBAIW | Kioxia | eMMC | 16 | -- | 153FBGA | Verified
+THGBM8G7C2LBAIL | Kioxia | eMMC | 16 | -- | 153FBGA | Verified
+THGBM8G7C2LBAIR | Kioxia | eMMC | 16 | -- | 153FBGA | Verified
+THGBM8G7C2LBAIS | Kioxia | eMMC | 16 | -- | 153FBGA | Verified
+THGBM8G7C2LBAIW | Kioxia | eMMC | 16 | -- | 153FBGA | Verified
+H26M54002EMR | SK Hynix | eMMC 5.1 | 16 | -- | BGA-153 | Verified
+H26M54003EMR | SK Hynix | eMMC 5.1 | 16 | -- | BGA-153 | Verified
+H26M52103FMR | SK Hynix | eMMC 5.0 | 16 | -- | 153FBGA | Verified
+H26M52104FMR | SK Hynix | eMMC 5.1 | 16 | -- | BGA-153 | Verified
+SDIN7DU2-16G | SanDisk | eMMC | 16 | -- | BGA-153 | Verified
+SDINSDE2-16G | SanDisk | eMMC | 16 | -- | BGA-153 | Verified
+SDINSDF4-16G | SanDisk | eMMC | 16 | -- | BGA-153 | Verified
+KLMBG4WEBC-C031 | Samsung | eMMC | 32 | -- | BGA-153 | Verified
+KLUBG4G1BD-E0B1 | Samsung | UFS | 32 | -- | BGA-95 | Verified
+KLUBG4G1CE-B0B1 | Samsung | UFS | 32 | -- | BGA-95 | Verified
+KLUBG4G1BD-B0B1 | Samsung | UFS | 32 | -- | BGA-95 | Verified
+KLUBG4WEBD-B0B1 | Samsung | UFS | 32 | -- | BGA-95 | Verified
+THGBM8G8A4JBAIR | Kioxia | eMMC | 32 | -- | 153FBGA | Verified
+THGBM8G8A4JBAIX | Kioxia | eMMC | 32 | -- | 153FBGA | Verified
+THGBM8G8A4KBAIR | Kioxia | eMMC | 32 | -- | 153FBGA | Verified
+THGBM8G8A4KBAIX | Kioxia | eMMC | 32 | -- | 153FBGA | Verified
+THGBM8G8A4KBAIS | Kioxia | eMMC | 32 | -- | 153FBGA | Verified
+THGBM8G8C2LBAIL | Kioxia | eMMC | 32 | -- | 153FBGA | Verified
+THGBM8G8C2LBAIR | Kioxia | eMMC | 32 | -- | 153FBGA | Verified
+THGBM8G8C2LBAIS | Kioxia | eMMC | 32 | -- | 153FBGA | Verified
+THGBM8G8C2LBAIW | Kioxia | eMMC | 32 | -- | 153FBGA | Verified
+THGBM8G8C2LBAIJ | Kioxia | eMMC | 32 | -- | 153FBGA | Verified
+H26M64001EMR | SK Hynix | eMMC 5.1 | 32 | -- | BGA-153 | Verified
+H26M64002EMR | SK Hynix | eMMC 5.1 | 32 | -- | BGA-153 | Verified
+H2MU6412MAR | SK Hynix | UFS | 32 | -- | BGA-95 | Verified
+KLUFG4RHDA | Samsung | UFS 3.1 | 512 | -- | 254FBGA | Verified
+KLUFG8RHDA | Samsung | UFS 3.1 | 512 | -- | 254FBGA | Verified
+KMDC6001DM-B625 | Samsung | eMCP (eMMC 5.1) | 64 | 4 | 254FBGA | Verified
+KLM4G1FETE | Samsung | eMMC 5.1 | 4 | -- | BGA-153 | Verified
+KLM4G1FE3A-A001 | Samsung | eMMC | 4 | -- | BGA-153 | Verified
+KLM4G1FE3A-M001 | Samsung | eMMC | 4 | -- | BGA-153 | Verified
+MTFC4GMDEA | Micron | eMMC 4.41 | 4 | -- | BGA-153 | Verified
+MTFC4GACAAAM | Micron | eMMC | 4 | -- | BGA-153 | Verified
+MTFC4GLWAM-WT | Micron | eMMC | 4 | -- | BGA-153 | Verified
+MTFC4GACAJCN-1M WT | Micron | eMMC | 4 | -- | BGA-153 | Verified
+THGBMAG5A1JBAIR | Kioxia | eMMC 4.5 | 4 | -- | 153FBGA | Verified
+THGBM5G5A1JBAIR | Kioxia | eMMC | 4 | -- | 153FBGA | Verified
+NCEMBS41-04G | FORESEE | eMMC | 4 | -- | 153FBGA | Verified
+KMJ5U000WA | Samsung | eMCP | 4 | 0.75 | 169FBGA | Verified
+KMN5U000FM | Samsung | eMCP | 4 | 0.5 | 162FBGA | Verified
+KMKJS000YA | Samsung | eMCP | 4 | 0.75 | 162FBGA | Verified
+KMK5U000VM | Samsung | eMCP | 4 | 1 | 162FBGA | Verified
+KMK5U000YM | Samsung | eMCP | 4 | 0.75 | 162FBGA | Verified
+KMNJS000ZM | Samsung | eMCP | 4 | 0.5 | 162FBGA | Verified
+KMN5U000ZA | Samsung | eMCP | 4 | 0.5 | 162FBGA | Verified
+THGBMAG6A2JBAIR | Kioxia | eMMC 4.5 | 8 | -- | 153FBGA | Verified
+THGBMDG6C1LBAIL | Kioxia | eMMC | 8 | -- | 153FBGA | Verified
+THGBM5G6A2JBAIR | Kioxia | eMMC 4.41 | 8 | -- | 153FBGA | Verified
+H26M41103HPR | SK Hynix | eMMC 5.0 | 8 | -- | 153FBGA | Verified
+H26M42003GMR | SK Hynix | eMMC 4.5 | 8 | -- | 153FBGA | Verified
+JW810 | Micron | eMMC 5.0 | 8 | -- | 153FBGA | Verified
+JY121 | Micron | eMMC 4.5 | 8 | -- | 153FBGA | Verified
+JY167 | Micron | eMMC 5.0 | 8 | -- | 153FBGA | Verified
+MTFC8GAKAJCN | Micron | eMMC 5.0 | 8 | -- | 153FBGA | Verified
+MTFC8GACAAAM | Micron | eMMC | 8 | -- | 153FBGA | Verified
+MTFC8GLWAM-WT | Micron | eMMC | 8 | -- | 153FBGA | Verified
+MTFC8GLTEA-WT | Micron | eMMC | 8 | -- | 153FBGA | Verified
+MTFC8GLSEA-IT | Micron | eMMC | 8 | -- | 153FBGA | Verified
+MTFC8GAMALBH-AAT | Micron | eMMC | 8 | -- | 153FBGA | Verified
+KLM8G1WEMB-B011 | Samsung | eMMC | 8 | -- | 153FBGA | Verified
+KLM8G1WEPD-B031 | Samsung | eMMC | 8 | -- | 153FBGA | Verified
+KLM8G2FEJA-A002 | Samsung | eMMC 4.41 | 8 | -- | 169FBGA | Verified
+KLM8GGEP-B0E1 | Samsung | eMMC | 8 | -- | 153FBGA | Verified
+KLM8GGET-B001 | Samsung | eMMC | 8 | -- | 153FBGA | Verified
+KLM8GGET-B031 | Samsung | eMMC | 8 | -- | 153FBGA | Verified
+KLM8GGET-B041 | Samsung | eMMC | 8 | -- | 153FBGA | Verified
+KLM8GGET-B0B1 | Samsung | eMMC | 8 | -- | 153FBGA | Verified
+KLM8GGET-B0C1 | Samsung | eMMC | 8 | -- | 153FBGA | Verified
+KLM8GGET-B0E1 | Samsung | eMMC | 8 | -- | 153FBGA | Verified
+KLM8GJEB-B001 | Samsung | eMMC | 8 | -- | 153FBGA | Verified
+KLM8GJEB-B031 | Samsung | eMMC | 8 | -- | 153FBGA | Verified
+KLM8GJEB-B041 | Samsung | eMMC | 8 | -- | 153FBGA | Verified
+SDIN5C2-8G | SanDisk | eMMC 4.41 | 8 | -- | 153FBGA | Verified
+SDIN7DU2-8G | SanDisk | eMMC | 8 | -- | 153FBGA | Verified
+NCEMBS61-08G | FORESEE | eMMC | 8 | -- | 153FBGA | Verified
+NCEMBS41-08G | FORESEE | eMMC | 8 | -- | 153FBGA | Verified
+KMF720012M | Samsung | eMCP | 8 | 1 | 221FBGA | Verified
+KMFE10012M | Samsung | eMCP | 16 | 1 | 221FBGA | Verified
+KMFN10012M | Samsung | eMCP | 8 | 1 | 221FBGA | Verified
+KMFNX0012M | Samsung | eMCP | 8 | 1 | 221FBGA | Verified
+SDIN9DW4-08G | SanDisk | eMMC | 8 | -- | 153FBGA | Verified
+THGBM5G7A2JBAIM | Kioxia | eMMC | 16 | -- | 153FBGA | Verified
+SDIN5C1-16G | SanDisk | eMMC 4.41 | 16 | -- | 153FBGA | Verified
+MTFC16GAPALBH-IT | Micron | eMMC | 16 | -- | 153FBGA | Verified
+NCEMBS61-16G | FORESEE | eMMC | 16 | -- | 153FBGA | Verified
+H26M52003EQR | SK Hynix | eMMC | 16 | -- | 169FBGA | Verified
+KLMAG2GEAC-B031 | Samsung | eMMC 5.0 | 16 | -- | 153FBGA | Verified
+KMDT6000HM-A625 | Samsung | eMCP | 16 | 3 | 144FBGA | Verified
+KMK3U000VM | Samsung | eMCP | 16 | 1 | 186FBGA | Verified
+KMQ5U000SM | Samsung | eMCP | 16 | 1 | 221FBGA | Verified
+KMVTU000LM | Samsung | eMCP | 16 | 0.0625 | 153FBGA | Verified
+KMV3U000CM | Samsung | eMCP | 16 | 0.125 | 169FBGA | Verified
+JW896 | Micron | eMMC 5.0 | 32 | -- | 153FBGA | Verified
+H9TQ18ABJTMC | SK Hynix | eMCP | 16 | 2 | 153FBGA | Verified
+H9TQ26ADFTAC | SK Hynix | eMMC 5.0 | 32 | -- | 153FBGA | Verified
+THGBM5G8A4JBAIM | Kioxia | eMMC | 32 | -- | 153FBGA | Verified
+THGBM9G8T4KBAIG | Kioxia | eMMC | 32 | -- | 153FBGA | Verified
+SDIN7DU2-32G | SanDisk | eMMC | 32 | -- | 153FBGA | Verified
+MTFC32GAKAECN-2M WT | Micron | eMMC | 32 | -- | 153FBGA | Verified
+KMQ210013M | Samsung | eMCP | 32 | 2 | 221FBGA | Verified
+KMQ72000SM | Samsung | eMCP | 8 | 1 | 221FBGA | Verified
+KMR4B0001M | Samsung | eMCP | 32 | 3 | 169FBGA | Verified
+KMRH60014M | Samsung | eMCP | 64 | 4 | 169FBGA | Verified
+KMQ820013M-B419 | Samsung | eMCP | 16 | 2 | 221FBGA | Verified
+MTFC64GAKAECN | Micron | eMMC 5.0 | 64 | -- | 153FBGA | Verified
+MTFC64GAPAKEA-IT | Micron | eMMC | 64 | -- | 153FBGA | Verified
+THGBMJG8C4LBAU7 | Kioxia | eMMC 5.0 | 32 | -- | 153FBGA | Verified
+THGBM9G9T8KBAIG | Kioxia | eMMC | 64 | -- | 153FBGA | Verified
+H26M68003DCR | SK Hynix | eMMC | 32 | -- | 153FBGA | Verified
+SDIN7DU2-64G | SanDisk | eMMC | 64 | -- | 153FBGA | Verified
+KMR5B0001M | Samsung | eMCP | 64 | 4 | 169FBGA | Verified
+KMRC10014M | Samsung | eMCP | 64 | 4 | 169FBGA | Verified
+KMRH60014A | Samsung | eMCP | 64 | 4 | 169FBGA | Verified
+NW643 | Micron | eMCP | 64 | 4 | 169FBGA | Verified
+KMDP60018M-B425 | Samsung | eMCP | 64 | 3 | 254FBGA | Verified
+KMK1U000VM-BA04 | Samsung | eMCP | 64 | 1 | 162FBGA | Verified
+KMDP6001QB | Samsung | eMCP | 64 | -- | 254FBGA | Verified
+KM2H7001CM | Samsung | uMCP | 64 | 6 | 254FBGA | Verified
+SDIN9DW4-64G | SanDisk | eMMC | 64 | -- | 153FBGA | Verified
+KLMDGAWEBD-B031 | Samsung | eMMC 5.0 | 128 | -- | 153FBGA | Verified
+MTFC128GAJAEDN-AIT | Micron | eMMC | 128 | -- | 169 LFBGA | Verified
+KMVIH0001M-8503 | Samsung | eMCP | 256 | 2 | 221FBGA | Verified
+KM5P9001DM-B424 | Samsung | uMCP | 64 | 4 | 254FBGA | Verified
+KLMBG4GEAC-B031 | Samsung | eMMC | 32 | -- | 153FBGA | Verified
+KLMBG4GEAC-B041 | Samsung | eMMC | 32 | -- | 153FBGA | Verified
+KLMBG4GEAC-B0B1 | Samsung | eMMC | 32 | -- | 153FBGA | Verified
+KLMBG4GEAC-B0C1 | Samsung | eMMC | 32 | -- | 153FBGA | Verified
+KLMBG4WEBC-B041 | Samsung | eMMC | 32 | -- | 153FBGA | Verified
+KLMBG4WEBC-B0B1 | Samsung | eMMC | 32 | -- | 153FBGA | Verified
+KLMBG2JENB-B031 | Samsung | eMMC 5.1 | 32 | -- | 153FBGA | Verified
+KLMBG2JENB-B001 | Samsung | eMMC 5.1 | 32 | -- | 153FBGA | Verified
+KLMBG2JENB-B0B1 | Samsung | eMMC 5.1 | 32 | -- | 153FBGA | Verified
+KLMBG2JETD-B031 | Samsung | eMMC 5.1 | 32 | -- | 153FBGA | Verified
+KLMBG2JETD-B001 | Samsung | eMMC 5.1 | 32 | -- | 153FBGA | Verified
+KLMBG8FE4B-B002 | Samsung | eMMC | 32 | -- | 153FBGA | Verified
+KLMBG8FE4B-B031 | Samsung | eMMC | 32 | -- | 153FBGA | Verified
+KLMBG4GEND-B031 | Samsung | eMMC | 32 | -- | 153FBGA | Verified
+KLMBG4GEND-B032 | Samsung | eMMC | 32 | -- | 153FBGA | Verified
+KLMBG4GEND-B041 | Samsung | eMMC | 32 | -- | 153FBGA | Verified
+KLMBG2GEND-B032 | Samsung | eMMC | 32 | -- | 153FBGA | Verified
+KLMBG4JETD-B041 | Samsung | eMMC 5.1 | 32 | -- | 153FBGA | Verified
+KLMBG4JENB-B031 | Samsung | eMMC 5.1 | 32 | -- | 153FBGA | Verified
+KLMBG4JENB-B001 | Samsung | eMMC 5.1 | 32 | -- | 153FBGA | Verified
+KLMBG2GEAC-B001 | Samsung | eMMC | 32 | -- | 153FBGA | Verified
+KLMBG2GEAC-B031 | Samsung | eMMC | 32 | -- | 153FBGA | Verified
+KLMBG2WEMB-B031 | Samsung | eMMC | 32 | -- | 153FBGA | Verified
+KLMBG2WEPD-B031 | Samsung | eMMC | 32 | -- | 153FBGA | Verified
+KLMBG4FE4B-B001 | Samsung | eMMC 4.41 | 32 | -- | 153FBGA | Verified
+KLMBG4FEAB-B002 | Samsung | eMMC | 32 | -- | 153FBGA | Verified
+KLMBG4FEAC-B002 | Samsung | eMMC | 32 | -- | 153FBGA | Verified
+KLUBG4U1EA | Samsung | UFS 2.1 | 32 | -- | 153FBGA | Verified
+KLUBG4J1EB | Samsung | UFS 2.1 | 32 | -- | 153FBGA | Verified
+KLUBG4JEB-B0B1 | Samsung | UFS | 32 | -- | 153FBGA | Verified
+KLUBG4G1BD-B0C1 | Samsung | UFS | 32 | -- | 153FBGA | Verified
+KLUBG4G1BD-B0E1 | Samsung | UFS | 32 | -- | 153FBGA | Verified
+KLUBG4G1CE-B0C1 | Samsung | UFS | 32 | -- | 153FBGA | Verified
+KLUBG4WEBD-B0C1 | Samsung | UFS | 32 | -- | 153FBGA | Verified
+KLUBG4WEBD-B0E1 | Samsung | UFS | 32 | -- | 153FBGA | Verified
+EMMC32G-M525-X01U | Kingston | eMMC 5.0 | 32 | -- | 153FBGA | Verified
+EMMC32G-TB29-90F01 | Kingston | eMMC 5.1 | 32 | -- | 153FBGA | Verified
+EMMC32G-TA29-90F01 | Kingston | eMMC 5.1 | 32 | -- | 153FBGA | Verified
+EMMC32G-TB29-PE90 | Kingston | eMMC 5.1 | 32 | -- | 153FBGA | Verified
+EMMC32G-TA29-PE90 | Kingston | eMMC 5.1 | 32 | -- | 153FBGA | Verified
+EMMC32G-M525 | Kingston | eMMC 5.1 | 32 | -- | 153FBGA | Verified
+EMMC32G-W525 | Kingston | eMMC 5.1 | 32 | -- | 153FBGA | Verified
+EMMC32G-TA29 | Kingston | eMMC 5.1 | 32 | -- | 153FBGA | Verified
+EMMC32G-IB29-PZ90 | Kingston | eMMC | 32 | -- | 153FBGA | Verified
+EMMC32G-TA29-PZ90 | Kingston | eMMC | 32 | -- | 153FBGA | Verified
+EMMC32G-IB29-PE90 | Kingston | eMMC | 32 | -- | 153FBGA | Verified
+KMGX6001BA-B514 | Samsung | eMCP | 32 | 3 | 221FBGA | Verified
+KMGX6001BM-B514 | Samsung | eMCP | 32 | 3 | 221FBGA | Verified
+KMDX60018M-B425 | Samsung | eMCP | 32 | 3 | 254FBGA | Verified
+KMRX10014M-B614 | Samsung | eMCP | 32 | 4 | 169FBGA | Verified
+KMRX1000AM-A614 | Samsung | eMCP | 32 | 3 | 169FBGA | Verified
+KMRD60014M-B512 | Samsung | eMCP | 32 | 4 | 169FBGA | Verified
+KMRX60014M-B614 | Samsung | eMCP | 32 | 4 | 169FBGA | Verified
+KM4X6001KM-B321 | Samsung | eMCP | 32 | 2 | 254FBGA | Verified
+KMGD6001BM-B421 | Samsung | eMCP | 32 | 3 | 221FBGA | Verified
+KMQX10013M-B419 | Samsung | eMCP | 32 | 2 | 221FBGA | Verified
+KMR210008A-A8090Y0 | Samsung | eMCP | 32 | 3 | 221FBGA | Verified
+KMQ420013M-B809 | Samsung | eMCP | 32 | 2 | 221FBGA | Verified
+KMI2U000MA-B800 | Samsung | eMCP | 32 | 2 | 186FBGA | Verified
+KMK2U000VM-B604 | Samsung | eMCP | 32 | 1 | 186FBGA | Verified
+H9TQ26AAETMC | SK Hynix | eMCP | 32 | 1.5 | 169FBGA | Verified
+H9TQ27ADFTMC | SK Hynix | eMCP | 32 | 3 | 169FBGA | Verified
+H9TQ26ADFTBCUR-KUM | SK Hynix | eMCP | 32 | 3 | 221FBGA | Verified
+H9TQ26ABJTACUR-KUM | SK Hynix | eMCP | 32 | 2 | 221FBGA | Verified
+H9TQ26ADFTACUR-KUM | SK Hynix | eMCP | 32 | 3 | 221FBGA | Verified
+H9DP32A4JJBCGR-KEM | SK Hynix | eMCP | 32 | 0.5 | 169FBGA | Verified
+H9DP32A4JJACGR-KEM | SK Hynix | eMCP | 32 | 0.5 | 169FBGA | Verified
+H9DP32A4JJMCGR-KEM | SK Hynix | eMCP | 32 | 0.5 | 169FBGA | Verified
+H9TP32A8JDBCPR-KGM | SK Hynix | eMCP | 32 | 2 | 169FBGA | Verified
+H9TP32A8JDACPR-KGM | SK Hynix | eMCP | 32 | 2 | 169FBGA | Verified
+H9TP32A8JDMCPR-KDM | SK Hynix | eMCP | 32 | 2 | 169FBGA | Verified
+H9TP32A4GDMCPR-KDM | SK Hynix | eMCP | 32 | -- | 169FBGA | Verified
+H9TP32A4GDBCPR-KGM | SK Hynix | eMCP | 32 | -- | 169FBGA | Verified
+H9TP32A4GDCCPR-KGM | SK Hynix | eMCP | 32 | -- | 169FBGA | Verified
+H9TP32A4GDDCPR-KGM | SK Hynix | eMCP | 32 | -- | 169FBGA | Verified
+MTFC32GAKAECN | Micron | eMMC | 32 | -- | 153FBGA | Verified
+MTFC32GAPALBH | Micron | eMMC | 32 | -- | 153FBGA | Verified
+MTFC32GAPALNS | Micron | eMMC | 32 | -- | 153FBGA | Verified
+MTFC32GAKAECN-1M WT | Micron | eMMC | 32 | -- | 153FBGA | Verified
+MTFC32GAPALBH-IT | Micron | eMMC | 32 | -- | 153FBGA | Verified
+JZ002 | Micron | eMMC | 32 | -- | 153FBGA | Verified
+MT29TZZZAD7EKKFB-107 W.97R | Micron | eMCP (eMMC 5.1) | 32 | 2 | 153FBGA | Verified
+THGBMFG8C2LBAIL | Kioxia | eMMC | 32 | -- | 153FBGA | Verified
+THGBMFG8C2LBAIR | Kioxia | eMMC | 32 | -- | 153FBGA | Verified
+THGBMFG8C2LBAIS | Kioxia | eMMC | 32 | -- | 153FBGA | Verified
+THGBMFG8C2LBAIW | Kioxia | eMMC | 32 | -- | 153FBGA | Verified
+THGBMFG8C2LBAIJ | Kioxia | eMMC | 32 | -- | 153FBGA | Verified
+THGBMHG8C2LBAIR | Kioxia | eMMC | 32 | -- | 153FBGA | Verified
+THGBMHG8C2LBAIS | Kioxia | eMMC | 32 | -- | 153FBGA | Verified
+THGBMHG8C2LBAIW | Kioxia | eMMC | 32 | -- | 153FBGA | Verified
+THGBMHG8C2LBAIJ | Kioxia | eMMC | 32 | -- | 153FBGA | Verified
+THGBM9G8T4KBAIR | Kioxia | eMMC | 32 | -- | 153FBGA | Verified
+THGBMBG8D4KBAIS | Kioxia | eMMC | 32 | -- | 153FBGA | Verified
+THGBMBG8D4KBAIW | Kioxia | eMMC | 32 | -- | 153FBGA | Verified
+TYD0FH221618RA | Kioxia | eMCP | 32 | 8 | 221FBGA | Verified
+TYCOFH121597RA | Kioxia | eMCP | 32 | 4 | 221FBGA | Verified
+SDINBDG4-32G-I1 | SanDisk | eMMC 5.1 | 32 | -- | 153FBGA | Verified
+SDINBDG4-32G-XI1 | SanDisk | eMMC 5.1 | 32 | -- | 153FBGA | Verified
+SDINBDA6-32G | SanDisk | eMMC 5.1 | 32 | -- | 153FBGA | Verified
+SDINBDA6-32G-XI1 | SanDisk | eMMC 5.1 | 32 | -- | 153FBGA | Verified
+SDIN8DE2-32G | SanDisk | eMMC | 32 | -- | 153FBGA | Verified
+SDIN7DP4-32G | SanDisk | eMMC | 32 | -- | 153FBGA | Verified
+SDAD28P-32GB | SanDisk | eMCP | 32 | -- | 169FBGA | Verified
+KE4CN2L2SA5H2A | Kingston | eMCP | 32 | 4 | 153FBGA | Verified
+FEMDNN032G-A3A56 | FORESEE | eMMC | 32 | -- | 153FBGA | Verified
+H26M64002HMR | SK Hynix | eMMC | 32 | -- | 153FBGA | Verified
+H26M64208HMR | SK Hynix | eMMC | 32 | -- | 153FBGA | Verified
+KM2V7001CM-B707 | Samsung | uMCP | 128 | 6 | 254FBGA | Verified
+KLMCG4JETD | Samsung | eMMC 5.1 | 64 | -- | 153FBGA | Verified
+KLMCG8GE4A | Samsung | eMMC 5.0 | 64 | -- | 153FBGA | Verified
+KLMCG8GEND | Samsung | eMMC 5.0 | 64 | -- | 153FBGA | Verified
+KLMCG8JENB | Samsung | eMMC 5.0 | 64 | -- | 153FBGA | Verified
+KLMCG8GEND-B031 | Samsung | eMMC 5.0 | 64 | -- | 153FBGA | Verified
+KLMCG8GEAC-B031 | Samsung | eMMC 5.0 | 64 | -- | 153FBGA | Verified
+KLMCG8GESD-B03P | Samsung | eMMC 5.0 | 64 | -- | 153FBGA | Verified
+KLMCG8GESD-B03Q | Samsung | eMMC 5.0 | 64 | -- | 153FBGA | Verified
+KLMCG4JEUD-B04P | Samsung | eMMC 5.1 | 64 | -- | 153FBGA | Verified
+KLMCG4JEUD-B04Q | Samsung | eMMC 5.1 | 64 | -- | 153FBGA | Verified
+KLMCG2UCTB-B041 | Samsung | eMMC 5.1 | 64 | -- | 153FBGA | Verified
+KLMCG2UCTA-B041 | Samsung | eMMC 5.1 | 64 | -- | 153FBGA | Verified
+KLUCG2K1EA | Samsung | UFS 2.0 | 64 | -- | 254FBGA | Verified
+KLUCG4J1ED | Samsung | UFS 2.1 | 64 | -- | 254FBGA | Verified
+KMGX6001DM | Samsung | UFS 2.1 | 64 | -- | 254FBGA | Verified
+MTFC64GAPALBH | Micron | eMMC 5.1 | 64 | -- | 153FBGA | Verified
+NW262 | Micron | eMMC 5.1 | 64 | -- | 153FBGA | Verified
+KLMBG4GESD-B03P | Samsung | eMMC 5.0 | 32 | -- | 153FBGA | Verified
+KLMBG4GESD-B03Q | Samsung | eMMC 5.0 | 32 | -- | 153FBGA | Verified
+KLMBG4WE4A-A001 | Samsung | eMMC 4.41 | 32 | -- | 169FBGA | Verified
+JZ144 | Micron | eMMC 5.1 | 64 | -- | 153FBGA | Verified
+JZ380 | Micron | eMMC 5.1 | 64 | -- | 153FBGA | Verified
+KM5V7001DM | Samsung | uMCP | 128 | 6 | 254FBGA | Verified
+KM5V8001DM | Samsung | uMCP | 128 | 8 | 254FBGA | Verified
+KMDV6001DM | Samsung | uMCP | 128 | -- | 254FBGA | Verified
+KLMDGAWEBD | Samsung | eMMC | 128 | -- | 153FBGA | Verified
+KLMDG4UCTB-B041 | Samsung | eMMC 5.1 | 128 | -- | 153FBGA | Verified
+KLMDG4UCTA-B041 | Samsung | eMMC 5.1 | 128 | -- | 153FBGA | Verified
+KLMDG2RCTE | Samsung | eMMC | 128 | -- | 153FBGA | Verified
+KLMDGAGE2A | Samsung | eMMC | 128 | -- | 153FBGA | Verified
+KLUDG4UHDC | Samsung | UFS 3.1 | 128 | -- | 153FBGA | Verified
+KLMEG8UCTA-B041 | Samsung | eMMC 5.1 | 256 | -- | 153FBGA | Verified
+H9TQ17ADFTMCUR | SK Hynix | eMCP | 16 | 3 | 221FBGA | Verified
+KLMAG1JETD-B031 | Samsung | eMMC | 16 | -- | 153FBGA | Verified
+JW251 | Micron | eMCP | 16 | 2 | 169FBGA | Verified
+THGAMVG7T13BAIL | Kioxia | eMMC | 16 | -- | 153FBGA | Verified
+THGBM1G7D4FBA13 | Toshiba | eMMC | 16 | -- | 153FBGA | Verified
+THGBM2G7D4FBAI9 | Toshiba | eMMC | 16 | -- | 153FBGA | Verified
+JW300 | Micron | eMMC | 16 | -- | 153FBGA | Verified
+JW326 | Micron | eMMC | 16 | -- | 153FBGA | Verified
+SDIN4C2-16G | SanDisk | eMMC | 16 | -- | 153FBGA | Verified
+H26M52001FMR | SK Hynix | eMMC | 16 | -- | 153FBGA | Verified
+KLMAG2GE4A-A002 | Samsung | eMMC 4.41 | 16 | -- | 169FBGA | Verified
+KLMAG8DEFD-A301 | Samsung | eMMC | 16 | -- | 169FBGA | Verified
+H26M52202FPR | SK Hynix | eMMC | 16 | -- | 153FBGA | Verified
+H26M52203FPR | SK Hynix | eMMC | 16 | -- | 153FBGA | Verified
+H9TQ26ADFTMC | SK Hynix | eMMC 5.1 | 32 | -- | 153FBGA | Verified
+JWA97 | Micron | eMMC 5.1 | 32 | -- | 153FBGA | Verified
+JWB18 | Micron | eMMC 5.1 | 32 | -- | 153FBGA | Verified
+JZ156 | Micron | eMMC 5.1 | 32 | -- | 153FBGA | Verified
+JZ423 | Micron | eMMC 5.1 | 32 | -- | 153FBGA | Verified
+JZ616 | Micron | eMMC 5.1 | 32 | -- | 153FBGA | Verified
+JZ959 | Micron | eMMC 5.1 | 32 | -- | 153FBGA | Verified
+KLMBG2JENB | Samsung | eMMC 5.0 | 32 | -- | 153FBGA | Verified
+KLMBG2JETD | Samsung | eMMC | 32 | -- | 153FBGA | Verified
+KLMBG4GE4A | Samsung | eMMC 5.0 | 32 | -- | 153FBGA | Verified
+KLMBG4JENB | Samsung | eMMC 5.1 | 32 | -- | 153FBGA | Verified
+KLMBG4JETD | Samsung | eMMC 5.1 | 32 | -- | 153FBGA | Verified
+KLMCG4JENB | Samsung | eMMC 5.0 | 64 | -- | 153FBGA | Verified
+H26M4608EBMR | SK Hynix | eMMC | 8 | -- | 153FBGA | Verified
+H26M64003DQR | SK Hynix | eMMC 4.5 | 32 | -- | 169FBGA | Verified
+MTFC32GJUEF-AIT | Micron | eMMC 4.41 | 32 | -- | 153FBGA | Verified
+THGBM4G8D4GBAIE | Toshiba | eMMC 4.41 | 32 | -- | 153FBGA | Verified
+THGBM5G8A4JBAIR | Toshiba | eMMC 4.41 | 32 | -- | 153FBGA | Verified
+THGBMFG8C4LBAIL | Toshiba | eMMC | 32 | -- | 153FBGA | Verified
+EMMC32G-M525-A51 | Kingston | eMMC | 32 | -- | 153FBGA | Verified
+H26M62002GMR | SK Hynix | eMMC | 32 | -- | 153FBGA | Verified
+KLMCG8GEAC-B001 | Samsung | eMMC 4.5 | 64 | -- | 153FBGA | Verified
+SDIN8DE4-64G-K | SanDisk | eMMC | 64 | -- | 153FBGA | Verified
+KLM8G1GEAC | Samsung | eMMC 5.0 | 8 | -- | 153FBGA | Verified
+KLM8G1GEND | Samsung | eMMC 5.0 | 8 | -- | 153FBGA | Verified
+KLM8G1GETF | Samsung | eMMC 5.1 | 8 | -- | 153FBGA | Verified
+KLM8G2FE3B | Samsung | eMMC 4.5 | 8 | -- | 153FBGA | Verified
+EMMC08G-CT32 | Kingston | eMMC | 8 | -- | 9.0x7.5x0.8mm | Verified
+EMMC08G-M280 | Kingston | eMMC | 8 | -- | 153FBGA | Verified
+KLM8GGEC-B001 | Samsung | eMMC | 8 | -- | 153FBGA | Verified
+KLM8GGEC-B031 | Samsung | eMMC | 8 | -- | 153FBGA | Verified
+KLM8GGEC-B041 | Samsung | eMMC | 8 | -- | 153FBGA | Verified
+KLM8GGEC-B0B1 | Samsung | eMMC | 8 | -- | 153FBGA | Verified
+KLM8GGEC-B0C1 | Samsung | eMMC | 8 | -- | 153FBGA | Verified
+KLM8GGEC-B0E1 | Samsung | eMMC | 8 | -- | 153FBGA | Verified
+KLM8GGEP-B001 | Samsung | eMMC | 8 | -- | 153FBGA | Verified
+KLM8GGEP-B031 | Samsung | eMMC | 8 | -- | 153FBGA | Verified
+KLM8GGEP-B041 | Samsung | eMMC | 8 | -- | 153FBGA | Verified
+KLM8GGEP-B0B1 | Samsung | eMMC | 8 | -- | 153FBGA | Verified
+MTFC8GAMALBH-IT | Micron | eMMC | 8 | -- | 153FBGA | Verified
+KLM8G1GEME-B041 | Samsung | eMMC 5.1 | 8 | -- | 153FBGA | Verified
+KMQ7X000SA-B315 | Samsung | eMCP | 8 | 1 | 221FBGA | Verified
+KMQN10006M-B318 | Samsung | eMCP | 8 | 1.5 | 169FBGA | Verified
+KMQN10013M-B318 | Samsung | eMCP | 8 | 1 | 169FBGA | Verified
+KMQNW000SM-B316 | Samsung | eMCP | 8 | 1 | 221FBGA | Verified
+MTFC8GAMALBH | Micron | eMMC | 8 | -- | 153FBGA | Verified
+MTFC8GAMALNA | Micron | eMMC | 8 | -- | 100 TBGA | Verified
+MTFC8GACAEDQ | Micron | eMMC | 8 | -- | 100 LBGA | Verified
+MTFC8GACAENS | Micron | eMMC | 8 | -- | 153FBGA | Verified
+MT29TZZZ8D5BKFAH | Micron | eMCP | 8 | 1 | 169FBGA | Verified
+H9TQ65A8GTMCUR-KTM | SK Hynix | eMCP | 8 | 1 | 169FBGA | Verified
+H9TQ64AAETMCUR-KUM | SK Hynix | eMCP | 8 | 1.5 | 221FBGA | Verified
+SD9DS28K-8G | SanDisk | eMCP | 8 | 1 | 169FBGA | Verified
+08EMCP08-EL3CV100 | Kingston | eMCP | 8 | 1 | 221FBGA | Verified
+TYD0GH221651RA | Toshiba | eMCP | 8 | 1 | 169FBGA | Verified
+KLM8G1GEME | Samsung | eMMC 5.1 | 8 | -- | 153FBGA | Verified
+KMQ7X000SA | Samsung | eMCP | 8 | 1 | 169FBGA | Verified
+KMQN10006M | Samsung | eMCP | 8 | 1.5 | 169FBGA | Verified
+KMQN10013M | Samsung | eMCP | 8 | 2 | 169FBGA | Verified
+KMQNW000SM | Samsung | eMCP | 8 | 1 | 221FBGA | Verified
+H9TQ65A8GTMCUR | SK Hynix | eMCP | 8 | 1 | 169FBGA | Verified
+H9TQ64AAETMCUR | SK Hynix | eMCP | 8 | 1.5 | 221FBGA | Verified
+KLUFG8RFDA | Samsung | UFS 3.1 | 512 | -- | 254FBGA | Verified
+SDINFDO4-256G | SanDisk | UFS 3.1 | 256 | -- | 254FBGA | Verified
+H9TQ64A8GTDCUR-KUM | SK Hynix | eMCP | 8 | 1 | 221FBGA | Verified
+H9HP16ACPMMDAR-KMM | SK Hynix | eMCP | 128 | 4 | 254FBGA | Verified
+KMRX1000BM-B614T07 | Samsung | eMCP | 32 | 3 | 169FBGA | Verified
+KMR310001M-B611 | Samsung | eMCP | 16 | 2 | 169FBGA | Verified
+KMR4Z0001A-B803 | Samsung | eMCP | 32 | 2 | 169FBGA | Verified
+KMR4Z0001M-B802 | Samsung | eMCP | 32 | 2 | 169FBGA | Verified
+KM5H7001DM-B424 | Samsung | eMCP | 64 | 4 | 169FBGA | Verified
+KE4CN3K6A | Kingston | eMCP | 8 | 1 | 169FBGA | Verified
+08EMCP08-EL3BT227 | Kingston | eMCP | 8 | 1 | 221FBGA | Verified
+EMMC08G-S100-A08 | Kingston | eMCP | 8 | 1 | 153FBGA | Verified
+04EMCP04-NL3DM627-B01 | Kingston | eMCP | 4 | 0.5 | 221FBGA | Verified
+MT29TZZZ8D5JKEZB-107 | Micron | eMCP | 8 | 1 | 221FBGA | Verified
+MT29TZZZAD8DKKBT-107 | Micron | eMCP | 64 | 2 | 169FBGA | Verified
+MT29TZZZ5D6JKFRL-107 | Micron | eMCP | 16 | 2 | 169FBGA | Verified
+KMQ7X0013M | Samsung | eMCP | 32 | 2 | 169FBGA | Verified
+KMRX1000BMA | Samsung | eMCP | 32 | 3 | 169FBGA | Verified
+KMQ8X000SA | Samsung | eMCP | 16 | 2 | 169FBGA | Verified
+KMQE60013M | Samsung | eMCP | 16 | 2 | 221FBGA | Verified
+H9HP52ACPMMDAR | SK Hynix | eMCP | 64 | 4 | 169FBGA | Verified
+KLM4G1EEHM-B101 | Samsung | eMMC | 4 | -- | 153FBGA | Verified
+H26M31001FPR | SK Hynix | eMMC | 4 | -- | 153FBGA | Verified
+JW187 | Micron | eMMC | 4 | -- | 153FBGA | Verified
+THGBMDG5D1LBAIT | Kioxia | eMMC | 4 | -- | 153FBGA | Verified
+THGBM2G5D1FBAI9 | Toshiba | eMMC | 4 | -- | 153FBGA | Verified
+04EMCP04-AL2BM627 | Kingston | eMCP | 4 | 0.5 | 221FBGA | Verified
+H26M31001HPR | SK Hynix | eMMC 4.5 | 4 | -- | 153FBGA | Verified
+JW200 | Micron | eMMC | 4 | -- | 153FBGA | Verified
+THGBM4G5D1HBAIR | Toshiba | eMMC | 4 | -- | 153FBGA | Verified
+04EMCP04-NL2AS100 | Kingston | eMCP | 4 | 0.5 | 221FBGA | Verified
+H26M31002GPR | SK Hynix | eMMC | 4 | -- | 153FBGA | Verified
+JW238 | Micron | eMMC | 4 | -- | 153FBGA | Verified
+H26M41001HPR | SK Hynix | eMMC | 8 | -- | 153FBGA | Verified
+JW211 | Micron | eMMC | 8 | -- | 153FBGA | Verified
+SD5C25A-8G | SanDisk | eMMC | 8 | -- | 153FBGA | Verified
+THGBMFG6C1LBAIT | Kioxia | eMMC | 8 | -- | 153FBGA | Verified
+THGBM1G6D4FBAI8 | Toshiba | eMMC | 8 | -- | 153FBGA | Verified
+08EMCP04 | Kingston | eMCP | 8 | 0.5 | 221FBGA | Verified
+JW244 | Micron | eMMC | 8 | -- | 153FBGA | Verified
+SD5C26A-8G | SanDisk | eMMC | 8 | -- | 153FBGA | Verified
+THGBM2G6D2FBAI9 | Toshiba | eMMC | 8 | -- | 153FBGA | Verified
+08EMCP04-AL2BT227 | Kingston | eMCP | 8 | 0.5 | 221FBGA | Verified
+KLMBG2JENB-B041 | Samsung | eMMC | 32 | -- | 153FBGA | Verified
+JW304 | Micron | eMMC | 32 | -- | 153FBGA | Verified
+THGBF7G8K4LBATR | Toshiba | UFS | 32 | -- | 153FBGA | Verified
+32EMCP16-EL3DTA28 | Kingston | eMCP | 32 | 2 | 221FBGA | Verified
+JW414 | Micron | eMMC | 32 | -- | 153FBGA | Verified
+YMEC6A2TB3A2C3 | YMTC | eMMC | 32 | -- | BGA-153 | Verified
+SDIN5B2-32G | SanDisk | eMMC | 32 | -- | 153FBGA | Verified
+THGAMVG8T13BAIL | Kioxia | eMMC | 32 | -- | 153FBGA | Verified
+THGBM2G8D8FBAIB | Toshiba | eMMC | 32 | -- | 153FBGA | Verified
+EMMC32G-E100 | Kingston | eMMC | 32 | -- | 153FBGA | Verified
+KLMCG1RCTE-B041 | Samsung | eMMC | 64 | -- | 153FBGA | Verified
+XBECC1A27A2TG1 | YMTC | eMMC | 64 | -- | BGA-153 | Verified
+EMMC64G-E100 | Kingston | eMMC | 64 | -- | 153FBGA | Verified
+KLMCG2KCTA-B041 | Samsung | eMMC | 64 | -- | 153FBGA | Verified
+H26M74002EPR | SK Hynix | eMMC | 64 | -- | 153FBGA | Verified
+JW673 | Micron | eMMC | 64 | -- | 153FBGA | Verified
+YMEC7A2TB2A2C3 | YMTC | eMMC | 64 | -- | BGA-153 | Verified
+SDIN5C4-64G | SanDisk | eMMC | 64 | -- | 153FBGA | Verified
+THGAFBTITS3BAB5 | Kioxia | UFS | 64 | -- | 153FBGA | Verified
+THGBM2G9DGFBAI2 | Toshiba | eMMC | 64 | -- | 153FBGA | Verified
+EMMC64G-M525 | Kingston | eMMC | 64 | -- | 153FBGA | Verified
+KLMCG2KETM-B041 | Samsung | eMMC | 64 | -- | 153FBGA | Verified
+KLMDG2RCTE-B041 | Samsung | eMMC | 128 | -- | 153FBGA | Verified
+JW457 | Micron | uMCP | 128 | 6 | 153FBGA | Verified
+XBECC1A28A2TG2 | YMTC | eMMC | 128 | -- | BGA-153 | Verified
+THGAF8Y0T43BAIR | Toshiba | UFS | 128 | -- | 153FBGA | Verified
+EMMC128-TX29 | Kingston | eMMC | 128 | -- | 153FBGA | Verified
+H26N88002FPRI | SK Hynix | eMCP | 128 | 8 | 169FBGA | Verified
+JW484 | Micron | uMCP | 128 | 6 | 153FBGA | Verified
+SDIN7CP4-128G | SanDisk | eMMC | 128 | -- | 153FBGA | Verified
+THGAFBT0T43BAB8 | Kioxia | UFS | 128 | -- | 153FBGA | Verified
+H26T87001BMR | SK Hynix | eMMC | 128 | -- | 153FBGA | Verified
+KLMEG4RCTE-B041 | Samsung | eMMC | 256 | -- | 153FBGA | Verified
+H28S9O302BMR | SK Hynix | UFS | 256 | -- | 153FBGA | Verified
+YMEC9B0TE3A2C3 | YMTC | eMMC | 256 | -- | BGA-153 | Verified
+SDINBDA6-256G | SanDisk | eMMC | 256 | -- | BGA-153 | Verified
+KLMEG8UEMB-B041 | Samsung | eMMC | 256 | -- | 153FBGA | Verified
+H28S9Q301CMR | SK Hynix | UFS | 256 | -- | 153FBGA | Verified
+JZ059 | Micron | eMMC | 256 | -- | BGA-153 | Verified
+YMEC9C0TG3A2C3 | YMTC | eMMC | 256 | -- | BGA-153 | Verified
+KLMFG8UEMB-B0C1 | Samsung | eMMC | 512 | -- | 153FBGA | Verified
+JZ149 | Micron | UFS | 512 | -- | BGA-153 | Verified
+YMUSAA1TE4D2C1 | YMTC | UFS | 512 | -- | BGA-153 | Verified
+KLUFG8RHGB-B0E1 | Samsung | UFS 3.1 | 512 | -- | 153FBGA | Verified
+THGJFAT2T84BAIRB | Kioxia | UFS 3.1 | 512 | -- | FBGA-153 | Verified
+KLUFG8RHHD-B0G1 | Samsung | UFS 4.0 | 512 | -- | BGA-95 | Verified
+THGJFGT2T85BAIRB | Kioxia | UFS 3.1 | 512 | -- | FBGA-153 | Verified
+HN8T35DZHKX079 | SK Hynix | UFS 3.1 | 1024 | -- | BGA-153 | Verified
+KLUG8U1YB-B0CP | Samsung | UFS | 1024 | -- | BGA-95 | Verified
+KMQ210013M-B615 | Samsung | eMCP (eMMC + LPDDR3) | 32 | 2 | 221FBGA | Verified
+KMQ4Z0013M-B809 | Samsung | eMCP (eMMC + LPDDR3) | 32 | 2 | 221FBGA | Verified
+MTFC2GMXEA-WT | Micron | eMMC | 2 | -- | BGA-153 | Verified
+MTFC4GMXEA-WT | Micron | eMMC | 4 | -- | BGA-153 | Verified
+MTFC8GLXEA-WT | Micron | eMMC | 8 | -- | BGA-153 | Verified
+MTFC16GLXAM-WT | Micron | eMMC | 16 | -- | BGA-153 | Verified
+MTFC32GJXED-WT | Micron | eMMC | 32 | -- | BGA-153 | Verified
+MTFC64GJXEF-WT | Micron | eMMC | 64 | -- | BGA-153 | Verified
+EMMC04G-M627 | Kingston | eMMC 5.0 | 4 | -- | FBGA153 | Verified
+EMMC32G-TX29-8AC01 | Kingston | eMMC 5.1 | 32 | -- | FBGA153 | Verified
+EMMC64G-TX29-8AC01 | Kingston | eMMC 5.1 | 64 | -- | FBGA153 | Verified
+EMMC128G-TX29-8AC01 | Kingston | eMMC 5.1 | 128 | -- | FBGA153 | Verified
+FEMDNN512G-A3A56 | FORESEE | eMMC 5.1 | 512 | -- | FBGA153 | Verified
+FEMDRW032G-88A19 | FORESEE | eMMC 5.1 | 32 | -- | FBGA153 | Verified
+FEMDRW064G-88A19 | FORESEE | eMMC 5.1 | 64 | -- | FBGA153 | Verified
+FEMDRW128G-88A19 | FORESEE | eMMC 5.1 | 128 | -- | FBGA153 | Verified
+KLUEG4RHHF-F0G1 | Samsung | UFS 4.0 | 256 | -- | 254FBGA | Verified
+HN8T371ZJKX154 | SK Hynix | UFS | 1024 | -- | 254FBGA | Verified
+KLUG8UHDB-C2E1 | Samsung | UFS | 1024 | -- | 254FBGA | Verified
+HN8T374ZJKX141 | SK Hynix | UFS | 1024 | -- | 254FBGA | Verified
+JZ209 | Micron | UFS | 1024 | -- | 153FBGA | Verified
+KLUG8UIYB-B0CQ | Samsung | UFS | 1024 | -- | 254FBGA | Verified
+JZ218 | Micron | UFS | 1024 | -- | 153FBGA | Verified
+KLUGGARHDA-B0D1 | Samsung | UFS | 1024 | -- | 254FBGA | Verified
+KLUGGARHHD-B0G1 | Samsung | UFS | 1024 | -- | 254FBGA | Verified
+JZ529 | Micron | UFS | 1024 | -- | 153FBGA | Verified
+JZ530 | Micron | UFS | 1024 | -- | 153FBGA | Verified
+JZ593 | Micron | UFS | 1024 | -- | 153FBGA | Verified
+KE4BT2L2EA8E2A | Kingston | eMCP (eMMC + LPDDR2) | 4 | 1 | -- | Verified
+EMMC08G-S100-A06 | Kingston | eMCP (eMMC + LPDDR) | 8 | 1 | -- | Verified
+EMMC08G-W100-A06 | Kingston | eMCP (eMMC + LPDDR) | 8 | 1 | -- | Verified
+H9DA4GH4JJAMCR-4EM | SK Hynix | eMCP (eMMC + LPDDR) | 4 | 0.25 | -- | Verified
+H9DA4GH4JJBMCR-4EM | SK Hynix | eMCP (eMMC + LPDDR) | 4 | 0.25 | -- | Verified
+H9DA4GH2GJMCR-4EM | SK Hynix | eMCP (eMMC + LPDDR) | 4 | 0.25 | -- | Verified
+H9DA2GG1GJAMCR-4EM | SK Hynix | eMCP (eMMC + LPDDR) | 2 | 0.125 | -- | Verified
+H9DA1GH51JAMCR-4EM | SK Hynix | eMCP (eMMC + LPDDR) | 1 | 0.0625 | -- | Verified
+H9DA1GH51HBMBR-4EM | SK Hynix | eMCP (eMMC + LPDDR) | 1 | 0.0625 | -- | Verified
+H9DA1GH51HAMMR-4EM | SK Hynix | eMCP (eMMC + LPDDR) | 1 | 0.0625 | -- | Verified
+H9DA1GG51JBMCR-4EM | SK Hynix | eMCP (eMMC + LPDDR) | 1 | 0.0625 | -- | Verified
+KMRX1000BM-B614007 | Samsung | eMCP (eMMC + LPDDR3) | 32 | 3 | -- | Verified
+KMN5U000ZM-B203 | Samsung | eMCP (eMMC + LPDDR2) | 4 | 0.5 | -- | Verified
+KMS5U000KM-B308 | Samsung | eMCP (eMMC + LPDDR) | 4 | 0.5 | -- | Verified
+KMSJS000KM-B308 | Samsung | eMCP (eMMC + LPDDR2) | 4 | 0.5 | -- | Verified
+KMNJS000ZM-B205 | Samsung | eMCP (eMMC + LPDDR2) | 4 | 1 | -- | Verified
+KMK5U000VM-B309 | Samsung | eMCP (eMMC + LPDDR2) | 4 | 1 | -- | Verified
+KMN5W000ZM-B207 | Samsung | eMCP (eMMC + LPDDR2) | 4 | 0.5 | -- | Verified
+KMKNW000VM-B3120Y0 | Samsung | eMCP (eMMC + LPDDR2) | 8 | 1 | -- | Verified
+KMFNW0007M-B2120Y0 | Samsung | eMCP (eMMC + LPDDR3) | 8 | 0.75 | -- | Verified
+KMN5W000ZM-B209 | Samsung | eMCP (eMMC + LPDDR2) | 4 | 0.5 | -- | Verified
+KMKJS000VM-B312 | Samsung | eMCP (eMMC + LPDDR2) | 4 | 1 | -- | Verified
+KMKJS000VM-B314 | Samsung | eMCP (eMMC + LPDDR2) | 4 | 1 | -- | Verified
+KMK5W000ZM-B312 | Samsung | eMCP (eMMC + LPDDR2) | 4 | 1 | -- | Verified
+KMFN10012A-B214 | Samsung | eMCP (eMMC + LPDDR3) | 8 | 1 | -- | Verified
+KMK3U000VM-B410 | Samsung | eMCP (eMMC + LPDDR2) | 16 | 1 | -- | Verified
+MT29PZZZ4D4BKEPK-18 | Micron | eMCP (eMMC + LPDDR2) | 4 | 0.5 | 168-Ball | Verified
+MT29PZZZ4D4WKETF-18 | Micron | eMCP (eMMC + LPDDR2) | 4 | 0.5 | 162-Ball | Verified
+H9HQ16ACPMMDAR-KMM | SK Hynix | uMCP (UFS 2.1) | 128 | 4 | 254FBGA | Verified
+MT29VZZZAD8FQFSL-046 | Micron | uMCP (UFS 2.1) | 64 | 4 | 254FBGA | Verified
+MT29VZZZBD9FQKPR-046 | Micron | uMCP (UFS 2.1) | 128 | 6 | 254FBGA | Verified
+MT29VZZZCDAFQKWL-046 | Micron | uMCP (UFS 2.1) | 256 | 8 | 254FBGA | Verified
+MT29VZZZAD8FQKSL-046 | Micron | uMCP (UFS) | 64 | 4 | 254FBGA | Verified
+MT29VZZZBD9GQFPR-046 | Micron | eMCP (eMMC + LPDDR4X) | 128 | 6 | 254FBGA | Verified
+MT29VZZZCD9FQKPR-046 | Micron | uMCP (UFS 2.1) | 128 | 8 | 254FBGA | Verified
+MT29VZZZAD9FQFSM-046 | Micron | uMCP (UFS) | 128 | 4 | 254FBGA | Verified
+MT30AZZZDDAZTPEQ-031 | Micron | uMCP (UFS 3.1) | 256 | 12 | 297FBGA | Verified
+MT30AZZZDD9ZTPWL-031 | Micron | uMCP (UFS 3.1) | 128 | 12 | 297FBGA | Verified
+MT30AZZZCDAZTOWL-031 | Micron | uMCP (UFS 3.1) | 256 | 8 | 297FBGA | Verified
+KM8F8001JA-B813 | Samsung | uMCP (UFS 2.1) | 256 | 8 | 254FBGA | Verified
+KM8F8001LM-B813 | Samsung | uMCP (UFS 2.1) | 256 | 10 | 254FBGA | Verified
+KM8F8001MM-B813 | Samsung | uMCP (UFS 2.1) | 256 | 12 | 254FBGA | Verified
+KM2H7001CM-B518 | Samsung | uMCP (UFS 2.1) | 64 | 6 | 254FBGA | Verified
+KM2P9001CM-B518 | Samsung | uMCP (UFS 2.2) | 64 | 6 | 254FBGA | Verified
+KM5C7001DM-B622 | Samsung | uMCP (UFS 2.1) | 64 | 4 | 254FBGA | Verified
+KM2P8001CM-B518 | Samsung | uMCP (UFS 2.1) | 64 | 6 | 254FBGA | Verified
+KM5L9000CM-B424 | Samsung | uMCP (UFS 2.2) | 128 | 6 | 254FBGA | Verified
+H9HQ15ACPMBDAR-KEM | SK Hynix | uMCP (UFS 2.1) | 128 | 8 | 254FBGA | Verified
+H9HQ15AECMBDAR-KEM | SK Hynix | uMCP (UFS 2.1) | 128 | 8 | 254FBGA | Verified
+H9HQ22AFAMMDAR-KEM | SK Hynix | uMCP (UFS) | 256 | 8 | 254FBGA | Verified
+H9HQ15ACPMADAR-KEM | SK Hynix | uMCP (UFS) | 128 | 4 | 254FBGA | Verified
+H9HQ15AFAMADAR-KEM | SK Hynix | uMCP (UFS 2.1) | 128 | 8 | 254FBGA | Verified
+MT30AZZZCD9ZTOQS-031 | Micron | uMCP (UFS 3.1) | 128 | 8 | 297FBGA | Verified
+MT29VZZZBDAFQKWL-046 | Micron | uMCP (UFS 2.1) | 256 | 6 | 254FBGA | Verified
+MT30AZZZCD90TKXM-031 | Micron | uMCP (UFS 3.1) | 128 | 8 | 297FBGA | Verified
+MT30AZZZDDB4TOEQ-031 | Micron | uMCP (UFS 3.1) | 512 | 12 | 297FBGA | Verified
+MT30AZZZEDA0TPWL-031 | Micron | uMCP (UFS 3.1) | 256 | 16 | 297FBGA | Verified
+MT30AZZZEDB0TPEQ-031 | Micron | uMCP (UFS 3.1) | 512 | 16 | 297FBGA | Verified
+KM5L9001DA-B424 | Samsung | uMCP (UFS 2.2) | 128 | 4 | 254FBGA | Verified
+KM5L9001DM-B424 | Samsung | uMCP (UFS 2.2) | 128 | 4 | 254FBGA | Verified
+KM8L9001JA-B624 | Samsung | uMCP (UFS 2.2) | 128 | 8 | 254FBGA | Verified
+KMAIA001PM-B819 | Samsung | uMCP (UFS 3.1) | 256 | 8 | 297FBGA | Verified
+KMJIA001RM-BC07 | Samsung | uMCP (UFS 3.1) | 256 | 12 | 297FBGA | Verified
+KMJS9001RM-BG01 | Samsung | uMCP (UFS 3.1) | 256 | 12 | 297FBGA | Verified
+KM5P7001DM-B424 | Samsung | uMCP (UFS 2.1) | 64 | 4 | 254FBGA | Verified
+H9QT0G6CN6X146N | SK Hynix | uMCP (UFS) | 128 | 8 | 254FBGA | Verified
+H9QT1G6DN6X132N | SK Hynix | uMCP (UFS) | 256 | 8 | 254FBGA | Verified
+H9QT1GGCN6X147N | SK Hynix | uMCP (UFS) | 256 | 12 | 254FBGA | Verified
+H9QT0GECN6X145N | SK Hynix | uMCP (UFS 2.1) | 128 | 6 | 254FBGA | Verified
+H9QG9G5AN6X154N | SK Hynix | uMCP (UFS) | 64 | 4 | 254FBGA | Verified
+MT30AZZZBD9ZTKXM-031 | Micron | uMCP (UFS 3.1) | 128 | 6 | 297FBGA | Verified
+MT30AZZZBD90TKXM-031 | Micron | uMCP (UFS 3.1) | 128 | 6 | 297FBGA | Verified
+MT29VZZZBD91SLSM-046 | Micron | uMCP (UFS 2.2) | 128 | 6 | 254FBGA | Verified
+MT29VZZZCD91SKSM-046 | Micron | uMCP (UFS 2.2) | 128 | 8 | 254FBGA | Verified
+MT29VZZZCDA1SKPR-046 | Micron | uMCP (UFS 2.2) | 256 | 8 | 254FBGA | Verified
+MT29VZZZAD81SFSL-046 | Micron | uMCP (UFS 2.2) | 64 | 4 | 254FBGA | Verified
+MT29VZZZBD91SKSM-046 | Micron | uMCP (UFS 2.2) | 128 | 6 | 254FBGA | Verified
+MT29VZZZBDA1SKPR-046 | Micron | uMCP (UFS 2.2) | 256 | 6 | 254FBGA | Verified
+MT29VZZZBDA1SLPR-046 | Micron | uMCP (UFS 2.2) | 256 | 6 | 254FBGA | Verified
+MT30AZZZCDA0TKQS-031 | Micron | uMCP (UFS 3.1) | 256 | 8 | 297FBGA | Verified
+MT30AZZZCDAZTPWL-031 | Micron | uMCP (UFS 3.1) | 256 | 8 | 297FBGA | Verified
+MT30AZZZDDA0TPQS-031 | Micron | uMCP (UFS 3.1) | 256 | 12 | 297FBGA | Verified
+MT30AZZZCDBZTPEQ-031 | Micron | uMCP (UFS 3.1) | 512 | 8 | 297FBGA | Verified
+MT30AZZZCDB0TKWL-031 | Micron | uMCP (UFS 3.1) | 512 | 8 | 297FBGA | Verified
+MT30AZZZDDB0TPWL-031 | Micron | uMCP (UFS 3.1) | 512 | 12 | 297FBGA | Verified
+MT29VZZZ7D81SFSL-046 | Micron | uMCP (UFS 2.2) | 64 | 3 | 254FBGA | Verified
+MT29VZZZBD81SLSL-046 | Micron | uMCP (UFS 2.2) | 64 | 6 | 254FBGA | Verified
+H9QT0G6CN6X146R | SK Hynix | uMCP (UFS) | 128 | 8 | 254FBGA | Verified
+H9QT1GGCN6X147R | SK Hynix | uMCP (UFS) | 256 | 12 | 254FBGA | Verified
+H9QT1GGBN6X129N | SK Hynix | uMCP (UFS) | 256 | 12 | 254FBGA | Verified
+H9QT1GGCN6X147 | SK Hynix | uMCP (UFS) | 256 | 12 | 254FBGA | Verified
+H9RT2G7M75X068R | SK Hynix | uMCP (UFS) | 512 | 16 | 297FBGA | Verified
+H9RT2GGA65X031 | SK Hynix | uMCP (UFS) | 512 | 12 | 297FBGA | Verified
+H9QT0GECN6X145R | SK Hynix | uMCP (UFS 2.1) | 128 | 6 | 254FBGA | Verified
+H9QT1G6DN6X132R | SK Hynix | uMCP (UFS) | 256 | 8 | 254FBGA | Verified
+H9QT2GGMN6X200R | SK Hynix | uMCP (UFS) | 512 | 12 | 297FBGA | Verified
+H9RT1G6AS5X037R | SK Hynix | uMCP (UFS) | 256 | 8 | 297FBGA | Verified
+H9RT1GGA65X029R | SK Hynix | uMCP (UFS) | 256 | 12 | 297FBGA | Verified
+H9RT1G7M75X069R | SK Hynix | uMCP (UFS) | 256 | 16 | 297FBGA | Verified
+H9RT1G6AS5X037N | SK Hynix | uMCP (UFS) | 256 | 8 | 297FBGA | Verified
+H9QT0GEEN6X202R | SK Hynix | uMCP (UFS) | 128 | 6 | 254FBGA | Verified
+H9QT0GEEN6X202N | SK Hynix | uMCP (UFS) | 128 | 6 | 254FBGA | Verified
+H9QG9G5AN6X154R | SK Hynix | uMCP (UFS) | 64 | 4 | 254FBGA | Verified
+H9HQ22AECMMDAR-KEM | SK Hynix | uMCP (UFS) | 256 | 8 | 254FBGA | Verified
+H9RT1GGB85X083R | SK Hynix | uMCP (UFS) | 256 | 12 | 297FBGA | Verified
+H9HQ21AFAMZDAR-KEM | SK Hynix | uMCP (UFS 2.1) | 256 | 8 | 254FBGA | Verified
+H9RT1GGA65X029N | SK Hynix | uMCP (UFS) | 256 | 12 | 297FBGA | Verified
+KM2L90001CM-B518 | Samsung | uMCP (UFS 2.2) | 128 | 6 | 254FBGA | Verified
+MT30AZZZCD94TKXL-023 | Micron | uMCP (UFS 3.1) | 128 | 8 | 297FBGA | Verified
+SDINBDG4-64G-I1 | SanDisk | eMMC 5.1 | 64 | -- | 153FBGA | Verified
+SDINBDG4-64G-I2 | SanDisk | eMMC 5.1 | 64 | -- | 153FBGA | Verified
+SDINBDG4-64G-XA | SanDisk | eMMC 5.1 | 64 | -- | 153FBGA | Verified
+SDINBDG4-64G-XI1 | SanDisk | eMMC 5.1 | 64 | -- | 153FBGA | Verified
+SDINBDG4-64G-XI2 | SanDisk | eMMC 5.1 | 64 | -- | 153FBGA | Verified
+SDINBDG4-64G-ZA | SanDisk | eMMC 5.1 | 64 | -- | 153FBGA | Verified
+SDINBDG4-32G-H | SanDisk | eMMC 5.1 | 32 | -- | 153FBGA | Verified
+SDINBDG4-32G-I2 | SanDisk | eMMC 5.1 | 32 | -- | 153FBGA | Verified
+SDINBDG4-32G-XA | SanDisk | eMMC 5.1 | 32 | -- | 153FBGA | Verified
+SDINBDG4-32G-XI2 | SanDisk | eMMC 5.1 | 32 | -- | 153FBGA | Verified
+SDINBDG4-32G-ZA | SanDisk | eMMC 5.1 | 32 | -- | 153FBGA | Verified
+SDINBDG4-16G-I1 | SanDisk | eMMC 5.1 | 16 | -- | 153FBGA | Verified
+SDINBDG4-16G-I2 | SanDisk | eMMC 5.1 | 16 | -- | 153FBGA | Verified
+SDINBDG4-16G-XA | SanDisk | eMMC 5.1 | 16 | -- | 153FBGA | Verified
+SDINBDG4-16G-XI1 | SanDisk | eMMC 5.1 | 16 | -- | 153FBGA | Verified
+SDINBDG4-16G-XI2 | SanDisk | eMMC 5.1 | 16 | -- | 153FBGA | Verified
+SDINBDG4-16G-ZA | SanDisk | eMMC 5.1 | 16 | -- | 153FBGA | Verified
+SDINBDG4-8G-1250I1 | SanDisk | eMMC 5.1 | 8 | -- | 153FBGA | Verified
+SDINBDG4-8G-B | SanDisk | eMMC 5.1 | 8 | -- | 153FBGA | Verified
+SDINBDG4-8G-H | SanDisk | eMMC 5.1 | 8 | -- | 153FBGA | Verified
+SDINBDG4-8G-I1 | SanDisk | eMMC 5.1 | 8 | -- | 153FBGA | Verified
+SDINBDG4-8G-I2 | SanDisk | eMMC 5.1 | 8 | -- | 153FBGA | Verified
+SDINBDG4-8G-XA | SanDisk | eMMC 5.1 | 8 | -- | 153FBGA | Verified
+SDINBDG4-8G-XI1 | SanDisk | eMMC 5.1 | 8 | -- | 153FBGA | Verified
+SDINBDG4-8G-XI2 | SanDisk | eMMC 5.1 | 8 | -- | 153FBGA | Verified
+SDINBDG4-8G-ZA | SanDisk | eMMC 5.1 | 8 | -- | 153FBGA | Verified
+KLM8G1GESD-B03P | Samsung | eMMC 5.0 | 8 | -- | 153FBGA | Verified
+KLM8G1GESD-B04P | Samsung | eMMC 5.1 | 8 | -- | 153FBGA | Verified
+KLMCG8WEMC-B031 | Samsung | eMMC 5.0 | 64 | -- | 153FBGA | Verified
+KLM1G1CEHC-B101 | Samsung | eMMC | 1 | -- | 153FBGA | Verified
+MTFC4GACAAAM-1M WT | Micron | eMMC | 4 | -- | 153FBGA | Verified
+KMK8U000VM-B410 | Samsung | eMCP (eMMC + LPDDR2) | 16 | 1 | -- | Verified
+KMK8X000VM-B412 | Samsung | eMCP (eMMC + LPDDR2) | 16 | 1 | -- | Verified
+KMFE60012A-B214 | Samsung | eMCP (eMMC + LPDDR3) | 16 | 1 | -- | Verified
+KMK5X000VM-B314 | Samsung | eMCP (eMMC + LPDDR2) | 4 | 1 | -- | Verified
+KMRH60014A-B614 | Samsung | eMCP (eMMC + LPDDR3) | 64 | 4 | 221FBGA | Verified
+K511F12ACA-B075 | Samsung | eMCP (eMMC + LPDDR) | 1 | 0.5 | -- | Verified
+K522F1HACC-B050 | Samsung | eMCP (eMMC + LPDDR) | 2 | 1 | -- | Verified
+K521F12ACD-B060 | Samsung | eMCP (eMMC + LPDDR) | 1 | 0.5 | -- | Verified
+KMRE1000BM-B512 | Samsung | eMCP (eMMC + LPDDR3) | 16 | 3 | -- | Verified
+KMQ820013M-B809002 | Samsung | eMCP (eMMC + LPDDR) | 16 | 2 | -- | Verified
+KMRE1000BM-B512007 | Samsung | eMCP (eMMC + LPDDR3) | 16 | 3 | -- | Verified
+KMRC10014M-B809007 | Samsung | eMCP (eMMC + LPDDR3) | 64 | 4 | -- | Verified
+KMRC10014M-B809T18 | Samsung | eMCP (eMMC + LPDDR3) | 64 | 4 | -- | Verified
+KMRV50014M-B809 | Samsung | eMCP (eMMC + LPDDR3) | 128 | 4 | -- | Verified
+KML5U000HM-B505 | Samsung | eMCP (eMMC + LPDDR) | 4 | 1 | -- | Verified
+H9DA4GH2JHMMCR-4EM | SK Hynix | eMCP (eMMC + LPDDR) | 4 | 0.25 | -- | Verified
+H9TU32A4GDACLR-KGM | SK Hynix | eMCP (eMMC + LPDDR2) | 4 | 0.5 | -- | Verified
+H9TP18A8JDMCPR-KGM | SK Hynix | eMCP (eMMC + LPDDR2) | 16 | 1 | -- | Verified
+H9TQ18ABJTMCUR-KTM | SK Hynix | eMCP (eMMC + LPDDR3) | 16 | 2 | -- | Verified
+H9DA4GH2GJBMCR-4EM | SK Hynix | eMCP (eMMC + LPDDR) | 4 | 0.25 | -- | Verified
+H9TQ64A8GTMCUR-KTM | SK Hynix | eMCP (eMMC + LPDDR3) | 8 | 1 | -- | Verified
+H9TQ17A8GTMCUR-KUM | SK Hynix | eMCP (eMMC + LPDDR3) | 16 | 1 | 221FBGA | Verified
+H9TQ17ADFTACUR-KUM | SK Hynix | eMCP (eMMC + LPDDR3) | 16 | 3 | 221FBGA | Verified
+H9TQ17ABJTACUR-KUM | SK Hynix | eMCP (eMMC + LPDDR3) | 16 | 2 | 221FBGA | Verified
+MT29PZZZ4D4BKESK-18 | Micron | eMCP (eMMC + LPDDR2) | 4 | 0.5 | 162-Ball | Verified
+NANDBAR3N6AZPC5E | Numonyx | eMCP (eMMC + LPDDR) | 2 | 1 | -- | Verified
+H9TQ17ABJTCCUR-KUM | SK Hynix | eMCP (eMMC + LPDDR3) | 16 | 2 | 221FBGA | Verified
+H9HP16AECMMDAR-KMMR | SK Hynix | eMCP (eMMC + LPDDR4X) | 128 | 6 | 254FBGA | Verified
+H9TQ64A8GTCCUR-KUM | SK Hynix | eMCP (eMMC + LPDDR3) | 8 | 1 | 221FBGA | Verified
+H9TQ64A8GTACUR-KUM | SK Hynix | eMCP (eMMC + LPDDR3) | 8 | 1 | 221FBGA | Verified
+KMQN1000SM-B316 | Samsung | eMCP | 8 | 1 | 221FBGA | Verified
+KMN5X000ZM-B209 | Samsung | eMCP (eMMC + LPDDR2) | 4 | 0.5 | -- | Verified
+KMN5X000ZA-B2090Y4 | Samsung | eMCP (eMMC + LPDDR2) | 4 | 0.5 | -- | Verified
+KMF5X0005M-A2100X0 | Samsung | eMCP (eMMC + LPDDR3) | 4 | 0.5 | -- | Verified
+KMRH60014M-B614T05 | Samsung | eMCP (eMMC + LPDDR3) | 64 | 4 | 221FBGA | Verified
+KMQN10006A-B3180YB | Samsung | eMCP (eMMC + LPDDR3) | 8 | 1.5 | -- | Verified
+KMQE60006M-B318 | Samsung | eMCP (eMMC + LPDDR3) | 16 | 1.5 | -- | Verified
+KM3H6001CM-B515 | Samsung | eMCP (eMMC + LPDDR4X) | 64 | 6 | -- | Verified
+KMDD60018M-B514 | Samsung | eMCP (eMMC + LPDDR4) | 32 | 3 | -- | Verified
+KM3H6001CA-B515 | Samsung | eMCP (eMMC + LPDDR4) | 64 | 6 | -- | Verified
+KMFNX0012M-B4006 | Samsung | eMCP (eMMC + LPDDR3) | 8 | 1 | -- | Verified
+KMRP60014M-B614 | Samsung | eMCP (eMMC + LPDDR3) | 64 | 4 | 221FBGA | Verified
+KM3P6001CM-B517 | Samsung | eMCP (eMMC + LPDDR4X) | 64 | 6 | -- | Verified
+MT29TZZZ5D6YKFAH-107 | Micron | eMCP (eMMC + LPDDR3) | 16 | 2 | -- | Verified
+MT29TZZZ5D6EKFRL-107 | Micron | eMCP (eMMC + LPDDR3) | 16 | 2 | -- | Verified
+KMFN60012B-B214 | Samsung | eMCP (eMMC + LPDDR3) | 8 | 1 | -- | Verified
+KMDV6001DA-B620 | Samsung | uMCP (UFS 2.1) | 64 | 6 | 254FBGA | Verified
+KMR31000BM-B611 | Samsung | eMCP (eMMC + LPDDR3) | 16 | 3 | -- | Verified
+KMV3U000LM-B3040YU | Samsung | eMCP (eMMC + MDDR) | 16 | 0.0625 | 169FBGA | Verified
+KMR21000BM-B809006 | Samsung | eMCP (eMMC + LPDDR3) | 32 | 3 | -- | Verified
+KMR31000BA-B614006 | Samsung | eMCP (eMMC + LPDDR3) | 16 | 3 | -- | Verified
+KMR31000BB-B614 | Samsung | eMCP (eMMC + LPDDR3) | 16 | 3 | -- | Verified
+KMR310008A-A614006 | Samsung | eMCP (eMMC + LPDDR3) | 16 | 3 | -- | Verified
+H9DA1GG51HAMBR-4EM | SK Hynix | eMCP (eMMC + LPDDR) | 1 | 0.0625 | -- | Verified
+H9DA1GG25HAMMR-4EM | SK Hynix | eMCP (eMMC + LPDDR) | 1 | 0.03125 | -- | Verified
+H9DA1GG1GJMMMR-4EM | SK Hynix | eMCP (eMMC + LPDDR) | 1 | 0.125 | -- | Verified
+H9DA1GG25HMMMR-46M | SK Hynix | eMCP (eMMC + LPDDR) | 1 | 0.03125 | -- | Verified
+H9DA4GH2JHMMCR-4EMR | SK Hynix | eMCP (eMMC + LPDDR) | 4 | 0.25 | -- | Verified
+H9DA4VH4JJMMCR-4EM | SK Hynix | eMCP (eMMC + LPDDR) | 4 | 0.5 | -- | Verified
+H9DA1GH25HAMMR-4EM | SK Hynix | eMCP (eMMC + LPDDR) | 1 | 0.03125 | -- | Verified
+H9DA1GH25HAMBR-4EM | SK Hynix | eMCP (eMMC + LPDDR) | 1 | 0.03125 | -- | Verified
+MT29TZZZ8D5BKFAH-125 | Micron | eMCP (eMMC + LPDDR3) | 8 | 1 | -- | Verified
+MT29PZZZ8D5BKFTF-18 | Micron | eMCP (eMMC + LPDDR2) | 8 | 1 | -- | Verified
+MT29TZZZ4D4BKERL-125 | Micron | eMCP (eMMC + LPDDR3) | 4 | 0.5 | -- | Verified
+MT29TZZZ8D5JKEPD-125 | Micron | eMCP (eMMC + LPDDR3) | 8 | 1 | -- | Verified
+MT29TZZZAD7EKKFB-107 | Micron | eMCP (eMMC + LPDDR3) | 32 | 2 | -- | Verified
+MT29TZZZ5D6DKFRL-093 | Micron | eMCP (eMMC + LPDDR3) | 16 | 2 | -- | Verified
+MT29TZZZ8D5JKERL-107 | Micron | eMCP (eMMC + LPDDR3) | 8 | 1 | -- | Verified
+04EMCP04-NL3DM627-Z02U | Kingston | eMCP (eMMC + LPDDR3) | 4 | 0.5 | -- | Verified
+KLM8G4DEDD-A101 | Samsung | eMMC | 8 | -- | 169FBGA | Verified
+KLMCG8GE2A-A001 | Samsung | eMMC 4.5 | 64 | -- | 169FBGA | Verified
+KLMAG2GESD-C02P | Samsung | eMMC | 16 | -- | 153FBGA | Verified
+KLMAG2GESD-B04Q | Samsung | eMMC 5.1 | 16 | -- | 153FBGA | Verified
+KLMAG2GESD-B03Q | Samsung | eMMC 5.0 | 16 | -- | 153FBGA | Verified
+MTFC4GMCDM-1M WT | Micron | eMMC | 4 | -- | 153FBGA | Verified
+MTFC2GMVEA-0M WT | Micron | eMMC | 2 | -- | 153FBGA | Verified
+MTFC4GMCAM-1M WT | Micron | eMMC | 4 | -- | 153FBGA | Verified
+MTFC2GMVEA-L1 WT | Micron | eMMC | 2 | -- | 153FBGA | Verified
+MTFC4GLVEA-0MWT | Micron | eMMC | 4 | -- | 153FBGA | Verified
+N2M400FDA311A3BF | Micron | eMMC | 4 | -- | 100 LBGA | Verified
+N2M400FDA311A30E | Micron | eMMC | 4 | -- | 100 LBGA | Verified
+N2M400FDA311A3BE | Micron | eMMC | 4 | -- | 100 LBGA | Verified
+SMJ53K2GMXEA-BT | SpecTek | eMMC | 2 | -- | 153FBGA | Verified
+SMJ53K2GMGDQ-FT | SpecTek | eMMC | 2 | -- | 153FBGA | Verified
+SMJ54U4GLVEA-BU | SpecTek | eMMC | 4 | -- | 153FBGA | Verified
+SMJ54A4GQAJAM-BU | SpecTek | eMMC | 4 | -- | 153FBGA | Verified
+SMJ54U4GLUDM-BU | SpecTek | eMMC | 4 | -- | 153FBGA | Verified
+SMJ54K4GMAADM-BU | SpecTek | eMMC | 4 | -- | 153FBGA | Verified
+MT29TZZZ8D5JKETS-107 | Micron | eMCP (eMMC + LPDDR3) | 8 | 1 | -- | Verified
+H9DP32A6AJACGR-KEM | SK Hynix | eMCP (eMMC + LPDDR) | 4 | 0.75 | -- | Verified
+H9DA2GH1GHAMBR-4EM | SK Hynix | eMCP (eMMC + LPDDR) | 2 | 0.125 | -- | Verified
+H9TQ52ACLTMCUR-KUM | SK Hynix | eMCP (eMMC + LPDDR3) | 64 | 4 | 221FBGA | Verified
+SMTJ96RZZ5D6JKFRL-107BT | SpecTek | eMCP (eMMC + LPDDR3) | 16 | 2 | -- | Verified
+KMKTS000VM-B604 | Samsung | eMCP (eMMC + LPDDR2) | 16 | 1 | -- | Verified
+SMTJ96RZZ5D6JKFRL-107FT | SpecTek | eMCP (eMMC + LPDDR3) | 16 | 2 | -- | Verified
+SMTJ95QZZ8D5JKEZB-107BT | SpecTek | eMCP (eMMC + LPDDR) | 8 | 1 | -- | Verified
+H9HP52ACPMADAR-KMM | SK Hynix | eMCP (eMMC + LPDDR4X) | 64 | 4 | 254FBGA | Verified
+SUTJ9A6ZZ5D6DKFRL-107BT | SpecTek | eMCP (eMMC + LPDDR3) | 16 | 2 | -- | Verified
+SMTJ95TZZ8D5JKEPD-107FT | SpecTek | eMCP (eMMC + LPDDR) | 8 | 1 | -- | Verified
+KMSJS000KA-B308 | Samsung | eMCP (eMMC + MDDR) | 4 | 0.5 | -- | Verified
+H9DA2GH1GJCMCR-4EMR | SK Hynix | eMCP (eMMC + LPDDR) | 2 | 0.125 | -- | Verified
+H9DA4GH2GJAMCR-4EM | SK Hynix | eMCP (eMMC + LPDDR) | 4 | 0.25 | -- | Verified
+H9DA4GH2JCMMCR-4EM | SK Hynix | eMCP (eMMC + LPDDR) | 4 | 0.25 | -- | Verified
+H9DA4GH2GHAMER-4EM | SK Hynix | eMCP (eMMC + LPDDR) | 4 | 0.25 | -- | Verified
+H9DA2GH1GHMMMR-4EM | SK Hynix | eMCP (eMMC + LPDDR) | 2 | 0.125 | -- | Verified
+KMJ5U000WA-B409 | Samsung | eMCP (eMMC + LPDDR) | 4 | 0.75 | -- | Verified
+KMJ5U000WM-B409 | Samsung | eMCP (eMMC + LPDDR) | 4 | 0.75 | -- | Verified
+KMN5U000FM-B203 | Samsung | eMCP (eMMC + LPDDR2) | 4 | 0.5 | -- | Verified
+KMQ72000SM-B316 | Samsung | eMCP | 8 | 1 | 221FBGA | Verified
+KMDT6001ZM-A625 | Samsung | eMCP (eMMC + LPDDR4X) | 16 | 2 | -- | Verified
+H9DA4GH2JHAMER-4EM | SK Hynix | eMCP (eMMC + LPDDR) | 4 | 0.25 | -- | Verified
+KMR820001M-B60900 | Samsung | eMCP (eMMC + LPDDR3) | 16 | 2 | -- | Verified
+K5E1G12ACC-D075 | Samsung | eMCP (eMMC + LPDDR) | 1 | 0.5 | -- | Verified
+KMK7X000VM-B314001 | Samsung | eMCP (eMMC + LPDDR2) | 4 | 0.125 | -- | Verified
+H9TA2GG1GDMCPR-4DM | SK Hynix | eMCP (eMMC + LPDDR) | 2 | 1 | -- | Verified
+KMK7X000VM-B314000 | Samsung | eMCP (eMMC + LPDDR2) | 4 | 0.125 | -- | Verified
+K524G2GACB-A050 | Samsung | eMCP (eMMC + LPDDR) | 4 | 2 | -- | Verified
+K524G2GACJ-B050 | Samsung | eMCP (eMMC + LPDDR) | 4 | 2 | -- | Verified
+K524G2GACI-B050 | Samsung | eMCP (eMMC + MDDR) | 4 | 2 | -- | Verified
+K524G2GACH-B050 | Samsung | eMCP (eMMC + MDDR) | 4 | 2 | -- | Verified
+K521H12ACB-B060 | Samsung | eMCP (eMMC + LPDDR) | 1 | 0.5 | -- | Verified
+KMKUS000VM-B410 | Samsung | eMCP (eMMC + LPDDR2) | 8 | 1 | -- | Verified
+KMFNX0012M-B214 | Samsung | eMCP (eMMC + LPDDR3) | 8 | 1 | -- | Verified
+TY9A0A111300KA40 | KIOXIA/Toshiba | eMCP (eMMC + LPDDR) | 1 | 0.5 | -- | Verified
+H9TA2GG1GDACPR-4DM | SK Hynix | eMCP (eMMC + LPDDR) | 2 | 1 | -- | Verified
+H9DA4VH2GJMMCR-4EM | SK Hynix | eMCP (eMMC + LPDDR) | 4 | 0.25 | -- | Verified
+H9DA8HH4JJAMCR-4EM | SK Hynix | eMCP (eMMC + LPDDR) | 8 | 0.5 | -- | Verified
+H9DA2GH1GJCMCR-4EM | SK Hynix | eMCP (eMMC + LPDDR) | 2 | 0.125 | -- | Verified
+H8ACU0EG0ABR-36M-C | SK Hynix | eMCP (eMMC + LPDDR) | 1 | 0.5 | -- | Verified
+H9DA2GG1GJMMMR-4EM | SK Hynix | eMCP (eMMC + LPDDR) | 2 | 0.125 | -- | Verified
+08EMCP08-NL2CV100 | Kingston | eMCP (eMMC + LPDDR2) | 8 | 1 | -- | Verified
+MS29C2G24MAKLA1-6I | Microsemi | eMCP (eMMC + LPDDR) | 2 | 1 | -- | Verified
+H9HP52AECMMDBR-KMM | SK Hynix | eMCP (eMMC + LPDDR4X) | 64 | 6 | 254FBGA | Verified
+H8BCS0PG0MBP-56M-C | SK Hynix | eMCP (eMMC + LPDDR) | 1 | 0.5 | -- | Verified
+H8ACUOEGOMAR36M | SK Hynix | eMCP (eMMC + LPDDR) | 1 | 0.5 | -- | Verified
+MT29TZZZ5D6YKFAH-125 | Micron | eMCP (eMMC + LPDDR3) | 16 | 2 | -- | Verified
+H9TQ32A4GTMCUR-KUM | SK Hynix | eMCP (eMMC + LPDDR3) | 4 | 0.5 | 221FBGA | Verified
+KMNJS000FM-B205 | Samsung | eMCP (eMMC + LPDDR2) | 4 | 0.5 | -- | Verified
+08EMCP04-NL2AV100 | Kingston | eMCP (eMMC + LPDDR2) | 8 | 0.5 | -- | Verified
+N14081K0HAFPB28F | Micron | eMCP (eMMC + LPDDR) | 1 | 0.5 | -- | ANDAZA
+04EMCP04-NL3DM627 | Kingston | eMCP (eMMC + LPDDR3) | 4 | 0.5 | -- | Verified
+SD5DH24A-4G-974 | SanDisk | eMCP (eMMC + LPDDR) | 4 | 0.5 | -- | Verified
+KMQE60013B-B318 | Samsung | eMCP (eMMC + LPDDR3) | 16 | 2 | -- | Verified
+KMGE6001BM-B421 | Samsung | eMCP (eMMC + LPDDR3) | 16 | 3 | -- | Verified
+TY90HH131635RA | KIOXIA/Toshiba | eMCP (eMMC + LPDDR) | 16 | 0.5 | -- | Verified
+KMV3U000LM-B304 | Samsung | eMCP (eMMC + MDDR) | 16 | 0.0625 | -- | Verified
+KMKYL000VM-B603 | Samsung | eMCP (eMMC + LPDDR2) | 16 | 1 | -- | Verified
+H9TQ53ACLTMCUR-KUM | SK Hynix | eMCP (eMMC + LPDDR3) | 64 | 4 | 221FBGA | Verified
+H9HP16AECMMDAR-KMM | SK Hynix | eMCP (eMMC + LPDDR4X) | 128 | 6 | 254FBGA | Verified
+KMQX60013A-B419 | Samsung | eMCP (eMMC + LPDDR3) | 32 | 2 | -- | Verified
+H9HP52ACPMMDAR-KEM | SK Hynix | eMCP (eMMC + LPDDR4X) | 64 | 4 | 254FBGA | Verified
+KM4X60002M-B321 | Samsung | eMCP (eMMC + LPDDR4X) | 32 | 3 | -- | Verified
+MT29VZZZAD8DQKSM-053 | Micron | eMCP (eMMC + LPDDR4X) | 64 | 4 | 254FBGA | Verified
+MT29VZZZAD8DQKSL-046 | Micron | eMCP (eMMC + LPDDR4X) | 64 | 4 | 254FBGA | Verified
+MT29TZZZAD8DKKFB-107 | Micron | eMCP (eMMC + LPDDR3) | 64 | 4 | -- | Verified
+UTJ95QZZ8D5JKEZB-107BT | SpecTek | eMCP (eMMC + LPDDR3) | 8 | 1 | -- | Verified
+KMGP6001BA-B514 | Samsung | eMCP (eMMC + LPDDR3) | 32 | 2 | 221FBGA | Verified
+KMDD6001DM-B320 | Samsung | eMCP (eMMC + LPDDR4X) | 32 | 4 | -- | Verified
+H9TQ17ABJTCCRU-KUM | SK Hynix | eMCP (eMMC + LPDDR3) | 16 | 2 | 221FBGA | Verified
+H9TQ27ABJTMCUR-KUM | SK Hynix | eMCP (eMMC + LPDDR3) | 32 | 2 | 221FBGA | Verified
+H9AG9G5ANBX100 | SK Hynix | eMCP (eMMC + LPDDR4X) | 64 | 4 | -- | Verified
+MT29VZZZBD8DQOPR-053 | Micron | eMCP (eMMC + LPDDR4X) | 64 | 6 | 254FBGA | Verified
+MT29VZZZ7D7DQKWL-053 | Micron | eMCP (eMMC + LPDDR4X) | 32 | 3 | 254FBGA | Verified
+MT29VZZZ7D8GQFSL-046 | Micron | eMCP (eMMC + LPDDR4X) | 64 | 3 | 254FBGA | Verified
+MT29VZZZ7D8DQFSL-046 | Micron | eMCP (eMMC + LPDDR4X) | 64 | 3 | 254FBGA | Verified
+MT29TZZZ5D7DKFRL-107 | Micron | eMCP (eMMC + LPDDR3) | 32 | 2 | -- | Verified
+KMDH6001DA-B425 | Samsung | eMCP (eMMC + LPDDR4X) | 64 | 4 | -- | Verified
+MT29VZZZAD9FQKSM-046 | Micron | uMCP (UFS 2.1 + LPDDR4X) | 128 | 4 | 254FBGA | Verified
+MT29VZZZAD9GQFSM-046 | Micron | eMCP (eMMC + LPDDR) | 128 | 4 | 254FBGA | Verified
+H9AG9GEANBX101 | SK Hynix | eMCP (eMMC + LPDDR4X) | 64 | 6 | -- | Verified
+H9AG9GDMNBX112 | SK Hynix | eMCP (eMMC + LPDDR4X) | 64 | 3 | -- | Verified
+H9AG8GDMNBX113 | SK Hynix | eMCP (eMMC + LPDDR4X) | 32 | 3 | -- | Verified
+08EMCP04-NL3DT227 | Kingston | eMCP (eMMC + LPDDR3) | 8 | 0.5 | -- | Verified
+08EMCP08-NL3DT227 | Kingston | eMCP (eMMC + LPDDR3) | 8 | 1 | -- | Verified
+16EMCP08-NL3DTB28 | Kingston | eMCP (eMMC + LPDDR3) | 16 | 1 | -- | Verified
+16EMCP16-EL3GTB29 | Kingston | eMCP (eMMC + LPDDR3) | 16 | 2 | -- | Verified
+32EMCP16-EL3GTB29 | Kingston | eMCP (eMMC + LPDDR3) | 32 | 2 | -- | Verified
+32EMCP24-EL3JTB29 | Kingston | eMCP (eMMC + LPDDR3) | 32 | 3 | -- | Verified
+64EMCP24-EL3JTA29 | Kingston | eMCP (eMMC + LPDDR3) | 64 | 3 | -- | Verified
+64EMCP32-EL3HTA29 | Kingston | eMCP (eMMC + LPDDR3) | 64 | 4 | -- | Verified
+16EMCP16-ML4ATB29 | Kingston | eMCP (eMMC + LPDDR4x) | 16 | 2 | -- | Verified
+32EMCP16-ML4ATB29 | Kingston | eMCP (eMMC + LPDDR4x) | 32 | 2 | -- | Verified
+32EMCP32-ML4BTB29 | Kingston | eMCP (eMMC + LPDDR4x) | 32 | 4 | -- | Verified
+64EMCP32-ML4BTA29 | Kingston | eMCP (eMMC + LPDDR4x) | 64 | 4 | -- | Verified
+MT29TZZZ7D7EKKBT-107 | Micron | eMCP (eMMC + LPDDR3) | 32 | 3 | -- | Verified
+H9AG9GDMNBX120N | SK Hynix | eMCP (eMMC + LPDDR) | 64 | 3 | -- | Verified
+H9AG9G5ANBX100R | SK Hynix | eMCP (eMMC + LPDDR4X) | 64 | 4 | -- | Verified
+H9AG9G5ANBX100N | SK Hynix | eMCP (eMMC + LPDDR4X) | 64 | 4 | -- | Verified
+32EP16-M4FTC32-GA67 | Kingston | eMCP (eMMC + LPDDR4X) | 32 | 2 | -- | Verified
+MT29VZZZ7D8FQFSL-046 | Micron | uMCP (UFS) | 64 | 3 | 254FBGA | Verified
+08EMCP08-NL2DM327-A01U | Kingston | eMCP (eMMC + LPDDR2) | 8 | 1 | -- | Verified
+KM3V6001CA-B708 | Samsung | uMCP (UFS 2.1) | 64 | 6 | 254FBGA | Verified
+KMQE60013M-B318T03 | Samsung | eMCP (eMMC + LPDDR3) | 16 | 2 | -- | Verified
+KMDP6001DB-B425 | Samsung | eMCP (eMMC + LPDDR4X) | 64 | 4 | -- | Verified
+KMQX6001BM-B514 | Samsung | eMCP (eMMC + LPDDR3) | 64 | 3 | -- | Verified
+KMQX6001BA-B514 | Samsung | eMCP (eMMC + LPDDR3) | 64 | 3 | -- | Verified
+MT29VZZZ7D8GUFSL-046 | Micron | eMCP (eMMC + LPDDR4X) | 64 | 3 | 254FBGA | Verified
+KMDX60018M-B425T09 | Samsung | eMCP (eMMC + LPDDR4X) | 32 | 3 | -- | Verified
+KM3V6001CB-B708 | Samsung | eMCP (eMMC + LPDDR4X) | 128 | 6 | 254FBGA | Verified
+KMQX60013M-B419 | Samsung | eMCP (eMMC + LPDDR3) | 32 | 2 | -- | Verified
+NE9F8FKALAX7-KG | Nanya | eMCP (eMMC + LPDDR3) | 16 | 2 | -- | Verified
+NE9F8FKALAXA7-KG | Nanya | eMCP (eMMC + LPDDR3) | 16 | 2 | -- | Verified
+32EM24-N3JTQ0A-GA01 | Kingston | eMCP (eMMC + LPDDR4) | 32 | 2 | -- | Verified
+32EP32-M4NTC2W-GA68 | Kingston | ePoP (eMMC + LPDDR4x) | 32 | 2 | 144-ball FBGA | Verified
+KMQE10013M-B318 | Samsung | eMCP | 16 | 2 | 221FBGA | Verified
+KMQN1000SM | Samsung | eMCP | 8 | 1 | 221FBGA | Verified
+H9TQ17A8GTMC | SK Hynix | eMCP | 16 | 1 | 221FBGA | Verified
+MT29TZZZ4D4BKERL | Micron | eMCP | 4 | 0.5 | 221FBGA | Verified
+N2M400GDA321A3BE | Micron | eMMC | 4 | -- | 100 LBGA | Verified
+THGBM2G9DBFBAI2 | Kioxia | eMMC | 64 | -- | 153FBGA | Verified
+SMJ54A4GQAAAM-BU | SpecTek | eMMC | 4 | -- | 153FBGA | Verified
+SDIN8DE1-8G-XI | SanDisk | eMMC 4.51 | 8 | -- | 153FBGA | Verified
+SDIN8DE1-8G-I | SanDisk | eMMC 4.51 | 8 | -- | 153FBGA | Verified
+SDIN8DE1-8G-A | SanDisk | eMMC 4.51 | 8 | -- | 153FBGA | Verified
+KLMAG2GESD-B04Q019 | Samsung | eMMC 5.1 | 16 | -- | 153FBGA | Verified
+KLM8G8GETF-B041 | Samsung | eMMC 5.1 | 8 | -- | 153FBGA | Verified
+KLMAG2WEBC-B031 | Samsung | eMMC 5.0 | 16 | -- | 153FBGA | Verified
+THGBMAG5A1JBAWR | Kioxia | eMMC | 4 | -- | 153FBGA | Verified
+SDIN8DE4-32G-K | SanDisk | eMMC | 32 | -- | 153FBGA | Verified
+SDIN8DE4-32G-1210B | SanDisk | eMMC | 32 | -- | 153FBGA | Verified
+SDIN8DE2-16G | SanDisk | eMMC 4.51 | 16 | -- | 153FBGA | Verified
+SDIN5C2-8G-L | SanDisk | eMMC | 8 | -- | 153FBGA | Verified
+THGBMBG5D1KBAIT | Kioxia | eMMC 4.41 | 4 | -- | 153FBGA | Verified
+H26M78002ANR | SK Hynix | eMMC 5.1 | 64 | -- | 169FBGA | Verified
+SDIN8DE2-16G-XI | SanDisk | eMMC 4.51 | 16 | -- | 153FBGA | Verified
+SDIN8DE4-32G-I | SanDisk | eMMC | 32 | -- | 153FBGA | Verified
+KLMCG8WEBD-B031 | Samsung | eMMC 5.0 | 64 | -- | 153FBGA | Verified
+SDIN8DE2-16G-1210B | SanDisk | eMMC 4.51 | 16 | -- | 153FBGA | Verified
+EMMC04G-S100-A08 | Kingston | eMMC 5.0 | 4 | -- | 153BGA | Verified
+THGBMDG5D1KBAIL | Kioxia | eMMC 4.41 | 4 | -- | 153FBGA | Verified
+EMMC04G-W100-A08U | Kingston | eMMC 5.0 | 4 | -- | 153FBGA | Verified
+THGBMBG5D1LBAIL | Kioxia | eMMC | 4 | -- | 153FBGA | Verified
+EMMC08G-T227 | Kingston | eMMC 5.0 | 8 | -- | 153FBGA | Verified
+EMMC16G-T527 | Kingston | eMMC | 16 | -- | 153FBGA | Verified
+MTFC128GAZAQJP-AAT | Micron | eMMC | 128 | -- | 153FBGA | Verified
+THGBMNG5D1LBAIK | Kioxia | eMMC 5.0 | 4 | -- | 153FBGA | Verified
+KLMCGAFEJA-B001 | Samsung | eMMC 4.41 | 64 | -- | 153FBGA | Verified
+EMMC32G-T527 | Kingston | eMMC | 32 | -- | 153FBGA | Verified
+EMMC04G-S100-A08U | Kingston | eMMC 5.0 | 4 | -- | 153FBGA | Verified
+KLMAG2GE4A-A001000 | Samsung | eMMC 4.41 | 16 | -- | 169FBGA | Verified
+THGBMHG7C2LBAIL | Kioxia | eMMC 5.1 | 16 | -- | 153FBGA | Verified
+EMMC08G-W325-E51U | Kingston | eMMC 5.1 | 8 | -- | 153FBGA | Verified
+EMMC16G-M525-X01U | Kingston | eMMC | 16 | -- | 153FBGA | Verified
+EMMC04G-M627-A01 | Kingston | eMMC 5.0 | 4 | -- | 153FBGA | Verified
+EMMC32G-T527-A01 | Kingston | eMMC | 32 | -- | 153FBGA | Verified
+EMMC04G-W100-E08U | Kingston | eMMC 5.0 | 4 | -- | 153FBGA | Verified
+EMMC04G-W627-X01U | Kingston | eMMC 5.1 | 4 | -- | 153FBGA | Verified
+EMMC16G-IB29-PE90R | Kingston | eMMC 5.1 | 16 | -- | 153FBGA | Verified
+EMMC16G-TB29-PE90R | Kingston | eMMC | 16 | -- | 153FBGA | Verified
+EMMC16G-M525-X01U-I | Kingston | eMMC | 16 | -- | 153FBGA | Verified
+EMMC32G-M525-A01 | Kingston | eMMC 5.0 | 32 | -- | 153FBGA | Verified
+EMMC16G-W525-X01U | Kingston | eMMC | 16 | -- | 153FBGA | Verified
+EMMC16G-M525-X01 | Kingston | eMMC 5.0 | 16 | -- | 153FBGA | Verified
+EMMC08G-M325 | Kingston | eMMC 5.0 | 8 | -- | 153FBGA | Verified
+THGBMHG7C2LBAWR | Kioxia | eMMC | 16 | -- | 153FBGA | Verified
+EMMC04G-S627-X02U | Kingston | eMMC 5.1 | 4 | -- | 153FBGA | Verified
+EMMC16G-TB28-A20 | Kingston | eMMC | 16 | -- | 153FBGA | Verified
+EMMC04G-M627-X02U | Kingston | eMMC 5.0 | 4 | -- | 153FBGA | Verified
+EMMC04G-W627 | Kingston | eMMC 5.1 | 4 | -- | 153FBGA | Verified
+EMMC04G-M627-X01U | Kingston | eMMC 5.0 | 4 | -- | 153FBGA | Verified
+EMMC32G-M527 | Kingston | eMMC 5.0 | 32 | -- | 153FBGA | Verified
+KLMAG2GE4A-A001 | Samsung | eMMC 4.41 | 16 | -- | 169FBGA | Verified
+SDIN5C2-4G-1024DT | SanDisk | eMMC 4.41 | 4 | -- | 153FBGA | Verified
+KLMAG2GEPD-B031 | Samsung | eMMC 5.0 | 16 | -- | 153FBGA | Verified
+MTFC8GACAAAM-4M IT | Micron | eMMC | 8 | -- | 153FBGA | Verified
+THGBMHG6C1LBAU6 | Kioxia | eMMC | 8 | -- | 153FBGA | Verified
+EMMC08G-M728 | Kingston | eMMC | 8 | -- | 153FBGA | Verified
+EMMC04G-M627-X03U | Kingston | eMMC 5.0 | 4 | -- | 153FBGA | Verified
+EMMC16G-M525-X51 | Kingston | eMMC | 16 | -- | 153FBGA | Verified
+THGBMHG6C1LBAWL | Kioxia | eMMC | 8 | -- | 153FBGA | Verified
+EMMC04G-W627-E02U | Kingston | eMMC 5.1 | 4 | -- | 153FBGA | Verified
+EMMC32G-TA28-A20 | Kingston | eMMC | 32 | -- | 153FBGA | Verified
+EMMC16G-W525-E51U | Kingston | eMMC | 16 | -- | 153FBGA | Verified
+THGBMHG6C1LBAW6 | Kioxia | eMMC | 8 | -- | 153FBGA | Verified
+EMMC04G-W627-Z02U | Kingston | eMMC 5.1 | 4 | -- | 153FBGA | Verified
+EMMC16G-M525-A51 | Kingston | eMMC | 16 | -- | 153FBGA | Verified
+EMMC04G-W627-Y02U | Kingston | eMMC 5.1 | 4 | -- | 153FBGA | Verified
+MTFC8GACAEAM-1M WT | Micron | eMMC | 8 | -- | 153FBGA | Verified
+MTFC4GLDEA-0M WT | Micron | eMMC | 4 | -- | 153FBGA | Verified
+MTFC4GLUDM-AIT | Micron | eMMC | 4 | -- | 153FBGA | Verified
+MTFC4GLDEA-4M IT | Micron | eMMC | 4 | -- | 153FBGA | Verified
+H26M78002ANRI | SK Hynix | eMMC 5.1 | 64 | -- | 169FBGA | Verified
+H26M78003BFR | SK Hynix | eMMC | 64 | -- | 169FBGA | Verified
+THGBMGT0T8LBAIG | Kioxia | eMMC | 128 | -- | 153FBGA | Verified
+THGBMFT0C8LBAIG | Kioxia | eMMC | 128 | -- | 153FBGA | Verified
+KE4CN2H5A | Kingston | eMMC 4.5 | 4 | -- | 153FBGA | Verified
+MTFC4GACAAAM-1M IT | Micron | eMMC 4.5 | 4 | -- | 153FBGA | Verified
+MTFC4GACAAAM-4M IT | Micron | eMMC | 4 | -- | 153FBGA | Verified
+MTFC4GACAJCN-4M IT | Micron | eMMC 5.0 | 4 | -- | 153FBGA | Verified
+MTFC4GACAJCN-4M WT | Micron | eMMC 5.0 | 4 | -- | 153FBGA | Verified
+MTFC4GACAAAM-4M WT | Micron | eMMC | 4 | -- | 153FBGA | Verified
+MTFC4GACAECN-1M WT | Micron | eMMC | 4 | -- | 153FBGA | Verified
+MTFC4GACAEAM-1M WT | Micron | eMMC | 4 | -- | 153FBGA | Verified
+THGBR2G7D2JBA01 | Kioxia | eMMC | 16 | -- | 153FBGA | Verified
+THGBMFG7C2LBAIW | Kioxia | eMMC | 16 | -- | 153FBGA | Verified
+MTFC8GLDEA-1M WT | Micron | eMMC | 8 | -- | 153FBGA | Verified
+MTFC8GAKAJCN-1M WT | Micron | eMMC 5.0 | 8 | -- | 153FBGA | Verified
+MTFC16GJVEC-2M WT | Micron | eMMC | 16 | -- | 153FBGA | Verified
+MTFC8GACAECN-1M WT | Micron | eMMC | 8 | -- | 153FBGA | Verified
+KLM4G1FEPD-B031 | Samsung | eMMC 5.0 | 4 | -- | 153FBGA | Verified
+THGBMAG8A4JBA4R | Kioxia | eMMC | 32 | -- | 153FBGA | Verified
+MTFC8GACAENS-K1 AIT | Micron | eMMC | 8 | -- | 153FBGA | Verified
+MTFC8GAMALNA-AAT | Micron | eMMC 5.1 | 8 | -- | 100 TBGA | Verified
+MTFC8GACAEDQ-AAT | Micron | eMMC | 8 | -- | 100 LBGA | Verified
+MTFC8GACAENS-5M AIT:A | Micron | eMMC | 8 | -- | 153FBGA | Verified
+MTFC8GLVEA-4M IT | Micron | eMMC 4.41 | 8 | -- | 153FBGA | Verified
+MTFC8GACAENS-5M AAT | Micron | eMMC | 8 | -- | 153FBGA | Verified
+H26M52103FPR | SK Hynix | eMMC | 16 | -- | 153FBGA | Verified
+MTFC8GACAEDQ-AIT | Micron | eMMC | 8 | -- | 100 LBGA | Verified
+MTFC8GACAEDQ-K1 AIT | Micron | eMMC | 8 | -- | 100 LBGA | Verified
+SDIN8DE4-16G | SanDisk | eMMC | 16 | -- | 153FBGA | Verified
+KLMBG4GESD-C02P | Samsung | eMMC | 32 | -- | 153FBGA | Verified
+KLMBG4GEUF-B04P | Samsung | eMMC 5.1 | 32 | -- | 153FBGA | Verified
+KLMAG2GEUF-B04Q | Samsung | eMMC 5.1 | 16 | -- | 153FBGA | Verified
+H26M78002BFR | SK Hynix | eMMC 5.1 | 64 | -- | 169FBGA | Verified
+MTFC8GACAAAM-1M WT | Micron | eMMC 4.51 | 8 | -- | 153FBGA | Verified
+IS21ES04G-JCLI | ISSI | eMMC 5.0 | 4 | -- | 153BGA | Verified
+EMMC04G-W627-B01 | Kingston | eMMC 5.1 | 4 | -- | 153FBGA | Verified
+MTFC32GAMAKAM-WT | Micron | eMMC | 32 | -- | 153FBGA | Verified
+EMMC16G-TB29-PZ90 | Kingston | eMMC | 16 | -- | 153FBGA | Verified
+SDINADF4-64G-D | SanDisk | eMMC 5.1 | 64 | -- | 153FBGA | Verified
+EMMC16G-TB29-PA70 | Kingston | eMMC | 16 | -- | 153FBGA | Verified
+MTFC64GAOAMEA-F1WT | Micron | UFS 2.1 | 64 | -- | 153FBGA | Verified
+KLM8G1GEUF-B04P | Samsung | eMMC 5.1 | 8 | -- | 153FBGA | Verified
+THGBM5G6A2JBAIT | Kioxia | eMMC | 8 | -- | 153FBGA | Verified
+MTFC8GACAALT-4M IT | Micron | eMMC 4.51 | 8 | -- | 153FBGA | Verified
+MTFC4GMWDQ-3M AIT A | Micron | eMMC | 4 | -- | 153FBGA | Verified
+MTFC8GAMALBH-AIT | Micron | eMMC 5.1 | 8 | -- | 153FBGA | Verified
+H26M41103HPRI | SK Hynix | eMMC 5.0 | 8 | -- | 153FBGA | Verified
+KLMAG2GEUF-B04P | Samsung | eMMC 5.1 | 16 | -- | 153FBGA | Verified
+KLMBG4GESD-B04P | Samsung | eMMC 5.1 | 32 | -- | 153FBGA | Verified
+SDIN5C4-64G-L | SanDisk | eMMC | 64 | -- | 153FBGA | Verified
+THGBMAG6A2JBAWR | Kioxia | eMMC 4.5 | 8 | -- | 153FBGA | Verified
+THGBMHG6C1LBAAL | Kioxia | eMMC | 8 | -- | 153FBGA | Verified
+EMMC64G-TA29 | Kingston | eMMC | 64 | -- | 153FBGA | Verified
+EMMC128-TA29 | Kingston | eMMC | 128 | -- | 153FBGA | Verified
+MTFC4GLGDQ-AIT Z | Micron | eMMC | 4 | -- | 153FBGA | Verified
+MTFC128GAOAMEA-F1WT | Micron | UFS 2.1 | 128 | -- | 153FBGA | Verified
+KE4CN6C6A | Kingston | eMMC 4.5 | 64 | -- | 169FBGA | Verified
+THGBMHG7C2LBAU7 | Kioxia | eMMC | 16 | -- | 153FBGA | Verified
+MTFC128GAPALNS-IT | Micron | eMMC | 128 | -- | 153FBGA | Verified
+MTFC64GAPALGT-AIT | Micron | eMMC | 64 | -- | 153FBGA | Verified
+EMMC08G-W325 | Kingston | eMMC 5.1 | 8 | -- | 153FBGA | Verified
+KLMAG2GESD-B04P | Samsung | eMMC 5.1 | 16 | -- | 153FBGA | Verified
+KLMBG4GEUF-B04Q | Samsung | eMMC 5.1 | 32 | -- | 153FBGA | Verified
+MTFC128GAPALNS-AIT | Micron | eMMC | 128 | -- | 153FBGA | Verified
+MTFC64GAPALBH-IT | Micron | eMMC | 64 | -- | 153FBGA | Verified
+MTFC16GAPALNA-AIT | Micron | eMMC 5.1 | 16 | -- | 100 TBGA | Verified
+EMMC04G-M627-Y02U | Kingston | eMMC 5.0 | 4 | -- | 153FBGA | Verified
+THGBM5G7A2JBAIR | Kioxia | eMMC 4.41 | 16 | -- | 153FBGA | Verified
+KLMDGAGE2A-A001-P01 | Samsung | eMMC 4.5 | 128 | -- | 169FBGA | Verified
+H26M42002GMR | SK Hynix | eMMC 5.1 | 8 | -- | 153FBGA | Verified
+THGBMBG9D8KBAIG | Kioxia | eMMC | 64 | -- | 153FBGA | Verified
+THGBMBG9D8KBAIGYFJ | Kioxia | eMMC | 64 | -- | 153FBGA | Verified
+THGBMGG9T4LBAIR | Kioxia | eMMC | 64 | -- | 153FBGA | Verified
+MTFC32GJVED-4M IT | Micron | eMMC 4.41 | 32 | -- | 153FBGA | Verified
+THGBMHG8C4LBAU7 | Kioxia | eMMC | 32 | -- | 153FBGA | Verified
+H26M42002GSR | SK Hynix | eMMC 5.1 | 8 | -- | -- | Verified
+H26M42003FMR | SK Hynix | eMMC | 8 | -- | 153FBGA | Verified
+THGBMHG8C4LBAW7 | Kioxia | eMMC | 32 | -- | 153FBGA | Verified
+MTFC32GAKAECN-3M WT | Micron | eMMC 5.0 | 32 | -- | -- | Verified
+KLMBG4WE4A-A001003 | Samsung | eMMC 4.41 | 32 | -- | 169FBGA | Verified
+MTFC32GAKAECN-4M IT | Micron | eMMC | 32 | -- | -- | Verified
+MTFC32GAKAENA-4M IT | Micron | eMMC 5.0 | 32 | -- | 100 TBGA | Verified
+MTFC32GAPALBH-AAT | Micron | eMMC | 32 | -- | 153 TFBGA | Verified
+MTFC128GAJAEDN-IT | Micron | eMMC | 128 | -- | -- | Verified
+THGBMHG8C4LBAWR | Kioxia | eMMC | 32 | -- | 153FBGA | Verified
+MTFC32GAPALBH-AIT | Micron | eMMC | 32 | -- | 153 TFBGA | Verified
+MTFC32GAKAEJP-5M AIT | Micron | eMMC | 32 | -- | 153 VFBGA | Verified
+MTFC32GAKAECN-5M AIT | Micron | eMMC | 32 | -- | -- | Verified
+MTFC128GAJAECE-AIT | Micron | eMMC | 128 | -- | -- | Verified
+MTFC32GAKAEEF-AIT | Micron | eMMC | 32 | -- | -- | Verified
+MTFC32GANALEA-WT | Micron | eMMC | 32 | -- | -- | Verified
+MTFC32GAKAEEF-AAT | Micron | eMMC | 32 | -- | -- | Verified
+MTFC32GAKAECN-4M AIT | Micron | eMMC | 32 | -- | -- | Verified
+KLMBG4WEBD-B031 | Samsung | eMMC 5.0 | 32 | -- | 153FBGA | Verified
+KLMBG4WEMC-B031 | Samsung | eMMC 5.0 | 32 | -- | 153FBGA | Verified
+MTFC32GAKAEJP-4M IT | Micron | eMMC | 32 | -- | 153 VFBGA | Verified
+MTFC128GAJAECE-AAT | Micron | eMMC | 128 | -- | -- | Verified
+MTFC32GAKAECN-AIT | Micron | eMMC | 32 | -- | -- | Verified
+MTFC32GAKAEDQ-AIT | Micron | eMMC 5.0 | 32 | -- | 100 LBGA | Verified
+H26M64002DQR | SK Hynix | eMMC 5.1 | 32 | -- | 169FBGA | Verified
+THGBMHG9C8LBAIG | Kioxia | eMMC | 64 | -- | 153FBGA | Verified
+KLMBG4GE2A-A001 | Samsung | eMMC 4.5 | 32 | -- | 169FBGA | Verified
+KLMBG8FEJA-A001 | Samsung | eMMC 4.41 | 32 | -- | 169FBGA | Verified
+H26M64002BNR | SK Hynix | eMMC 5.1 | 32 | -- | 169FBGA | Verified
+H26M21001FPR | SK Hynix | eMMC | 2 | -- | 153FBGA | Verified
+KLMBG8FE3B-A001 | Samsung | eMMC 4.41 | 32 | -- | 169FBGA | Verified
+H26M62002GPR | SK Hynix | eMMC 5.1 | 32 | -- | 153FBGA | Verified
+KLMBG8FEJA-A001T19 | Samsung | eMMC 4.41 | 32 | -- | 169FBGA | Verified
+THGBMHG9C8LBAU8 | Kioxia | eMMC | 64 | -- | 153FBGA | Verified
+THGBMFG9C4LBAIR | Kioxia | eMMC | 64 | -- | 153FBGA | Verified
+KE4BT5D6A | Kingston | eMMC | 32 | -- | -- | Verified
+KE4CN5B6A | Kingston | eMMC 4.5 | 32 | -- | 169FBGA | Verified
+EMMC32G-S100-RB9U | Kingston | eMMC | 32 | -- | -- | Verified
+SDIN8DE4-128G | SanDisk | eMMC | 128 | -- | 153FBGA | Verified
+SDIN8DE4-64G-1210B | SanDisk | eMMC | 64 | -- | 153FBGA | Verified
+SDINBDA6-128G | SanDisk | eMMC | 128 | -- | 153FBGA | Verified
+EMMC16G-S100 | Kingston | eMMC 5.0 | 16 | -- | -- | Verified
+THGBMBG7D2KBALL | Kioxia | eMMC 5.1 | 16 | -- | 153FBGA | Verified
+EMMC16G-S325 | Kingston | eMMC | 16 | -- | -- | Verified
+KE4CN4A5A | Kingston | eMMC 4.5 | 16 | -- | 153FBGA | Verified
+EMMC08G-S100 | Kingston | eMMC 5.0 | 8 | -- | -- | Verified
+KLMCGAFEJA-A001 | Samsung | eMMC 4.41 | 64 | -- | 169FBGA | Verified
+H26M52002CKR | SK Hynix | eMMC 5.1 | 16 | -- | 169FBGA | Verified
+THGBMHG9C8LBAW8 | Kioxia | eMMC | 64 | -- | 153FBGA | Verified
+H26M52002EQR | SK Hynix | eMMC 5.1 | 16 | -- | 169FBGA | Verified
+EMMC08G-V100 | Kingston | eMMC | 8 | -- | -- | Verified
+KE4BT4B6A | Kingston | eMMC | 16 | -- | -- | Verified
+MTFC16GKQDI-IT | Micron | eMMC | 16 | -- | -- | Verified
+THGBM4G7D2GBAIE | Kioxia | eMMC | 16 | -- | 153FBGA | Verified
+THGBMAG7A2JBAIR | Kioxia | eMMC | 16 | -- | 153FBGA | Verified
+KLMAG4FEJA-A002 | Samsung | eMMC | 16 | -- | 169FBGA | Verified
+MTFC16GJSEC-IT | Micron | eMMC | 16 | -- | -- | Verified
+MTFC64GJVDN-4M IT | Micron | eMMC 4.41 | 64 | -- | -- | Verified
+KLMAG4FEJA-B001 | Samsung | eMMC 4.41 | 16 | -- | 153FBGA | Verified
+KLMDG8JENB-B041 | Samsung | eMMC 5.1 | 128 | -- | 153FBGA | Verified
+KLMAG4FE3B-A001T03 | Samsung | eMMC 4.41 | 16 | -- | 169FBGA | Verified
+MTFC16GJVEC-4M IT | Micron | eMMC 4.41 | 16 | -- | -- | Verified
+KLMDG8JEUD-B04P | Samsung | eMMC 5.1 | 128 | -- | 153FBGA | Verified
+KLMDG4UERM-B041 | Samsung | eMMC 5.1 | 128 | -- | 153FBGA | Verified
+MTFC16GJTEC-WT | Micron | eMMC | 16 | -- | -- | Verified
+MTFC16GJUEC-WT | Micron | eMMC | 16 | -- | -- | Verified
+MTFC16GJGDQ-AIT:Z | Micron | eMMC | 16 | -- | -- | Verified
+MTFC16GJGEF-AIT Z | Micron | eMMC | 16 | -- | -- | Verified
+MTFC16GJDDQ-4M IT | Micron | eMMC | 16 | -- | -- | Verified
+MTFC16GJDEC-4M IT | Micron | eMMC | 16 | -- | -- | Verified
+MTFC16GJDNA-4M IT | Micron | eMMC | 16 | -- | -- | Verified
+MTFC16GAKAECN-2M WT | Micron | eMMC | 16 | -- | -- | Verified
+MTFC16GHKDH-ET | Micron | eMMC | 16 | -- | -- | Verified
+MTFC16GAKAECN-4M IT | Micron | eMMC | 16 | -- | -- | Verified
+MTFC16GAKAECN-AIT | Micron | eMMC | 16 | -- | -- | Verified
+MTFC16GAKAEEF-O1 AIT | Micron | eMMC | 16 | -- | -- | Verified
+MTFC16GAKAECN-5M AIT | Micron | eMMC | 16 | -- | -- | Verified
+MTFC16GAKAEEF-AAT | Micron | eMMC | 16 | -- | -- | Verified
+MTFC16GAKAENA-4M IT | Micron | eMMC | 16 | -- | 100 TBGA | Verified
+SDIN5C1-32G | SanDisk | eMMC | 32 | -- | 153FBGA | Verified
+KLMCGAFE4B-B001 | Samsung | eMMC 4.5 | 64 | -- | 153FBGA | Verified
+MTFC16GJTEC-2 WT | Micron | eMMC | 16 | -- | -- | Verified
+MTFC64GAKAEEY-4M IT | Micron | eMMC 5.0 | 64 | -- | -- | Verified
+MTFC16GAPALBH-AIT | Micron | eMMC | 16 | -- | 153 TFBGA | Verified
+MTFC16GAKAEJP-4M IT | Micron | eMMC | 16 | -- | 153 VFBGA | Verified
+MTFC16GAKAEJP-5M AIT | Micron | eMMC | 16 | -- | 153 VFBGA | Verified
+THGBM5G7B2JBAIM | Kioxia | eMMC 4.41 | 16 | -- | 153FBGA | Verified
+KLMAG4FEJA-A002037 | Samsung | eMMC | 16 | -- | 169FBGA | Verified
+MTFC16GKQDI | Micron | eMMC | 16 | -- | -- | Verified
+MTFC8GLWDQ-3M AIT A | Micron | eMMC | 8 | -- | -- | Verified
+MTFC16GLTAM-WT | Micron | eMMC | 16 | -- | -- | Verified
+KLMAG4EEHM-B101 | Samsung | eMMC | 16 | -- | 153FBGA | Verified
+MTFC16GLXDV-WT | Micron | eMMC | 16 | -- | -- | Verified
+MTFC16GLWDQ-4MA IT:Z | Micron | eMMC | 16 | -- | -- | Verified
+TH58TAG9D2FBASA | Kioxia | eMMC | 16 | -- | -- | Verified
+MTFC16GLWDM-4M_AIT_Z | Micron | eMMC | 16 | -- | -- | Verified
+MTFC8GLCDM-1M | Micron | eMMC | 8 | -- | -- | Verified
+MTFC32GJDED-4M IT | Micron | eMMC | 32 | -- | -- | Verified
+MTFC64GAJAEDN-5M AIT | Micron | eMMC | 64 | -- | -- | Verified
+MTFC64GAKAEYF-4M_IT | Micron | eMMC | 64 | -- | -- | Verified
+KLMCG4JENB-B041 | Samsung | eMMC 5.1 | 64 | -- | 153FBGA | Verified
+KE4CN3H5A | Kingston | eMMC 4.5 | 8 | -- | 153FBGA | Verified
+SDINADF4-32G-H | SanDisk | eMMC 5.1 | 32 | -- | 153FBGA | Verified
+SDINADF4-16G-H | SanDisk | eMMC 5.1 | 16 | -- | 153FBGA | Verified
+SDINADF4-64G-H | SanDisk | eMMC 5.1 | 64 | -- | 153FBGA | Verified
+SDINADF4-32G-D | SanDisk | eMMC 5.1 | 32 | -- | 153FBGA | Verified
+SDINADF4-16G-B | SanDisk | eMMC 5.1 | 16 | -- | 153FBGA | Verified
+SDIN8DE2-8G-XA | SanDisk | eMMC | 8 | -- | 153FBGA | Verified
+SDINADF4-16G-1194H | SanDisk | eMMC 5.1 | 16 | -- | 153FBGA | Verified
+SDINADF4-128G-H | SanDisk | eMMC 5.1 | 128 | -- | 153FBGA | Verified
+SDIN8DE2-4G | SanDisk | eMMC 4.51 | 4 | -- | 153FBGA | Verified
+SDINADF4-64G-M | SanDisk | eMMC 5.1 | 64 | -- | 153FBGA | Verified
+SDIN8DE2-4G-XI | SanDisk | eMMC 4.51 | 4 | -- | 153FBGA | Verified
+SDINADF4-128G-L | SanDisk | eMMC 5.1 | 128 | -- | 153FBGA | Verified
+SDINADF4-256G-H | SanDisk | eMMC 5.1 | 256 | -- | 153FBGA | Verified
+SDIN7DP2-8G | SanDisk | eMMC 4.51 | 8 | -- | 153FBGA | Verified
+SDINADF4-64G-1225PT | SanDisk | eMMC 5.1 | 64 | -- | 153FBGA | Verified
+SDIN8DE2-8G-1210B | SanDisk | eMMC | 8 | -- | 153FBGA | Verified
+SDIN8DE2-4G-I | SanDisk | eMMC | 4 | -- | 153FBGA | Verified
+KLM8G1WEMD-B031 | Samsung | eMMC 5.0 | 8 | -- | 153FBGA | Verified
+MTFC8GKQDI-IT | Micron | eMMC | 8 | -- | -- | Verified
+SDIN8DE2-4G-XA | SanDisk | eMMC | 4 | -- | 153FBGA | Verified
+SDIN7DP2-16G | SanDisk | eMMC | 16 | -- | 153FBGA | Verified
+KLM8G1GEAC-C021 | Samsung | eMMC | 8 | -- | -- | Verified
+MTFC8GKQDI | Micron | eMMC | 8 | -- | -- | Verified
+KLM8G1GEUF-B04Q | Samsung | eMMC 5.1 | 8 | -- | 153FBGA | Verified
+KLM8G1GEND-B041 | Samsung | eMMC 5.1 | 8 | -- | 153FBGA | Verified
+KLMCG8JENB-B041 | Samsung | eMMC 5.1 | 64 | -- | 153FBGA | Verified
+MTFC64GAJAEDN-AIT | Micron | eMMC | 64 | -- | -- | Verified
+KLM8G1GESD-B03Q | Samsung | eMMC 5.0 | 8 | -- | 153FBGA | Verified
+KLMDGAGEAC-B001 | Samsung | eMMC 4.5 | 128 | -- | 153FBGA | Verified
+KLM8G1GESD-B04Q | Samsung | eMMC 5.1 | 8 | -- | 153FBGA | Verified
+MTFC8GLDEA-4M IT | Micron | eMMC | 8 | -- | -- | Verified
+MTFC8GLGDQ-AIT Z | Micron | eMMC | 8 | -- | -- | Verified
+MTFC8GLWDM-3M AIT Z | Micron | eMMC | 8 | -- | -- | Verified
+MTFC8GKQDQ-IT | Micron | eMMC | 8 | -- | -- | Verified
+MTFC8GLTEA-1F WT | Micron | eMMC | 8 | -- | -- | Verified
+MTFC8GLWDQ-3L AAT Z | Micron | eMMC | 8 | -- | -- | Verified
+MTFC8GLWDM-3L_AAT_Z | Micron | eMMC | 8 | -- | -- | Verified
+MTFC8GLWDQ-3L_AITI_Z | Micron | eMMC | 8 | -- | -- | Verified
+MTFC8GLWDQ-3M_AIT_Z | Micron | eMMC | 8 | -- | -- | Verified
+MTFC8GLVEA-1M WT | Micron | eMMC | 8 | -- | -- | Verified
+MTFC8GLDDQ-4M IT | Micron | eMMC | 8 | -- | -- | Verified
+MTFC8GLCDM-1M WT | Micron | eMMC 4.51 | 8 | -- | -- | Verified
+THGBM4G6D2HBAIR | Kioxia | eMMC | 8 | -- | 153FBGA | Verified
+KLM8G2WEPD-B031 | Samsung | eMMC 5.0 | 8 | -- | 153FBGA | Verified
+H26M42001EFR | SK Hynix | eMMC | 8 | -- | 169FBGA | Verified
+H26M42001FMR | SK Hynix | eMMC | 8 | -- | 153FBGA | Verified
+H26M44001CAR | SK Hynix | eMMC | 8 | -- | 169FBGA | Verified
+H26M42002GNR | SK Hynix | eMMC 5.1 | 8 | -- | 169FBGA | Verified
+THGBMAG6A2JBIR | Kioxia | eMMC 4.41 | 8 | -- | 153FBGA | Verified
+KLM8G2EEHM-B101 | Samsung | eMMC | 8 | -- | 153FBGA | Verified
+MTFC4GGQDQ-IT | Micron | eMMC | 4 | -- | -- | Verified
+MTFC4GMVEA-4M IT | Micron | eMMC 4.41 | 4 | -- | -- | Verified
+MTFC4GGQDI-IT | Micron | eMMC | 4 | -- | -- | Verified
+MTFC4GACAANA-4M IT | Micron | eMMC 4.51 | 4 | -- | 100 TBGA | Verified
+MTFC4GMVEA-1M WT | Micron | eMMC | 4 | -- | -- | Verified
+MTFC8GACAANA-4M IT | Micron | eMMC | 8 | -- | 100 TBGA | Verified
+MTFC4GACAALT-4M IT | Micron | eMMC 4.51 | 4 | -- | -- | Verified
+MTFC4GACAANA-4M WT | Micron | eMMC 4.51 | 4 | -- | 100 TBGA | Verified
+MTFC32GJDED-3M WT | Micron | eMMC | 32 | -- | -- | Verified
+MTFC4GMDEA-4M IT | Micron | eMMC | 4 | -- | -- | Verified
+KLMCG8GESD-B04Q | Samsung | eMMC 5.1 | 64 | -- | 153FBGA | Verified
+MTFC4GMWDQ-3M AIT | Micron | eMMC | 4 | -- | -- | Verified
+MTFC4GMDEA-1M WT | Micron | eMMC | 4 | -- | -- | Verified
+MTFC4GMWDM-3M AIT:A | Micron | eMMC | 4 | -- | -- | Verified
+MTFC4GMWDQ-AIT | Micron | eMMC | 4 | -- | -- | Verified
+THGBM5G5A1JBAIP | Kioxia | eMMC 4.41 | 4 | -- | 153FBGA | Verified
+MTFC4GLDDQ-4M IT | Micron | eMMC | 4 | -- | -- | Verified
+KLM4G2EDFD-A301 | Samsung | eMMC | 4 | -- | 169FBGA | Verified
+KLM4G1GETE-B041 | Samsung | eMMC 5.1 | 4 | -- | 153FBGA | Verified
+KLM4G1YEMD-B031 | Samsung | eMMC 5.0 | 4 | -- | 153FBGA | Verified
+KLM4G1FEAB-B001 | Samsung | eMMC 4.5 | 4 | -- | 153FBGA | Verified
+MTFC32GJDDQ-4M IT | Micron | eMMC | 32 | -- | -- | Verified
+MTFC32GJGDQ-AIT Z | Micron | eMMC | 32 | -- | -- | Verified
+MTFC4GMTEA-WT | Micron | eMMC | 4 | -- | -- | Verified
+THGBM4G4D1HBAIR | Kioxia | eMMC | 4 | -- | 153FBGA | Verified
+THGBM4G9D8GBAII | Kioxia | eMMC 4.41 | 64 | -- | 153FBGA | Verified
+KLM4G1WEPD-B031 | Samsung | eMMC 5.0 | 4 | -- | 153FBGA | Verified
+KLMAG1WEPD-B031 | Samsung | eMMC 5.0 | 16 | -- | 153FBGA | Verified
+KLM4G1FE3B-B002 | Samsung | eMMC | 4 | -- | 153FBGA | Verified
+MTFC32GJWEF-4M_AIT_Z | Micron | eMMC | 32 | -- | -- | Verified
+MTFC32GJGEF-AIT Z | Micron | eMMC | 32 | -- | -- | Verified
+KE4CN2H5C-A58 | Kingston | eMMC | 4 | -- | 153FBGA | Verified
+MTFC2GDKDM-WT | Micron | eMMC | 2 | -- | -- | Verified
+K48304ED-AGCC | Samsung | eMMC | 8 | -- | -- | Verified
+THGBM3G4D1FBAIG | Kioxia | eMMC | 2 | -- | 153FBGA | Verified
+KLM2G1DEHE-B101 | Samsung | eMMC | 2 | -- | 153FBGA | Verified
+KLM8G1GESD-B03Q017 | Samsung | eMMC 5.0 | 8 | -- | 153FBGA | Verified
+KLM2G1DEHC-B101 | Samsung | eMMC | 2 | -- | 153FBGA | Verified
+H26M21001ECR | SK Hynix | eMMC 4.41 | 2 | -- | 153FBGA | Verified
+MTFC2GMDEA-0M WT | Micron | eMMC 4.41 | 2 | -- | -- | Verified
+MTFC2GMTEA-WT | Micron | eMMC | 2 | -- | -- | Verified
+MTFC32GJWDQ-4M_AIT_Z | Micron | eMMC | 32 | -- | -- | Verified
+KLM8G2FEJA-A002017 | Samsung | eMMC | 8 | -- | 169FBGA | Verified
+MTFC2GMGDQ-AIT | Micron | eMMC | 2 | -- | -- | Verified
+KLM1G1CEHC-B101003 | Samsung | eMMC | 1 | -- | 153FBGA | Verified
+KLM8G1WEPD-B301 | Samsung | eMMC 5.0 | 8 | -- | 153FBGA | Verified
+KLM8G1WEDP-B031 | Samsung | eMMC 5.0 | 8 | -- | 153FBGA | Verified
+KLMCGAFEJA-B001T16 | Samsung | eMMC 4.41 | 64 | -- | 153FBGA | Verified
+KLM2G1EEHE-B101 | Samsung | eMMC | 2 | -- | 153FBGA | Verified
+SDIN2B2-8G | SanDisk | eMMC | 8 | -- | 153FBGA | Verified
+SDIN8DR1-8G | SanDisk | eMMC | 8 | -- | 153FBGA | Verified
+EMMC08G-M325-A51 | Kingston | eMMC 5.1 | 8 | -- | -- | Verified
+SDIN7DE4-128G | SanDisk | eMMC | 128 | -- | 153FBGA | Verified
+SDIN5F1-64G | SanDisk | eMMC | 64 | -- | 153FBGA | Verified
+SDIN5C2-64G-L | SanDisk | eMMC | 64 | -- | 153FBGA | Verified
+SDIN5B2-32G-1024DT | SanDisk | eMMC 4.41 | 32 | -- | 153FBGA | Verified
+SDIN4E2-32G | SanDisk | eMMC | 32 | -- | 153FBGA | Verified
+SDIN5C1-32L | SanDisk | eMMC | 32 | -- | 153FBGA | Verified
+SDIN5C4-32G-L | SanDisk | eMMC | 32 | -- | 153FBGA | Verified
+SDIN5C2-32G | SanDisk | eMMC | 32 | -- | 153FBGA | Verified
+SDIN7DU2-32G-I | SanDisk | eMMC | 32 | -- | 153FBGA | Verified
+SDIN4C2-16G-1029DT | SanDisk | eMMC | 16 | -- | 153FBGA | Verified
+SDIN5C2-16G-L | SanDisk | eMMC | 16 | -- | 153FBGA | Verified
+SDIN5C2-16G-1029LT | SanDisk | eMMC | 16 | -- | 153FBGA | Verified
+SDIN5C4-16G | SanDisk | eMMC | 16 | -- | 153FBGA | Verified
+SD5D28C-16G | SanDisk | eMMC | 16 | -- | -- | Verified
+SDIN5D1-16G | SanDisk | eMMC | 16 | -- | 153FBGA | Verified
+SDIN7DU2-16G-T | SanDisk | eMMC | 16 | -- | 153FBGA | Verified
+SDIN7DU2-16G-I | SanDisk | eMMC | 16 | -- | 153FBGA | Verified
+SDIN5C2-16G | SanDisk | eMMC | 16 | -- | 153FBGA | Verified
+SDIN5C1-8G | SanDisk | eMMC | 8 | -- | 153FBGA | Verified
+SDIN4C2-8G | SanDisk | eMMC | 8 | -- | 153FBGA | Verified
+SDIN4C1-8G | SanDisk | eMMC | 8 | -- | 153FBGA | Verified
+SDIN5C2-8G-1024DT | SanDisk | eMMC | 8 | -- | 153FBGA | Verified
+SDIN2C2-8G | SanDisk | eMMC | 8 | -- | 153FBGA | Verified
+SD7DP28C-8G | SanDisk | eMMC | 8 | -- | -- | Verified
+SDIN5D1-8G | SanDisk | eMMC | 8 | -- | 153FBGA | Verified
+SD7DP24F-4G | SanDisk | eMCP | 4 | -- | -- | Verified
+SD7DP28C-4G | SanDisk | eMMC | 4 | -- | -- | Verified
+SD5D28B-4G | SanDisk | eMMC | 4 | -- | -- | Verified
+SDIN2B2-4G | SanDisk | eMMC | 4 | -- | 153FBGA | Verified
+SDIN5C1-4G | SanDisk | eMMC | 4 | -- | 153FBGA | Verified
+SDIN4C2-4G | SanDisk | eMMC | 4 | -- | 153FBGA | Verified
+SDIN2C2-4G | SanDisk | eMMC | 4 | -- | 153FBGA | Verified
+SDIN4C1-4G | SanDisk | eMMC | 4 | -- | 153FBGA | Verified
+SDIN5D2-4G-L | SanDisk | eMMC | 4 | -- | 153FBGA | Verified
+SDIN5D1-4G-L | SanDisk | eMMC | 4 | -- | 153FBGA | Verified
+SDIN5D1-2G | SanDisk | eMMC | 2 | -- | 153FBGA | Verified
+SDIN2C2-1G | SanDisk | eMMC | 1 | -- | 153FBGA | Verified
+SDIN2D1-1G | SanDisk | eMMC | 1 | -- | 153FBGA | Verified
+SDIN4C2-2G | SanDisk | eMMC | 2 | -- | 153FBGA | Verified
+SDIN5D1-2G-L | SanDisk | eMMC | 2 | -- | 153FBGA | Verified
+SDIN2C2-2G | SanDisk | eMMC | 2 | -- | 153FBGA | Verified
+EMMC04G-S100 | Kingston | eMMC 5.0 | 4 | -- | -- | Verified
+KLM4G1GETF-B041 | Samsung | eMMC 5.1 | 4 | -- | 153FBGA | Verified
+EMMC04G-S627 | Kingston | eMMC 5.1 | 4 | -- | -- | Verified
+THGBR2G5D1JTA00 | Kioxia | eMMC | 4 | -- | -- | Verified
+KLM4G1FEAC-C031 | Samsung | eMMC | 4 | -- | -- | Verified
+THGBMDG5D1KBAIT | Kioxia | eMMC | 4 | -- | 153FBGA | Verified
+SDIN7DP2-4G-L | SanDisk | eMMC 4.51 | 4 | -- | 153FBGA | Verified
+SDIN5D2-4G-1209L | SanDisk | eMMC 4.41 | 4 | -- | 153FBGA | Verified
+SDIN5D2-4G-1014L | SanDisk | eMMC 4.41 | 4 | -- | 153FBGA | Verified
+SDIN4C2-4G-Q | SanDisk | eMMC | 4 | -- | 153FBGA | Verified
+H26M31001EFR | SK Hynix | eMMC | 4 | -- | 169FBGA | Verified
+SDIN4C1-4G-E | SanDisk | eMMC | 4 | -- | 153FBGA | Verified
+KE4BS2A5A | Kingston | eMMC | 4 | -- | -- | Verified
+H26M31003GMB | SK Hynix | eMMC | 4 | -- | 153FBGA | Verified
+MTFC4GLDEA-0M IT | Micron | eMMC | 4 | -- | -- | Verified
+MT29RZ4C2DZZHGSK-18 | Micron | MCP (NAND + LPDDR2) | 0.5 | 0.25 | -- | Verified
+MTFC4GDKDI-WT | Micron | eMMC | 4 | -- | -- | Verified
+KLM4GFEPD-B031 | Samsung | eMMC 5.0 | 4 | -- | 153FBGA | Verified
+THGBM1G5D2EBAI7 | Kioxia | eMMC | 4 | -- | 153FBGA | Verified
+K3QF7F70DM-QGCE | Samsung | LPDDR3 RAM | -- | 3 | -- | Verified
+K3QF7F70DM-QGCF | Samsung | LPDDR3 | -- | 3 | 216FBGA | Verified
+SDIN4C2-8G-Q | SanDisk | eMMC | 8 | -- | 153FBGA | Verified
+SDIN5D1-8G-L | SanDisk | eMMC | 8 | -- | 153FBGA | Verified
+SDIN8DR1-16G | SanDisk | eMMC | 16 | -- | 153FBGA | Verified
+KLM2G1HE3F-B001002 | Samsung | eMMC 4.5 | 2 | -- | 153FBGA | Verified
+EMMC16G-M525 | Kingston | eMMC 5.1 | 16 | -- | -- | Verified
+KLMAG2GEND-B041 | Samsung | eMMC 5.1 | 16 | -- | 153FBGA | Verified
+KLMAG2GESD-B03P | Samsung | eMMC 5.0 | 16 | -- | 153FBGA | Verified
+KLMAG2GEND-B031001 | Samsung | eMMC 5.0 | 16 | -- | 153FBGA | Verified
+KLMAG2GEND-B032002 | Samsung | eMMC 5.0 | 16 | -- | 153FBGA | Verified
+SDIN5C2-16G-T | SanDisk | eMMC | 16 | -- | 153FBGA | Verified
+EMMC16G-E100-A02 | Kingston | eMMC 5.0 | 16 | -- | -- | Verified
+H26M54001BKR | SK Hynix | eMMC | 16 | -- | 169FBGA | Verified
+H26M54001DQR | SK Hynix | eMMC | 16 | -- | 169FBGA | Verified
+KE4CN4K6A | Kingston | eMMC | 16 | -- | 169FBGA | Verified
+EMMC16G-T527-A01 | Kingston | eMMC | 16 | -- | -- | Verified
+MTFC16GJDEC-2M WT | Micron | eMMC 4.41 | 16 | -- | -- | Verified
+KLMAG2GEAC-B001003 | Samsung | eMMC 4.5 | 16 | -- | 153FBGA | Verified
+KLMAG2GEAC-B001002 | Samsung | eMMC 4.5 | 16 | -- | 153FBGA | Verified
+KLMAG2GF2A-A001 | Samsung | eMMC 4.41 | 16 | -- | 169FBGA | Verified
+KLMAG4FE4B-B001 | Samsung | eMMC 4.5 | 16 | -- | 153FBGA | Verified
+KLMAGFEJA-A002 | Samsung | eMMC | 16 | -- | 169FBGA | Verified
+KLMAG4FEJA-A001 | Samsung | eMMC 4.41 | 16 | -- | 169FBGA | Verified
+THGBMAG7AJBAIR | Kioxia | eMMC | 16 | -- | 153FBGA | Verified
+EMMC16G-V100 | Kingston | eMMC | 16 | -- | -- | Verified
+SDIN7DP4-16G-1194L | SanDisk | eMMC | 16 | -- | 153FBGA | Verified
+SDIN4C2-16G-Q | SanDisk | eMMC | 16 | -- | 153FBGA | Verified
+KLM4G1FE3B-A001 | Samsung | eMMC 4.41 | 4 | -- | 169FBGA | Verified
+KLM4G1FE3B-B001003 | Samsung | eMMC 4.41 | 4 | -- | 153FBGA | Verified
+KLMBG2JETD-B041009 | Samsung | eMMC 5.1 | 32 | -- | 153FBGA | Verified
+EMMC32G-S325 | Kingston | eMMC 5.1 | 32 | -- | -- | Verified
+EMMC32G-S100 | Kingston | eMMC 5.0 | 32 | -- | -- | Verified
+SDIN5B2-32G-1024D | SanDisk | eMMC 4.41 | 32 | -- | 153FBGA | Verified
+EMMC32G-V100-C50 | Kingston | eMMC 4.41 | 32 | -- | -- | Verified
+SDINADB4-32G | SanDisk | eMMC | 32 | -- | 153FBGA | Verified
+THGBR2G8D4JBA01 | Kioxia | eMMC | 32 | -- | -- | Verified
+KLMBG4GE4A-A001000 | Samsung | eMMC 4.41 | 32 | -- | 169FBGA | Verified
+SDINADF4-32G-L | SanDisk | eMMC 5.1 | 32 | -- | 153FBGA | Verified
+SDINBDA6-32G-XA | SanDisk | eMMC 5.1 | 32 | -- | 153FBGA | Verified
+SDINBDA6-32G-ZA | SanDisk | eMMC 5.1 | 32 | -- | 153FBGA | Verified
+SDIN5C2-32G-L | SanDisk | eMMC | 32 | -- | 153FBGA | Verified
+H26M68003DMR | SK Hynix | eMMC | 32 | -- | 153FBGA | Verified
+H26M68001CFR | SK Hynix | eMMC | 32 | -- | 169FBGA | Verified
+KLMBG4FE4A-A001 | Samsung | eMMC 4.41 | 32 | -- | 169FBGA | Verified
+KLMBG8EEHM-B101 | Samsung | eMMC | 32 | -- | 153FBGA | Verified
+SDIN5C4-32G | SanDisk | eMMC | 32 | -- | 153FBGA | Verified
+THGBM5G8A8JBA4X | Kioxia | eMMC | 32 | -- | 153FBGA | Verified
+THGBMFG8C4LBAIW | Kioxia | eMMC | 32 | -- | 153FBGA | Verified
+MTFC32GAPALNA-AIT | Micron | eMMC 5.1 | 32 | -- | 100 TBGA | Verified
+SDIN4E2-032G | SanDisk | eMMC | 32 | -- | 153FBGA | Verified
+SDIN5E1-32G | SanDisk | eMMC | 32 | -- | 153FBGA | Verified
+NCEMASLD-64G | FORESEE | eMMC 5.1 | 64 | -- | -- | Verified
+SDIN5F1-64G-1024H | SanDisk | eMMC 4.41 | 64 | -- | 153FBGA | Verified
+THGBMGG9U4LBAIR | Kioxia | eMMC 5.1 | 64 | -- | 153FBGA | Verified
+THGBMHG9C8LBAWG | Kioxia | eMMC 5.1 | 64 | -- | 153FBGA | Verified
+SDIN8DE4-64G-T | SanDisk | eMMC 4.51 | 64 | -- | 153FBGA | Verified
+SDINBDA6-64G-XA | SanDisk | eMMC 5.1 | 64 | -- | 153FBGA | Verified
+SDINBDA6-64G-ZA | SanDisk | eMMC 5.1 | 64 | -- | 153FBGA | Verified
+SDIN5B2-64G | SanDisk | eMMC | 64 | -- | 153FBGA | Verified
+H26M78002ANRR | SK Hynix | eMMC 5.1 | 64 | -- | 169FBGA | Verified
+MTFC64GAPALBH-AIT | Micron | eMMC | 64 | -- | 153 TFBGA | Verified
+SDIN5C4-64G-945 | SanDisk | eMMC | 64 | -- | 153FBGA | Verified
+THGBM5G9B8JBAIE | Kioxia | eMMC | 64 | -- | 153FBGA | Verified
+THGBM4G9D8GBAIIA20 | Kioxia | eMMC | 64 | -- | 153FBGA | Verified
+THGBMFG9C4LBAIL | Kioxia | eMMC | 64 | -- | 153FBGA | Verified
+KLMDG4UERM-B041004 | Samsung | eMMC 5.1 | 128 | -- | 153FBGA | Verified
+THGBMGT0U8LBAIG | Kioxia | eMMC 5.1 | 128 | -- | 153FBGA | Verified
+SDINBDA6-128G-XA | SanDisk | eMMC 5.1 | 128 | -- | 153FBGA | Verified
+SDINBDA6-128G-ZA | SanDisk | eMMC 5.1 | 128 | -- | 153FBGA | Verified
+KLMDG4UCTA-B041T02 | Samsung | eMMC 5.1 | 128 | -- | 153FBGA | Verified
+KLMDGAGE2A-A001 | Samsung | eMMC 4.5 | 128 | -- | 169FBGA | Verified
+THGBM4T0DBGBAIJ | Kioxia | eMMC | 128 | -- | 153FBGA | Verified
+SDINBDA6-256G-XA | SanDisk | eMMC 5.1 | 256 | -- | 153FBGA | Verified
+SDINBDA6-256G-ZA | SanDisk | eMMC 5.1 | 256 | -- | 153FBGA | Verified
+THGBMHG8C4LBAB7 | Kioxia | eMMC 5.1 | 32 | -- | 153FBGA | Verified
+KLM4G1FETF-B041 | Samsung | eMMC 5.1 | 4 | -- | 153FBGA | Verified
+KLMEG8UERM-C041 | Samsung | eMMC 5.1 | 256 | -- | -- | Verified
+SDIN8DE2-4G-A | SanDisk | eMMC 4.51 | 4 | -- | 153FBGA | Verified
+MTFC8GLGDM-AIT Z | Micron | eMMC | 8 | -- | -- | Verified
+MTFC4GLWDM-4M AAT Z | Micron | eMMC | 4 | -- | -- | Verified
+KLMAG1GETF-B041 | Samsung | eMMC 5.1 | 16 | -- | 153FBGA | Verified
+EMMC64G-TA29-PZ90 | Kingston | eMMC | 64 | -- | -- | Verified
+THGBMHG7C2LBAAR | Kioxia | eMMC | 16 | -- | -- | Verified
+EMMC04G-W627-X03U | Kingston | eMMC 5.1 | 4 | -- | -- | Verified
+MTFC128GAPALPH-AAT | Micron | eMMC | 128 | -- | -- | Verified
+MTFC64GAPALHT-AAT | Micron | eMMC | 64 | -- | -- | Verified
+MTFC16GAPALBH-AAT | Micron | eMMC | 16 | -- | 153 TFBGA | Verified
+MTFC4GLGDM-AIT A | Micron | eMMC | 4 | -- | -- | Verified
+THGBMHG6C1LBAB6 | Kioxia | eMMC | 8 | -- | 153FBGA | Verified
+NCEMASLD-128G | FORESEE | eMMC 5.1 | 128 | -- | -- | Verified
+KLMAG4FEJA-A001014 | Samsung | eMMC 4.41 | 16 | -- | 169FBGA | Verified
+KLMBG8GFEJA-A001015 | Samsung | eMMC 4.41 | 32 | -- | 169FBGA | Verified
+KLMDG4UCTA-B041002 | Samsung | eMMC 5.1 | 128 | -- | 153FBGA | Verified
+MTFC32GAPALGT-AAT | Micron | eMMC | 32 | -- | -- | Verified
+MTFC16GAPALNA-AAT | Micron | eMMC 5.1 | 16 | -- | 100 TBGA | Verified
+MTFC64GAJAEDQ-AAT | Micron | eMMC | 64 | -- | 100 LBGA | Verified
+MTFC64GAOALEA-WT | Micron | eMMC | 64 | -- | -- | Verified
+MTFC64GAPALBH-AAT | Micron | eMMC | 64 | -- | 153 TFBGA | Verified
+SDINBDG4-8G-1231T | SanDisk | eMMC 5.1 | 8 | -- | 153FBGA | Verified
+SDINBDG4-16G-ZAT | SanDisk | eMMC 5.1 | 16 | -- | 153FBGA | Verified
+EMMC16G-TB29-90F01 | Kingston | eMMC 5.1 | 16 | -- | -- | Verified
+MTFC64GAPALGT-AAT | Micron | eMMC | 64 | -- | -- | Verified
+MTFC64GASAQHD-AIT | Micron | eMMC | 64 | -- | -- | Verified
+KLM8H1GEME-B041 | Samsung | eMMC 5.1 | 8 | -- | 153FBGA | Verified
+SDINBDA6-16G | SanDisk | eMMC | 16 | -- | 153FBGA | Verified
+EMMC04G-W627-X02U | Kingston | eMMC 5.1 | 4 | -- | -- | Verified
+EMMC16G-IB29-PZ90 | Kingston | eMMC 5.1 | 16 | -- | -- | Verified
+MTFC4GLGDM-AIT Z | Micron | eMMC | 4 | -- | -- | Verified
+EMMC64G-TX29-GA8A | Kingston | eMMC 5.1 | 64 | -- | -- | Verified
+KLMAG1GETD-B041 | Samsung | eMMC 5.1 | 16 | -- | 153FBGA | Verified
+MTFC8GAMALNA-AIT | Micron | eMMC 5.0 | 8 | -- | 100 TBGA | Verified
+EMMC64G-IB29 | Kingston | eMMC | 64 | -- | -- | Verified
+IS21ES04G-JCLI-TR | ISSI | eMMC 5.0 | 4 | -- | -- | Verified
+KLM4G1FEPD-B031002 | Samsung | eMMC 5.0 | 4 | -- | 153FBGA | Verified
+THGBMPG9C8LBAB8 | Kioxia | eMMC | 64 | -- | 153FBGA | Verified
+SDINBDG4-32G-944T | SanDisk | eMMC 5.1 | 32 | -- | 153FBGA | Verified
+MTFC128GAOALEA-WT | Micron | eMMC | 128 | -- | -- | Verified
+MTFC32GAPALNA-AAT | Micron | eMMC 5.1 | 32 | -- | 100 TBGA | Verified
+MTFC16GAKAEDQ-AIT | Micron | eMMC | 16 | -- | 100 LBGA | Verified
+MTFC32GASAQHD-IT | Micron | eMMC | 32 | -- | -- | Verified
+MTFC64GASAQEA-WT | Micron | eMMC | 64 | -- | -- | Verified
+SDINBDA6-128G-I1 | SanDisk | eMMC | 128 | -- | 153FBGA | Verified
+KLMBG2JTED-B041 | Samsung | eMMC 5.1 | 32 | -- | 153FBGA | Verified
+IS21ES08G-JCLI-TR | ISSI | eMMC 5.0 | 8 | -- | -- | Verified
+MX52LM04A11XSI | Macronix | eMMC 5.1 | 4 | -- | -- | Verified
+IS21ES08G-JCLI | ISSI | eMMC 5.0 | 8 | -- | -- | Verified
+IS21ES08G-JQLI-TR | ISSI | eMMC 5.0 | 8 | -- | -- | Verified
+IS21ES04G-JQLI | ISSI | eMMC 5.0 | 4 | -- | -- | Verified
+EMMC04G-M627-X02R | Kingston | eMMC 5.0 | 4 | -- | -- | Verified
+THGBMJG8C4LBAB8 | Kioxia | eMMC | 32 | -- | 153FBGA | Verified
+THGBMHG8C4LBAAR | Kioxia | eMMC | 32 | -- | 153FBGA | Verified
+EMMC128-IX29 | Kingston | eMMC 5.1 | 128 | -- | -- | Verified
+EMMC64G-IX29 | Kingston | eMMC 5.1 | 64 | -- | -- | Verified
+EMMC32G-IX29 | Kingston | eMMC 5.1 | 32 | -- | -- | Verified
+EMMC16G-IB29 | Kingston | eMMC 5.1 | 16 | -- | -- | Verified
+MTFC8GACAEDQ-K1 | Micron | eMMC | 8 | -- | 100 LBGA | Verified
+KE4CN2H5A-A58 | Kingston | eMMC | 4 | -- | 153FBGA | Verified
+SDINBDG4-8G-I2T | SanDisk | eMMC 5.1 | 8 | -- | 153FBGA | Verified
+SDINBDG4-8G-1240 | SanDisk | eMMC 5.1 | 8 | -- | 153FBGA | Verified
+S40FC004C1B2C00000 | SkyHigh | eMMC | 4 | -- | -- | Verified
+MTFC16GAKAEDQ-AAT | Micron | eMMC | 16 | -- | 100 LBGA | Verified
+MTFC128GAPALBH-AIT | Micron | eMMC | 128 | -- | 153 TFBGA | Verified
+KMVTU000LM-B609 | Samsung | eMCP (eMMC + LPDDR) | 16 | 0.0625 | BGA-153 | Verified
+KLUDG4UHDB-B2D1 | Samsung | UFS 3.1 | 128 | -- | BGA-153 | Verified
+KLUEG8UHDB-C2E1 | Samsung | UFS 3.1 | 256 | -- | BGA-153 | Verified
+H9TQ64A8GTMCUR | SK Hynix | eMCP (eMMC + LPDDR3) | 8 | 1 | BGA-221 | Verified
+H9HQ15AECMMDAR | SK Hynix | uMCP (UFS 2.1 + LPDDR4X) | 128 | 6 | BGA-254 | Verified
+H9HQ15AECMMBAR | SK Hynix | uMCP (UFS 2.1 + LPDDR4X) | 128 | 6 | BGA-254 | Verified
+H9HQ15AFAMMDAR | SK Hynix | uMCP (UFS 2.1 + LPDDR4X) | 128 | 8 | BGA-254 | Verified
+H9HQ15AFAMMBAR | SK Hynix | uMCP (UFS 2.1 + LPDDR4X) | 128 | 8 | BGA-254 | Verified
+H9TQ17ABJTMCCR | SK Hynix | eMCP (eMMC + LPDDR3) | 16 | 2 | -- | Verified
+H9TQ17ABATMCUR | SK Hynix | eMCP (eMMC + LPDDR3) | 16 | 2 | BGA-221 | Verified
+H9TQ64A8GTMMAR | SK Hynix | eMCP (eMMC + LPDDR3) | 8 | 1 | -- | Verified
+H9TQ64A8GTMMCR | SK Hynix | eMCP (eMMC + LPDDR3) | 8 | 1 | -- | Verified
+H9CKNNN8KTMR | SK Hynix | LPDDR3 RAM | -- | 1 | -- | Verified
+H9CKNNN8STMR | SK Hynix | LPDDR3 RAM | -- | 1 | -- | Verified
+H9CKNNN8STMPR | SK Hynix | LPDDR3 RAM | -- | 1 | -- | Verified
+H9CKNNN8KTML | SK Hynix | LPDDR3 RAM | -- | 1 | -- | Verified
+H9CKNNN8STML | SK Hynix | LPDDR3 RAM | -- | 1 | -- | Verified
+H9CKNNN8STMPL | SK Hynix | LPDDR3 RAM | -- | 1 | -- | Verified
+H9CKNNN8KTMH | SK Hynix | LPDDR3 RAM | -- | 1 | -- | Verified
+H9CKNNN8STMH | SK Hynix | LPDDR3 RAM | -- | 1 | -- | Verified
+MTFC64GAZAQHD-IT | Micron | eMMC 5.1 | 64 | -- | BGA-153 | Verified
+MTFC64GAZAQHD-AIT | Micron | eMMC 5.1 | 64 | -- | BGA-153 | Verified
+MTFC64GBCAQTC-AAT | Micron | eMMC 5.1 | 64 | -- | BGA-153 | Verified
+MTFC64GBCAQTC-AIT | Micron | eMMC 5.1 | 64 | -- | BGA-153 | Verified
+MTFC64GBCAQDQ-AAT | Micron | eMMC 5.1 | 64 | -- | LBGA-100 | Verified
+THGBMHG8C4LBAIL | Kioxia | eMMC 5.1 | 32 | -- | BGA-153 | Verified
+SDIN7DP4-64G | SanDisk | eMMC 4.5 | 64 | -- | BGA-153 | Verified
+KLUCG4UHDB-B0C1 | Samsung | UFS 3.1 | 64 | -- | -- | ANDAZA
+KLUCG4UHDB-B0C4 | Samsung | UFS 3.1 | 64 | -- | -- | ANDAZA
+H9HQ15AFAJMMAR | SK Hynix | uMCP | 128 | 8 | -- | ANDAZA
+MTFC64GAZAQHD-BIT | Micron | eMMC | 64 | -- | -- | ANDAZA
+MTFC64GBCAQTC-BAT | Micron | eMMC | 64 | -- | -- | ANDAZA
+MTFC64GBCAQDQ-AIT | Micron | eMMC | 64 | -- | 100 LBGA | ANDAZA
+MTFC64GBCAQDQ-BAT | Micron | eMMC | 64 | -- | 100 LBGA | ANDAZA
+MT29VZZZBD9GQFSM | Micron | eMMC | 64 | -- | -- | ANDAZA
+MTFUJ64G8BHH-1AN1A | Micron | UFS | 64 | -- | -- | ANDAZA
+MTFUJ64G8BHH-1AN1Z | Micron | UFS | 64 | -- | -- | ANDAZA
+MTFUJ64G8HEH-1AN1A | Micron | UFS | 64 | -- | -- | ANDAZA
+MTFUJ64G8HEH-1AN1Z | Micron | UFS | 64 | -- | -- | ANDAZA
+MTFUJ64G8HCH-1AN1A | Micron | UFS | 64 | -- | -- | ANDAZA
+MTFUJ64G8HCH-1AN1Z | Micron | UFS | 64 | -- | -- | ANDAZA
+THGBMHG8C2LBBIL | Kioxia | eMMC | 32 | -- | -- | ANDAZA
+THGBMHG8C4LBBIL | Kioxia | eMMC | 32 | -- | -- | ANDAZA
+THGAF8G9T43BAIL | Kioxia | UFS | 64 | -- | 153FBGA | ANDAZA
+THGAF8G9T23BAIR | Kioxia | UFS | 64 | -- | 153FBGA | ANDAZA
+THGAF8G9T23BAIL | Kioxia | UFS | 64 | -- | 153FBGA | ANDAZA
+THGAF9G8T23BAIR | Kioxia | UFS | 32 | -- | -- | ANDAZA
+THGJFG4T1JBAIL | Kioxia | UFS | 64 | -- | 153FBGA | ANDAZA
+THGJFG4T1JBAU | Kioxia | UFS | 64 | -- | 153FBGA | ANDAZA
+THGJFG4T1JBAV | Kioxia | UFS | 64 | -- | 153FBGA | ANDAZA
+THGJFG4T1JBBAL | Kioxia | UFS | 64 | -- | 153FBGA | ANDAZA
+THGJFG4T1JBBAV | Kioxia | UFS | 64 | -- | 153FBGA | ANDAZA
+SDIN7DQ4-64G | SanDisk | eMMC | 64 | -- | 153FBGA | ANDAZA
+SDIN7DR4-64G | SanDisk | eMMC | 64 | -- | 153FBGA | ANDAZA
+SDIN7DS4-64G | SanDisk | eMMC | 64 | -- | 153FBGA | ANDAZA
+SDIN7DF4-64G | SanDisk | eMMC | 64 | -- | 153FBGA | ANDAZA
+SDIN7DH4-64G | SanDisk | eMMC | 64 | -- | 153FBGA | ANDAZA
+SDIN7DN4-64G | SanDisk | eMMC | 64 | -- | 153FBGA | ANDAZA
+SDINEDG4-64G | SanDisk | eMMC | 64 | -- | 153FBGA | ANDAZA
+SDINECC4-64G | SanDisk | eMMC | 64 | -- | 153FBGA | ANDAZA
+SDUFG4-064G | SanDisk | UFS | 64 | -- | -- | ANDAZA
+SDUFG4-064G-A | SanDisk | UFS | 64 | -- | -- | ANDAZA
+SDUFG4-064G-B | SanDisk | UFS | 64 | -- | -- | ANDAZA
+SDUFG4-064G-C | SanDisk | UFS | 64 | -- | -- | ANDAZA
+FS8GEMMC-64G | FORESEE | eMMC | 64 | -- | -- | ANDAZA
+FS8GEMMC-064G | FORESEE | eMMC | 64 | -- | -- | ANDAZA
+FEMDRW064G-A3A9 | FORESEE | eMMC | 64 | -- | -- | ANDAZA
+FEMDRW064G-A3A1 | FORESEE | eMMC | 64 | -- | -- | ANDAZA
+FEMDRW064G-A3A3 | FORESEE | eMMC | 64 | -- | -- | ANDAZA
+FEMDRW064G-A3A4 | FORESEE | eMMC | 64 | -- | -- | ANDAZA
+FEMDRW064G-A3B9 | FORESEE | eMMC | 64 | -- | -- | ANDAZA
+FEMDRW064G-A3B1 | FORESEE | eMMC | 64 | -- | -- | ANDAZA
+LGEG8GBAA-64G | LONGSYS | eMMC | 64 | -- | -- | ANDAZA
+LGEG8GBAA-64G-B | LONGSYS | eMMC | 64 | -- | -- | ANDAZA
+LGEG8GBAA-64G-C | LONGSYS | eMMC | 64 | -- | -- | ANDAZA
+LGEG8GBAA-64G-D | LONGSYS | eMMC | 64 | -- | -- | ANDAZA
+LGEG8GBAA-64G-E | LONGSYS | eMMC | 64 | -- | -- | ANDAZA
+TSB4226VE9461CHNA1 | Toshiba/Kioxia | Apple NAND | 64 | -- | -- | Verified
+H23Q2T8QK6MES-BC | SK Hynix | Apple NAND | 256 | -- | -- | Verified
+FEMDRM016G-58A43 | FORESEE | eMMC | 16 | -- | FBGA-153 | Verified
+FEMDRM032G-A3A55 | FORESEE | eMMC 5.1 | 32 | -- | FBGA-153 | Verified
+FLXC2004G-N1 | FORESEE / Longsys | LPDDR4X RAM | -- | 4 | BGA-200 | Verified
+64EM32-M4GTY9B | Kingston | eMCP (eMMC 5.1 + LPDDR4x) | 64 | 4 | 254 FBGA | Verified
+128EM32-M4GTY9B | Kingston | eMCP (eMMC 5.1 + LPDDR4x) | 128 | 4 | 254 FBGA | Verified
+128EM64-M4HTY9B | Kingston | eMCP (eMMC 5.1 + LPDDR4x) | 128 | 8 | 254 FBGA | Verified
+FEMDRM064G-A3A56 | FORESEE | eMMC 5.1 | 64 | -- | FBGA-153 | Verified
+FEMDRM0128G-A3A56 | FORESEE | eMMC 5.1 | 128 | -- | FBGA-153 | Verified
+FLXC2003G-49 | FORESEE | LPDDR4X RAM | -- | 3 | BGA-200 | Verified
+FLXC2003G-C7 | FORESEE | LPDDR4X RAM | -- | 3 | BGA-200 | Verified
+FLXC4006G-20 | FORESEE | LPDDR4X RAM | -- | 6 | BGA-200 | Verified
+FLXC2002G-N2 | FORESEE | LPDDR4X RAM | -- | 2 | BGA-200 | Verified
+BWCTAK611G16G | Biwin | eMMC 5.1 | 16 | -- | FBGA-153 | Verified
+BWCTARJ11X32G | Biwin | eMMC 5.1 | 32 | -- | FBGA-153 | Verified
+BWCTAKC11X64G | Biwin | eMMC 5.1 | 64 | -- | FBGA-153 | Verified
+BWEFMD064GR7KC | Biwin | eMMC 5.1 | 64 | -- | FBGA-153 | Verified
+BWEFMD128GR9S9 | Biwin | eMMC 5.1 | 128 | -- | FBGA-153 | Verified
+BWEFMD256GR9S9 | Biwin | eMMC 5.1 | 256 | -- | FBGA-153 | Verified
+32EM16-M4JTQ0A | Kingston | eMCP (eMMC 5.1 + LPDDR4x) | 32 | 2 | 254 FBGA | Verified
+32EM32-M4KTQ0A | Kingston | eMCP (eMMC 5.1 + LPDDR4x) | 32 | 4 | 254 FBGA | Verified
+KLUDG4UHDB-B2E1 | Samsung | UFS 3.1 | 128 | -- | FBGA-153 | Verified
+KLUFG8RHDA-B2E1 | Samsung | UFS 3.1 | 512 | -- | 254FBGA | Verified
+HN8G962EHKX037N | SK Hynix | UFS 2.2 | 64 | -- | 153FBGA | Verified
+HN8T162EHKX041N | SK Hynix | UFS 2.2 | 256 | -- | 153FBGA | Verified
+HN8T15DEHKX075N | SK Hynix | UFS 3.1 | 256 | -- | 153FBGA | Verified
+HN8T25DEHKX077N | SK Hynix | UFS 3.1 | 512 | -- | 153FBGA | Verified
+HN8T274EJKX130N | SK Hynix | UFS 4.1 | 512 | -- | FBGA-153 | Verified
+THGJFPT0E18BAIP | Kioxia | UFS 3.1 | 128 | -- | FBGA-153 | Verified
+THGJFPT1E28BAIP | Kioxia | UFS 3.1 | 256 | -- | FBGA-153 | Verified
+THGJFPT2E48BAIP | Kioxia | UFS 3.1 | 512 | -- | FBGA-153 | Verified
+THGJFLT1E45BATP | Kioxia | UFS 4.0 | 256 | -- | FBGA-153 | Verified
+THGJFLT2E46BATP | Kioxia | UFS 4.0 | 512 | -- | FBGA-153 | Verified
+THGJFMT1E45BATV | Kioxia | UFS 4.0 | 256 | -- | FBGA-153 | Verified
+THGJFMT2E46BATV | Kioxia | UFS 4.0 | 512 | -- | FBGA-153 | Verified
+THGJFMT3E86BATZ | Kioxia | UFS 4.0 | 1024 | -- | FBGA-153 | Verified
+THGJFRT1E45BATV | Kioxia | UFS 4.1 | 256 | -- | FBGA-153 | Verified
+THGJFRT2E48BATV | Kioxia | UFS 4.1 | 512 | -- | FBGA-153 | Verified
+SDINFDQ6-128G-ZA | SanDisk | UFS 3.1 | 128 | -- | FBGA-153 | Verified
+SDINFDQ6-256G-ZA | SanDisk | UFS 3.1 | 256 | -- | FBGA-153 | Verified
+YMUS7B2TE1A2C1 | YMTC | UFS | 64 | -- | FBGA-153 | Verified
+KLUEG4RHGB-B0E1 | Samsung | UFS 3.1 | 256 | -- | FBGA-153 | Verified
+KLUFG4LHGC-B0E1 | Samsung | UFS 3.1 | 512 | -- | 11x13x1.0mm | Verified
+KLUDG4UHDC-B0E1 | Samsung | UFS 3.1 | 128 | -- | -- | Verified
+KLUEG8UHDC-B0E1 | Samsung | UFS 3.1 | 256 | -- | -- | Verified
+KLUFG8RHDB-B0E1 | Samsung | UFS 3.1 | 512 | -- | FBGA-153 | Verified
+KLUCG2UHYB-B0EP | Samsung | UFS 3.1 | 64 | -- | -- | Verified
+KLUCG2UHYB-B0EQ | Samsung | UFS 3.1 | 64 | -- | -- | Verified
+KLUDG4UHYB-B0EP | Samsung | UFS 3.1 | 128 | -- | -- | Verified
+KLUDG4UHYB-B0EQ | Samsung | UFS 3.1 | 128 | -- | -- | Verified
+KLUEG8UHYB-B0EP | Samsung | UFS 3.1 | 256 | -- | -- | Verified
+KLUEG8UHYB-B0EQ | Samsung | UFS 3.1 | 256 | -- | -- | Verified
+KLUFGAUHYB-B0EP | Samsung | UFS 3.1 | 512 | -- | -- | Verified
+KLUFGAUHYB-B0EQ | Samsung | UFS 3.1 | 512 | -- | -- | Verified
+KLUDG2RHJF-B0E1 | Samsung | UFS 3.1 | 128 | -- | -- | Verified
+KLUEG4RHJF-B0E1 | Samsung | UFS 3.1 | 256 | -- | -- | Verified
+KLUFG4NHJB-B0E1 | Samsung | UFS 3.1 | 512 | -- | -- | Verified
+KLUGG8NHJB-B0E1 | Samsung | UFS 3.1 | 1024 | -- | -- | Verified
+KLUEG4RHHD-B0G1 | Samsung | UFS 4.0 | 256 | -- | 153-FBGA | Verified
+HN8T061ZGKX012N | SK Hynix | UFS 2.2 | 128 | -- | 153FBGA | Verified
+HN8T161ZGKX013N | SK Hynix | UFS 2.2 | 256 | -- | 153FBGA | Verified
+HN8T25BZGKX017N | SK Hynix | UFS 3.1 | 512 | -- | -- | Verified
+HN8T35DZHKX079N | SK Hynix | UFS 3.1 | 1024 | -- | 153FBGA | Verified
+HN8T374ZJKX141N | SK Hynix | UFS 4.1 | 1024 | -- | -- | Verified
+THGJFRT3E88BATW | Kioxia | UFS 4.1 | 1024 | -- | FBGA-153 | Verified
+MTFC256GBGAZHF-WT | Micron | UFS | 256 | -- | 153-ball | Verified
+MTFC512GAXATAM-WT | Micron | UFS | 512 | -- | 153-ball VFBGA | Verified
+MTFC512GBCAVHE-WT | Micron | UFS 3.1 | 512 | -- | 153-ball WFBGA | Verified
+SDINHFT4-1T00 | SanDisk | UFS 4.1 | 1024 | -- | -- | Verified
+EMMC64G-TB9F | Kingston | eMMC 5.1 | 64 | -- | 8.0x8.5x0.8mm | Verified
+EMMC64G-IY29 | Kingston | eMMC 5.1 | 64 | -- | FBGA-153 | Verified
+EMMC128-IY29 | Kingston | eMMC 5.1 | 128 | -- | FBGA-153 | Verified
+EMMC256-IY29 | Kingston | eMMC 5.1 | 256 | -- | FBGA-153 | Verified
+SDINBDG4-16G-H | SanDisk | eMMC 5.1 | 16 | -- | FBGA-153 | Verified
+MTFC256GBCAVTC-AAT | Micron | UFS 3.1 | 256 | -- | FBGA-153 | Verified
+KLM8G1GETF-B041006 | Samsung | eMMC 5.1 | 8 | -- | FBGA-153 | Verified
+SM662GEA-BDS | Silicon Motion | eMMC 5.1 | 16 | -- | BGA-100 | Verified
+EMMC04G-MT32 | Kingston | eMMC 5.1 | 4 | -- | BGA-153 | Verified
+EMMC16G-MW28 | Kingston | eMMC 5.1 | 16 | -- | BGA-153 | Verified
+EMMC32G-TS0A | Kingston | eMMC 5.1 | 32 | -- | BGA-153 | Verified
+E04GS14DXI | Kingston | eMMC 5.1 | 4 | -- | 9.0x7.5x0.8mm | Verified
+EMMC16G-WW28 | Kingston | eMMC 5.1 | 16 | -- | BGA-153 | Verified
+08EM08-N3GMV36 | Kingston | eMCP (eMMC 5.1 + LPDDR3) | 8 | 1 | 221 FBGA | Verified
+16EM16-N3GMW8E | Kingston | eMCP (eMMC 5.1 + LPDDR3) | 16 | 2 | 221 FBGA | Verified
+SDINBDG4-8G-ZAT | SanDisk | eMMC 5.1 | 8 | -- | 153-ball FBGA | Verified
+MTFC256GASAONS-IT | Micron | UFS 2.1 | 256 | -- | 153-ball JEDEC TFBGA | Verified
+MX52LM02B11XVW | Macronix | eMMC 5.1 | 2 | -- | 153-BGA | Verified
+EMMC04G-CT32 | Kingston | eMMC 5.1 | 4 | -- | 9.0x7.5x0.8mm | Verified
+EMMC04G-WT32 | Kingston | eMMC 5.1 | 4 | -- | BGA-153 | Verified
+SDINBDG4-8G-XA3 | SanDisk | eMMC 5.1 | 8 | -- | 153FBGA | Verified
+SDINBDG4-16G-XA3 | SanDisk | eMMC 5.1 | 16 | -- | 153FBGA | Verified
+SDINBDG4-32G-XA3 | SanDisk | eMMC 5.1 | 32 | -- | 153FBGA | Verified
+SDINBDG4-64G-XA3 | SanDisk | eMMC 5.1 | 64 | -- | 153FBGA | Verified
+SDINBDG4-8G-ZA3 | SanDisk | eMMC 5.1 | 8 | -- | 153FBGA | Verified
+SDINBDG4-16G-ZA3 | SanDisk | eMMC 5.1 | 16 | -- | 153FBGA | Verified
+SDINBDG4-32G-ZA3 | SanDisk | eMMC 5.1 | 32 | -- | 153FBGA | Verified
+SDINBDG4-64G-ZA3 | SanDisk | eMMC 5.1 | 64 | -- | 153FBGA | Verified
+SDINBDA6-32G-XA1 | SanDisk | eMMC 5.1 | 32 | -- | 153FBGA | Verified
+SDINBDA6-64G-XA1 | SanDisk | eMMC 5.1 | 64 | -- | 153FBGA | Verified
+SDINBDA6-128G-XA1 | SanDisk | eMMC 5.1 | 128 | -- | 153FBGA | Verified
+SDINBDA6-256G-XA1 | SanDisk | eMMC 5.1 | 256 | -- | 153FBGA | Verified
+SDINBDA6-32G-ZA1 | SanDisk | eMMC 5.1 | 32 | -- | 153FBGA | Verified
+SDINBDA6-64G-ZA1 | SanDisk | eMMC 5.1 | 64 | -- | 153FBGA | Verified
+SDINBDA6-128G-ZA1 | SanDisk | eMMC 5.1 | 128 | -- | 153FBGA | Verified
+SDINBDA6-256G-ZA1 | SanDisk | eMMC 5.1 | 256 | -- | 153FBGA | Verified
+MTFC64GBCAYAL-AIT | Micron | UFS 2.2 | 64 | -- | 153-ball LFBGA | Verified
+MTFC64GBCAYAL-AAT | Micron | UFS 2.2 | 64 | -- | 153-ball LFBGA | Verified
+MTFC128GBCAYAL-AIT | Micron | UFS 2.2 | 128 | -- | 153-ball LFBGA | Verified
+MTFC128GBCAYAL-AAT | Micron | UFS 2.2 | 128 | -- | 153-ball LFBGA | Verified
+MTFC256GBCAYAL-AIT | Micron | UFS 2.2 | 256 | -- | 153-ball LFBGA | Verified
+MTFC256GBCAYAL-AAT | Micron | UFS 2.2 | 256 | -- | 153-ball LFBGA | Verified
+MTFC32GAZAOTD-AIT | Micron | UFS 2.1 | 32 | -- | 153-ball TFBGA | Verified
+MTFC32GAZAOTD-AAT | Micron | UFS 2.1 | 32 | -- | 153-ball TFBGA | Verified
+MTFC64GAZAOTD-AIT | Micron | UFS 2.1 | 64 | -- | 153-ball TFBGA | Verified
+MTFC64GAZAOTD-AAT | Micron | UFS 2.1 | 64 | -- | 153-ball TFBGA | Verified
+MTFC128GAZAOTD-AIT | Micron | UFS 2.1 | 128 | -- | 153-ball TFBGA | Verified
+MTFC128GAZAOTD-AAT | Micron | UFS 2.1 | 128 | -- | 153-ball TFBGA | Verified
+MTFC256GAZAOTD-AIT | Micron | UFS 2.1 | 256 | -- | 153-ball TFBGA | Verified
+MTFC256GAZAOTD-AAT | Micron | UFS 2.1 | 256 | -- | 153-ball TFBGA | Verified
+MTFC8GAMALGT-AIT | Micron | eMMC 5.1 | 8 | -- | 153-ball WFBGA | Verified
+MTFC8GAMALGT-AAT | Micron | eMMC 5.1 | 8 | -- | 153-ball WFBGA | Verified
+MTFC8GAMALHT-AIT | Micron | eMMC 5.1 | 8 | -- | 100-ball VBGA | Verified
+MTFC8GAMALHT-AAT | Micron | eMMC 5.1 | 8 | -- | 100-ball VBGA | Verified
+MTFC16GAPALGT-AIT | Micron | eMMC 5.1 | 16 | -- | 153-ball WFBGA | Verified
+MTFC16GAPALGT-AAT | Micron | eMMC 5.1 | 16 | -- | 153-ball WFBGA | Verified
+MTFC16GAPALHT-AIT | Micron | eMMC 5.1 | 16 | -- | 100-ball VBGA | Verified
+MTFC16GAPALHT-AAT | Micron | eMMC 5.1 | 16 | -- | 100-ball VBGA | Verified
+MTFC32GAPALGT-AIT | Micron | eMMC 5.1 | 32 | -- | 153-ball WFBGA | Verified
+MTFC32GAPALHT-AIT | Micron | eMMC 5.1 | 32 | -- | 100-ball VBGA | Verified
+MTFC32GAPALHT-AAT | Micron | eMMC 5.1 | 32 | -- | 100-ball VBGA | Verified
+MTFC64GAPALHT-AIT | Micron | eMMC 5.1 | 64 | -- | 100-ball VBGA | Verified
+MTFC128GAPALBH-AAT | Micron | eMMC 5.1 | 128 | -- | 153-ball TFBGA | Verified
+MTFC128GAPALPH-AIT | Micron | eMMC 5.1 | 128 | -- | 100-ball TBGA | Verified
+THGJCT0T44BAIL | Kioxia | UFS 3.0 | 128 | -- | FBGA-153 | Verified
+THGJCT1T84BAIC | Kioxia | UFS 3.0 | 256 | -- | FBGA-153 | Verified
+THGJCT2T84BAIC | Kioxia | UFS 3.0 | 512 | -- | FBGA-153 | Verified
+THGJFGT1E45BAIL | Kioxia | UFS 3.1 | 256 | -- | FBGA-153 | Verified
+THGJFGT2T85BAIR | Kioxia | UFS 3.1 | 512 | -- | FBGA-153 | Verified
+THGJFHT0T44BAIL | Kioxia | UFS 3.1 | 128 | -- | FBGA-153 | Verified
+THGJFHT3TB4BAIF | Kioxia | UFS 3.1 | 1024 | -- | FBGA-153 | Verified
+THGBMUG6C1LBAIL | Kioxia | eMMC 5.1 | 8 | -- | 153FBGA | Verified
+THGBMUG7C1LBAIL | Kioxia | eMMC 5.1 | 16 | -- | 153FBGA | Verified
+THGBMUG8C2LBAIL | Kioxia | eMMC 5.1 | 32 | -- | 153FBGA | Verified
+THGAMVG9T23BAIL | Kioxia | eMMC 5.1 | 64 | -- | 153FBGA | Verified
+THGAMVT0T43BAIR | Kioxia | eMMC 5.1 | 128 | -- | 153FBGA | Verified
+THGAMSG9T24BAIL | Kioxia | eMMC 5.1 | 64 | -- | 153FBGA | Verified
+THGAMST0T24BAIL | Kioxia | eMMC 5.1 | 128 | -- | 153FBGA | Verified
+KLUBG4G1ZF-B0CQ | Samsung | UFS 2.1 | 32 | -- | FBGA-153 | Verified
+KLUCG4J1ZD-C0CQ | Samsung | UFS 2.1 | 64 | -- | FBGA-153 | Verified
+KLUDG8J1ZD-B0CP | Samsung | UFS 2.1 | 128 | -- | FBGA-153 | Verified
+KLUEG8U1FB-B0C1 | Samsung | UFS 2.1 | 256 | -- | FBGA-153 | Verified
+KLUEG8UHGC-B0E1 | Samsung | UFS 3.1 | 256 | -- | FBGA-153 | Verified
+HN8T05BZGKX015N | SK Hynix | UFS 3.1 | 128 | -- | FBGA-153 | Verified
+HN8T062EHKX039N | SK Hynix | UFS 2.2 | 128 | -- | FBGA-153 | Verified
+HN8T174EJKX075N | SK Hynix | UFS 4.0 | 256 | -- | -- | Verified
+THGAF9G7L1LBAB7 | Kioxia | UFS | 16 | -- | FBGA-153 | Verified
+THGJFGG9T15BAB8 | Kioxia | UFS 3.1 | 64 | -- | FBGA-153 | Verified
+THGJFGT0T25BAB8 | Kioxia | UFS 3.1 | 128 | -- | FBGA-153 | Verified
+THGJFGT1T45BAB8 | Kioxia | UFS 3.1 | 256 | -- | FBGA-153 | Verified
+THGJFGT2T85BAB5 | Kioxia | UFS 3.1 | 512 | -- | FBGA-153 | Verified
+MTFC256GASAONS-AAT | Micron | UFS 2.1 | 256 | -- | 153-ball TFBGA | Verified
+MTFC256GAVATTC-AAT | Micron | UFS 3.1 | 256 | -- | 153-ball LFBGA | Verified
+K4UHE3S4AA-KFCL | Samsung | LPDDR4X RAM | -- | 3 | 200FBGA | Verified
+K3KL8L80EM-MGCV | Samsung | LPDDR5X RAM | -- | 4 | 315FBGA | Verified
+MT53E2G32D4DT-046 AIT:A | Micron | LPDDR4 RAM | -- | 8 | 200FBGA | Verified
+K4U6E3S4AA-MGCL | Samsung | LPDDR4X RAM | -- | 2 | 200FBGA | Verified
+K3KL9L90CM-MGCT | Samsung | LPDDR5X RAM | -- | 8 | 315FBGA | Verified
+H9HCNNN8KUMLHR-NMO | SK Hynix | LPDDR4 RAM | -- | 1 | 200Ball | Verified
+H9HCNNNBKMMLXR-NEE | SK Hynix | LPDDR4X RAM | -- | 2 | 200Ball | Verified
+H54G56CYRBX247 | SK Hynix | LPDDR4X RAM | -- | 4 | 200Ball | Verified
+MT62F2G32D4DS-023 FAAT:C | Micron | LPDDR5X RAM | -- | 8 | 315FBGA | Verified
+MT62F4G32D8DV-023 AIT:B | Micron | LPDDR5 RAM | -- | 16 | 315FBGA | Verified
+K4UJE3D4AA-KFCL | Samsung | LPDDR4X RAM | -- | 6 | 200FBGA | Verified
+K3LKCKC0BM-MGCP | Samsung | LPDDR5 RAM | -- | 8 | 315FBGA | Verified
+MT62F512M32D2DR-031 WT:B | Micron | LPDDR5 RAM | -- | 2 | BGA-200 | Verified
+MT62F512M32D2DS-031 WT:B | Micron | LPDDR5 RAM | -- | 2 | BGA-200 | Verified
+KMRH60014M-B614 | Samsung | eMCP (eMMC + LPDDR3) | 64 | 4 | 221FBGA | Verified
+KMRP60014A-B614 | Samsung | eMCP (eMMC + LPDDR3) | 64 | 4 | 221FBGA | Verified
+KLMCG4VERF-B041 | Samsung | eMMC | 64 | -- | 153FBGA | Verified
+KLMCG4EF4B-B001 | Samsung | eMMC | 64 | -- | 153FBGA | Verified
+KLMCG8GEAC-C301 | Samsung | eMMC | 64 | -- | 153FBGA | Verified
+KLMCG3GENO-B301 | Samsung | eMMC | 64 | -- | 153FBGA | Verified
+KLMCG4JENB-B043 | Samsung | eMMC 5.1 | 64 | -- | 153FBGA | Verified
+KLUCG8G1BD-B0B1 | Samsung | UFS | 64 | -- | BGA-95 | Verified
+KLUCG8G1BD-B0B2 | Samsung | UFS | 64 | -- | BGA-95 | Verified
+KLUCG4J1BB-B0B1 | Samsung | UFS 2.1 | 64 | -- | BGA-95 | Verified
+KLUCG4J1CB-B0C1 | Samsung | UFS 2.1 | 64 | -- | 153FBGA | Verified
+KLUCG2KEA-B0C1 | Samsung | UFS | 64 | -- | 153FBGA | Verified
+KLUCG2UCTA-B041 | Samsung | UFS | 64 | -- | 153FBGA | Verified
+KLUCG4J1ED-B0C1 | Samsung | UFS 2.1 | 64 | -- | 153FBGA | Verified
+THGBMCG9T4LBAIR | Kioxia | eMMC | 64 | -- | 153FBGA | Verified
+THGBMBG9DKBAIG | Kioxia | eMMC | 64 | -- | 153FBGA | Verified
+THGBMF9G4LBAIR | Kioxia | eMMC | 64 | -- | 153FBGA | Verified
+THGBF7G9L4L1ATR | Kioxia | UFS | 64 | -- | -- | Verified
+THGLF2G9J8LBATC | Kioxia | UFS | 64 | -- | -- | Verified
+THGLF2G9J8LBATR | Kioxia | UFS | 64 | -- | -- | Verified
+KLMDG8JEUD-B04Q | Samsung | eMMC 5.1 | 128 | -- | 153FBGA | Verified
+KLMDG8VER-B041 | Samsung | eMMC | 128 | -- | 153FBGA | Verified
+KLUDG8J1CB-C0B1 | Samsung | UFS 2.1 | 128 | -- | BGA-95 | Verified
+KLUDG8J1CR-B0B1 | Samsung | UFS 2.1 | 128 | -- | BGA-95 | Verified
+KLUDG8V1EE-B1C1 | Samsung | UFS | 128 | -- | -- | Verified
+KLUDG4G1BD-E1B1 | Samsung | UFS | 128 | -- | BGA-95 | Verified
+KLUDG4U1EA-B0C1 | Samsung | UFS 2.1 | 128 | -- | 153FBGA | Verified
+KLUDG4U1YB-B0C1 | Samsung | UFS 2.1 | 128 | -- | 153FBGA | Verified
+KLUDG4U1YB-B0CP | Samsung | UFS 2.1 | 128 | -- | FBGA-153 | Verified
+KLUDG8J1ZD-B0CQ | Samsung | UFS 2.1 | 128 | -- | FBGA-153 | Verified
+THGAF48T0F43BAIR | Kioxia | UFS 3.1 | 128 | -- | 153FBGA | Verified
+THGAF48T0F43BA8B | Kioxia | UFS 3.1 | 128 | -- | 153FBGA | Verified
+THGAF8T0T43BA8B | Kioxia | UFS 3.1 | 128 | -- | 153FBGA | Verified
+THGBB8T0L8LBATA | Kioxia | eMMC | 128 | -- | -- | Verified
+THGJTCT0T44BAIL | Kioxia | UFS | 128 | -- | FBGA-153 | Verified
+KLMEG8J0CTA-B041 | Samsung | eMMC | 256 | -- | 153FBGA | Verified
+KLUEG8BU1YB-B0CP | Samsung | UFS | 256 | -- | FBGA-153 | Verified
+KLUEG8BU1YB-B0CQ | Samsung | UFS | 256 | -- | FBGA-153 | Verified
+KLUEG8BUH1D-C2E1 | Samsung | UFS | 256 | -- | -- | Verified
+KLUEG4J1ZD-B0CP | Samsung | UFS 2.1 | 256 | -- | FBGA-153 | Verified
+KLUEG4J1ZD-B0CQ | Samsung | UFS 2.1 | 256 | -- | FBGA-153 | Verified
+KLUEG3U1EA-B0C1 | Samsung | UFS 2.1 | 256 | -- | 153FBGA | Verified
+THGAF8T1T83BAB5 | Kioxia | UFS 2.1 | 256 | -- | 153FBGA | Verified
+KLUFG8R1EM-B0C1 | Samsung | UFS | 512 | -- | -- | Verified
+KLUFG8RHDB-B0C1 | Samsung | UFS 3.1 | 512 | -- | FBGA-153 | Verified
+H28M78208CMR | SK Hynix | UFS | 64 | -- | -- | ANDAZA
+H2BJ74303AMR | SK Hynix | -- | 64 | -- | -- | ANDAZA
+H28S7Q302BMR | SK Hynix | UFS | 64 | -- | -- | ANDAZA
+SDIN9DW5-64GB | SanDisk | eMMC | 64 | -- | 153FBGA | ANDAZA
+SDIN8DA4-64GB | SanDisk | eMMC | 64 | -- | 153FBGA | ANDAZA
+SDIN8DD4-64GB | SanDisk | eMMC | 64 | -- | 153FBGA | ANDAZA
+H28T87001CMR | SK Hynix | -- | 128 | -- | -- | ANDAZA
+H28S8D301DMR | SK Hynix | UFS | 128 | -- | -- | ANDAZA
+SDINNDQ4-128G | SanDisk | eMMC | 128 | -- | 153FBGA | ANDAZA
+SDINEDF04-128G | SanDisk | -- | 128 | -- | -- | ANDAZA
+JZ244 | Micron | eMMC | 128 | -- | -- | ANDAZA
+SDINBDN4-256G | SanDisk | eMMC | 256 | -- | 153FBGA | ANDAZA
+SDINFD02-256G | SanDisk | UFS | 256 | -- | -- | ANDAZA
+JZ147 | Micron | eMMC | 256 | -- | -- | ANDAZA
+H28S9X401CMR | SK Hynix | UFS | 256 | -- | -- | ANDAZA
+HN8T15BZGXV016N | SK Hynix | UFS | 256 | -- | -- | ANDAZA
+SDINFC04-512G | SanDisk | UFS | 512 | -- | -- | ANDAZA
+YMEC8B0TE2A2C3 | YMTC | eMMC 5.1 | 128 | -- | BGA-153 | Verified
+YMEC7E8TE1A2C3 | YMTC | eMMC 5.1 | 64 | -- | BGA-153 | ANDAZA
+KLMGG2KETM-B041 | Samsung | eMMC | 64 | -- | BGA-153 | ANDAZA
+KMWC10016M-B812 | Samsung | eMCP (eMMC + LPDDR3) | 64 | 4 | 221FBGA | ANDAZA
+KMWC10017M-B812 | Samsung | eMCP (eMMC + LPDDR3) | 64 | 4 | 221FBGA | ANDAZA
+KLMCG8GEAC-B0R1 | Samsung | eMMC | 64 | -- | 153FBGA | ANDAZA
+KLMCH4VERC-B041 | Samsung | eMMC | 64 | -- | BGA-153 | ANDAZA
+KLMCG2KETA-B041 | Samsung | eMMC 5.1 | 64 | -- | BGA-153 | ANDAZA
+THGJFST2E48BATM | Kioxia | UFS 5.0 | 512 | -- | -- | Verified
+THGJFST3E88BATN | Kioxia | UFS 5.0 | 1024 | -- | -- | Verified
+THGAMSG9T15BAIL | Kioxia | eMMC 5.1 | 64 | -- | BGA-153 | Verified
+THGAMST0T25BAIL | Kioxia | eMMC 5.1 | 128 | -- | BGA-153 | Verified
+THGBMJG6C1LBAB7 | Kioxia | eMMC 5.1 | 8 | -- | -- | Verified
+THGBMJG7C2LBAB8 | Kioxia | eMMC 5.1 | 16 | -- | -- | Verified
+THGBMJG9C8LBAB8 | Kioxia | eMMC 5.1 | 64 | -- | -- | Verified
+THGAFBG8T13BAB7 | Kioxia | UFS 2.1 | 32 | -- | 153FBGA | Verified
+THGAFEG8T13BAB7 | Kioxia | UFS 2.1 | 32 | -- | -- | Verified
+THGAFBG9T23BAB8 | Kioxia | UFS 2.1 | 64 | -- | 153FBGA | Verified
+THGAFEG9T23BAB8 | Kioxia | UFS 2.1 | 64 | -- | -- | Verified
+THGAFET0T43BAB8 | Kioxia | UFS 2.1 | 128 | -- | -- | Verified
+THGAFBT1T83BAB5 | Kioxia | UFS 2.1 | 256 | -- | 153FBGA | Verified
+THGAFET1T83BAB5 | Kioxia | UFS 2.1 | 256 | -- | -- | Verified
+THGAFBT2T83BABI | Kioxia | UFS 2.1 | 512 | -- | -- | Verified
+THGJFJT0T25BAB8 | Kioxia | UFS 4.0 | 128 | -- | -- | Verified
+THGJFJT1T45BAB8 | Kioxia | UFS 4.0 | 256 | -- | -- | Verified
+THGJFJT2T85BAB5 | Kioxia | UFS 4.0 | 512 | -- | -- | Verified
+THGJFJT0E18BAB8 | Kioxia | UFS 4.1 | 128 | -- | -- | Verified
+THGJFJT1E28BAB8 | Kioxia | UFS 4.1 | 256 | -- | -- | Verified
+THGJFJT2E48BAB8 | Kioxia | UFS 4.1 | 512 | -- | -- | Verified
+THGJFJT3E88BAB5 | Kioxia | UFS 4.1 | 1024 | -- | -- | Verified
+MTFC64GAKAEYF-4M IT | Micron | eMMC 5.0 | 64 | -- | BGA-153 | Verified
+FEMDME004G-A8A39 | FORESEE | eMMC 5.1 | 4 | -- | FBGA-153 | Verified
+FEMDME008G-A8A39 | FORESEE | eMMC 5.1 | 8 | -- | FBGA-153 | Verified
+FEMDME008G-A8A43 | FORESEE | eMMC 5.1 | 8 | -- | FBGA-153 | Verified
+FEMDME016G-A8A43 | FORESEE | eMMC 5.1 | 16 | -- | FBGA-153 | Verified
+FEMDME016G-A8A58 | FORESEE | eMMC 5.1 | 16 | -- | FBGA-153 | Verified
+FEMDME032G-A8A58 | FORESEE | eMMC 5.1 | 32 | -- | FBGA-153 | Verified
+FEMDME064G-A8A58 | FORESEE | eMMC 5.1 | 64 | -- | FBGA-153 | Verified
+FEMDMW008G-88A39 | FORESEE | eMMC 5.1 | 8 | -- | FBGA-153 | Verified
+FEMDMW016G-88A43 | FORESEE | eMMC 5.1 | 16 | -- | FBGA-153 | Verified
+FEMDMW032G-88A19 | FORESEE | eMMC 5.1 | 32 | -- | FBGA-153 | Verified
+FEMDMW064G-88A19 | FORESEE | eMMC 5.1 | 64 | -- | FBGA-153 | Verified
+FEMDRW008G-88A39 | FORESEE | eMMC 5.1 | 8 | -- | FBGA-153 | Verified
+FEMDRW016G-88A43 | FORESEE | eMMC 5.1 | 16 | -- | FBGA-153 | Verified
+KLUEG8U1EA-B0C1 | Samsung | UFS 2.1 | 256 | -- | -- | ANDAZA
+MT29VZZZCD9GQKPR-046 W.12L | Micron | eMCP | -- | -- | -- | ANDAZA
+SDINADB4-64G | SanDisk | eMMC 5.1 | 64 | -- | -- | ANDAZA
+SDIN8CE4-64G | SanDisk | eMMC | 64 | -- | -- | ANDAZA
+THGJFJT0T25BAA8 | Kioxia | UFS 4.0 | 128 | -- | -- | Verified
+THGJFJT1T45BAA8 | Kioxia | UFS 4.0 | 256 | -- | -- | Verified
+THGJFJT2T85BAA5 | Kioxia | UFS 4.0 | 512 | -- | -- | Verified
+THGBMTG5D1LBAIL | Kioxia | eMMC | 4 | -- | -- | ANDAZA
+FEMDNN008G-A3A55 | FORESEE | eMMC 5.1 | 8 | -- | FBGA-153 | Verified
+FEMDNN016G-A3A55 | FORESEE | eMMC 5.1 | 16 | -- | FBGA-153 | Verified
+FEMDNN032G-A3A55 | FORESEE | eMMC 5.1 | 32 | -- | FBGA-153 | Verified
+FEMDRM008G-A3A55 | FORESEE | eMMC 5.1 | 8 | -- | FBGA-153 | Verified
+FEMDRM016G-A3A55 | FORESEE | eMMC 5.1 | 16 | -- | FBGA-153 | Verified
+FSEIASLD-32G | FORESEE | eMMC 5.1 | 32 | -- | FBGA-153 | Verified
+FSEIASLD-64G | FORESEE | eMMC 5.1 | 64 | -- | FBGA-153 | Verified
+FSEIASLD-128G | FORESEE | eMMC 5.1 | 128 | -- | FBGA-153 | Verified
+FEMKNN004G-58A42 | FORESEE | eMMC 5.1 | 4 | -- | FBGA-153 | Verified
+FEMKNN008G-58A42 | FORESEE | eMMC 5.1 | 8 | -- | FBGA-153 | Verified
+FEMJNM032G-58C29 | FORESEE | eMMC 5.1 | 32 | -- | FBGA-153 | Verified
+FEUDME064G-B8A19 | FORESEE | UFS 2.1 | 64 | -- | FBGA-153 | Verified
+FEUDME128G-B8A19 | FORESEE | UFS 2.1 | 128 | -- | FBGA-153 | Verified
+FEUDNN064G-C2A56 | FORESEE | UFS 2.2 | 64 | -- | FBGA-153 | Verified
+FEUDNN064G-C2H14 | FORESEE | UFS 2.2 | 64 | -- | FBGA-153 | Verified
+FEUDNN128G-C2A56 | FORESEE | UFS 2.2 | 128 | -- | FBGA-153 | Verified
+FEUDNN128G-C2H14 | FORESEE | UFS 2.2 | 128 | -- | FBGA-153 | Verified
+FEUDNN256G-C2A44 | FORESEE | UFS 2.2 | 256 | -- | FBGA-153 | Verified
+FEPNA1608-58A4302 | FORESEE | eMCP (eMMC + LPDDR3) | 16 | 1 | FBGA-221 | Verified
+FEPNA1608-58A4324 | FORESEE | eMCP (eMMC + LPDDR3) | 16 | 1 | FBGA-221 | Verified
+FEPNA3208-58A1924 | FORESEE | eMCP (eMMC + LPDDR3) | 32 | 1 | FBGA-221 | Verified
+FEPRF6432-58A1930 | FORESEE | eMCP (eMMC + LPDDR4X) | 64 | 4 | FBGA-254 | Verified
+FEPRB6432-A3A56N1 | FORESEE | eMCP (eMMC + LPDDR4X) | 64 | 4 | FBGA-254 | Verified
+FEPRFA832-A3A56N1 | FORESEE | eMCP (eMMC + LPDDR4X) | 128 | 4 | FBGA-254 | Verified
+FUPRB6432-C2A56N1 | FORESEE | uMCP (UFS + LPDDR4X) | 64 | 4 | FBGA-254 | Verified
+FUPRFA832-C2A56N1 | FORESEE | uMCP (UFS + LPDDR4X) | 128 | 4 | FBGA-254 | Verified
+NCLDXC1MG256M32 | FORESEE | LPDDR4X RAM | -- | 1 | FBGA-200 | Verified
+FLXC2002G-C4 | FORESEE | LPDDR4X RAM | -- | 2 | FBGA-200 | Verified
+FLXC4003G-50 | FORESEE | LPDDR4X RAM | -- | 3 | FBGA-200 | Verified
+FLXC2004G-30 | FORESEE | LPDDR4X RAM | -- | 4 | FBGA-200 | Verified
+FLXC4008G-30 | FORESEE | LPDDR4X RAM | -- | 8 | FBGA-200 | Verified
+FAPUA0804-58C2948 | FORESEE | ePoP (eMMC + LPDDR3) | 8 | 0.5 | FBGA-136 | Verified
+FAPUB0808-58C2948 | FORESEE | ePoP (eMMC + LPDDR3) | 8 | 1 | FBGA-136 | Verified
+FAPUB3208-58C2948 | FORESEE | ePoP (eMMC + LPDDR3) | 32 | 1 | FBGA-136 | Verified
+FAPEA3216-58C29N3 | FORESEE | ePoP (eMMC + LPDDR4x) | 32 | 2 | FBGA-144 | Verified
+EMMC04G-MK27 | Kingston | eMMC 5.1 | 4 | -- | BGA-153 | Verified
+EMMC32G-TX29 | Kingston | eMMC 5.1 | 32 | -- | BGA-153 | Verified
+EMMC32G-KC30 | Kingston | eMMC 5.1 | 32 | -- | BGA-153 | Verified
+H26M41103HPRA | SK Hynix | eMMC 5.0 | 8 | -- | 153FBGA | Verified
+H26M52103FMRA | SK Hynix | eMMC 5.1 | 16 | -- | BGA-153 | Verified
+H26M52103FMRI | SK Hynix | eMMC 5.1 | 16 | -- | BGA-153 | Verified
+H26M64103EMRA | SK Hynix | eMMC 5.1 | 32 | -- | BGA-153 | Verified
+H26M64103EMRI | SK Hynix | eMMC 5.1 | 32 | -- | BGA-153 | Verified
+H26M78103CCRA | SK Hynix | eMMC 5.1 | 64 | -- | BGA-153 | Verified
+H26M78103CCRI | SK Hynix | eMMC 5.1 | 64 | -- | BGA-153 | Verified
+MTFC64GAPALNA-AIT | Micron | eMMC 5.1 | 64 | -- | 100 TBGA | Verified
+MTFC128GAPALNA-AIT | Micron | eMMC 5.1 | 128 | -- | 100 TBGA | Verified
+MTFC32GAZAQHD-WT | Micron | eMMC 5.1 | 32 | -- | BGA-153 | Verified
+MTFC64GAZAQHD-WT | Micron | eMMC 5.1 | 64 | -- | BGA-153 | Verified
+MTFC128GAZAQJP-IT | Micron | eMMC 5.1 | 128 | -- | BGA-153 | Verified
+MTFC32GASAQHD-AIT | Micron | eMMC 5.1 | 32 | -- | BGA-153 | Verified
+MTFC128GASAQJP-AIT | Micron | eMMC 5.1 | 128 | -- | BGA-153 | Verified
+MTFC32GAZAQHD-IT | Micron | eMMC 5.1 | 32 | -- | BGA-153 | Verified
+MTFC128GAPALNS-AAT | Micron | eMMC 5.1 | 128 | -- | BGA-153 | Verified
+THGBMKG7N1LBAIL | Kioxia | eMMC 5.1 | 16 | -- | 153FBGA | Verified
+THGBMKG8N2LBAIL | Kioxia | eMMC 5.1 | 32 | -- | 153FBGA | Verified
+THGBMKG9N4LBAIR | Kioxia | eMMC 5.1 | 64 | -- | 153FBGA | Verified
+THGBMKT0N8LBAIR | Kioxia | eMMC 5.1 | 128 | -- | 153FBGA | Verified
+THGBMAG7B2JBAWM | Kioxia | eMMC 4.5 | 16 | -- | 169FBGA | Verified
+THGBMAG8B4JBAWM | Kioxia | eMMC 4.5 | 32 | -- | 169FBGA | Verified
+MTFC64GAPALNA-AAT | Micron | eMMC 5.1 | 64 | -- | 100 TBGA | Verified
+KM9YC001XM | Samsung | uMCP (UFS 3.1 + LPDDR5) | 128 | 8 | BGA-297 | Verified
+KM9YC001XM-B627 | Samsung | uMCP (UFS 3.1 + LPDDR5) | 128 | 8 | BGA-297 | Verified
