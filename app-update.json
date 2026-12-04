@@ -1,7 +1,7 @@
 {
-  "versionCode": 81,
-  "versionName": "2.7.53",
-  "apkUrl": "https://github.com/jahirulsk3342/jrk-ic-data/releases/download/v2.7.53/Mobile-IC-Checker-UPDATE-2.7.53.apk",
-  "md5": "3c8bc633888d9e08d8ad99e7f7ce0bbb",
-  "notes": "New: Maintenance mode and app controls. Sign-up OTP now comes from our new service address. Support email updated."
+  "versionCode": 82,
+  "versionName": "2.7.54",
+  "apkUrl": "https://github.com/jahirulsk3342/jrk-ic-data/releases/download/v2.7.54/Mobile-IC-Checker-UPDATE-2.7.54.apk",
+  "md5": "8a50b482ff3204a9d222c948082fa73b",
+  "notes": "Small fix: removed a leftover demo line from the maintenance screen."
 }
