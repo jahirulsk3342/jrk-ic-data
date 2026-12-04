@@ -1,7 +1,7 @@
 {
-  "versionCode": 98,
-  "versionName": "2.7.70",
-  "apkUrl": "https://github.com/jahirulsk3342/jrk-ic-data/releases/download/v2.7.70/Mobile-IC-Checker-UPDATE-2.7.70.apk",
-  "md5": "c8ae122f2c09f618fcd13ebead426888",
-  "notes": "Top bar now stays fixed on scroll; clear spacing around the code pill."
+  "versionCode": 99,
+  "versionName": "2.7.71",
+  "apkUrl": "https://github.com/jahirulsk3342/jrk-ic-data/releases/download/v2.7.71/Mobile-IC-Checker-UPDATE-2.7.71.apk",
+  "md5": "d5fea4ea65e3525a3bf568701f2db180",
+  "notes": "Scroll polish: the phone overscroll stretch effect is now off."
 }
