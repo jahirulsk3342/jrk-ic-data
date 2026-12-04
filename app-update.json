@@ -1,7 +1,7 @@
 {
-  "versionCode": 94,
-  "versionName": "2.7.66",
-  "apkUrl": "https://github.com/jahirulsk3342/jrk-ic-data/releases/download/v2.7.66/Mobile-IC-Checker-UPDATE-2.7.66.apk",
-  "md5": "7c64415bad929d1573b7c5689c955849",
-  "notes": "Bottom edge fix: inside the app the bottom stays white, at opening time the theme colour reaches the edge."
+  "versionCode": 95,
+  "versionName": "2.7.67",
+  "apkUrl": "https://github.com/jahirulsk3342/jrk-ic-data/releases/download/v2.7.67/Mobile-IC-Checker-UPDATE-2.7.67.apk",
+  "md5": "238510e365600f41b8072ee86a43150c",
+  "notes": "Code count display update."
 }
