@@ -1,7 +1,7 @@
 {
-  "versionCode": 97,
-  "versionName": "2.7.69",
-  "apkUrl": "https://github.com/jahirulsk3342/jrk-ic-data/releases/download/v2.7.69/Mobile-IC-Checker-UPDATE-2.7.69.apk",
-  "md5": "60ec65e70513fc56c048105daa2ccab9",
-  "notes": "New top bar pill design, fresh legal pages, top buttons stay fixed on scroll."
+  "versionCode": 98,
+  "versionName": "2.7.70",
+  "apkUrl": "https://github.com/jahirulsk3342/jrk-ic-data/releases/download/v2.7.70/Mobile-IC-Checker-UPDATE-2.7.70.apk",
+  "md5": "c8ae122f2c09f618fcd13ebead426888",
+  "notes": "Top bar now stays fixed on scroll; clear spacing around the code pill."
 }
