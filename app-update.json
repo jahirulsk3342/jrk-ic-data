@@ -1,1 +1,7 @@
-{"versionCode":79,"versionName":"2.7.51","apkUrl":"https://github.com/jahirulsk3342/jrk-ic-data/releases/download/v2.7.51/Mobile-IC-Checker-UPDATE-2.7.51.apk","md5":"827eaa180af75acdcffb3f5491a8680b","notes":"Full-screen opening fixed, animation back to 5 seconds."}
+{
+  "versionCode": 80,
+  "versionName": "2.7.52",
+  "apkUrl": "https://github.com/jahirulsk3342/jrk-ic-data/releases/download/v2.7.52/Mobile-IC-Checker-UPDATE-2.7.52.apk",
+  "md5": "59fe151718bec4a94c33a98cfc11583c",
+  "notes": "New: Sign in with Google or create an account with email OTP. Your own profile with Account ID, and automatic backup of your bills and history."
+}
