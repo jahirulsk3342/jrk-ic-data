@@ -1,7 +1,7 @@
 {
-  "versionCode": 91,
-  "versionName": "2.7.63",
-  "apkUrl": "https://github.com/jahirulsk3342/jrk-ic-data/releases/download/v2.7.63/Mobile-IC-Checker-UPDATE-2.7.63.apk",
-  "md5": "e6a05dad0609e39b777b3d5ef318dd4c",
-  "notes": "Full-screen theme declaration - the app now uses the whole screen edge to edge."
+  "versionCode": 92,
+  "versionName": "2.7.64",
+  "apkUrl": "https://github.com/jahirulsk3342/jrk-ic-data/releases/download/v2.7.64/Mobile-IC-Checker-UPDATE-2.7.64.apk",
+  "md5": "5957ec6d9e8b666df50cc58661d34d13",
+  "notes": "Bottom strip colour fix: theme colour now reaches the very bottom edge, no dark band."
 }
