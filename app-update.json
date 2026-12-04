@@ -1,7 +1,7 @@
 {
-  "versionCode": 95,
-  "versionName": "2.7.67",
-  "apkUrl": "https://github.com/jahirulsk3342/jrk-ic-data/releases/download/v2.7.67/Mobile-IC-Checker-UPDATE-2.7.67.apk",
-  "md5": "238510e365600f41b8072ee86a43150c",
-  "notes": "Code count display update."
+  "versionCode": 96,
+  "versionName": "2.7.68",
+  "apkUrl": "https://github.com/jahirulsk3342/jrk-ic-data/releases/download/v2.7.68/Mobile-IC-Checker-UPDATE-2.7.68.apk",
+  "md5": "ab065a8e00cdcc8fb0b82f0f4380bcf5",
+  "notes": "Home now shows only the total code count."
 }
