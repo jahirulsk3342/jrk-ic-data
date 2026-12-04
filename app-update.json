@@ -1,7 +1,7 @@
 {
-  "versionCode": 87,
-  "versionName": "2.7.59",
-  "apkUrl": "https://github.com/jahirulsk3342/jrk-ic-data/releases/download/v2.7.59/Mobile-IC-Checker-UPDATE-2.7.59.apk",
-  "md5": "f7fb3aad81eef44f823581e2c53a4737",
-  "notes": "Page zoom is now fully off inside the app - pinch and double-tap will not zoom the page."
+  "versionCode": 88,
+  "versionName": "2.7.60",
+  "apkUrl": "https://github.com/jahirulsk3342/jrk-ic-data/releases/download/v2.7.60/Mobile-IC-Checker-UPDATE-2.7.60.apk",
+  "md5": "f1c51148257d90085bd4ff1352667a2c",
+  "notes": "Full edge-to-edge screen - the bottom strip now takes the app colour everywhere, no white strip."
 }
