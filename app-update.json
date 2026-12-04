@@ -1,7 +1,7 @@
 {
-  "versionCode": 83,
-  "versionName": "2.7.55",
-  "apkUrl": "https://github.com/jahirulsk3342/jrk-ic-data/releases/download/v2.7.55/Mobile-IC-Checker-UPDATE-2.7.55.apk",
-  "md5": "af1373851837d7a9f62c71c02c67fc8e",
-  "notes": "Maintenance screen now covers the full phone screen (no status bar, no white strip at the bottom). One badge printing fix."
+  "versionCode": 84,
+  "versionName": "2.7.56",
+  "apkUrl": "https://github.com/jahirulsk3342/jrk-ic-data/releases/download/v2.7.56/Mobile-IC-Checker-UPDATE-2.7.56.apk",
+  "md5": "1d8151ca40f8400f31e70cc76df61c8e",
+  "notes": "Admin controls: account suspend now works in the app. Maintenance screen bars fixed - full theme colour, no black or white strips."
 }
