@@ -1,7 +1,7 @@
 {
-  "versionCode": 86,
-  "versionName": "2.7.58",
-  "apkUrl": "https://github.com/jahirulsk3342/jrk-ic-data/releases/download/v2.7.58/Mobile-IC-Checker-UPDATE-2.7.58.apk",
-  "md5": "cad0b11f2f62a6adf3f6f15d388f7ed3",
-  "notes": "Lock screen colour fix - the gold colour now stays, no white strip at the bottom."
+  "versionCode": 87,
+  "versionName": "2.7.59",
+  "apkUrl": "https://github.com/jahirulsk3342/jrk-ic-data/releases/download/v2.7.59/Mobile-IC-Checker-UPDATE-2.7.59.apk",
+  "md5": "f7fb3aad81eef44f823581e2c53a4737",
+  "notes": "Page zoom is now fully off inside the app - pinch and double-tap will not zoom the page."
 }
