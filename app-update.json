@@ -1,7 +1,7 @@
 {
-  "versionCode": 90,
-  "versionName": "2.7.62",
-  "apkUrl": "https://github.com/jahirulsk3342/jrk-ic-data/releases/download/v2.7.62/Mobile-IC-Checker-UPDATE-2.7.62.apk",
-  "md5": "6488656e5bb43a4c0b21f8b1f94ce51a",
-  "notes": "Splash and lock screens are now fully full-screen - no bottom strip at all."
+  "versionCode": 91,
+  "versionName": "2.7.63",
+  "apkUrl": "https://github.com/jahirulsk3342/jrk-ic-data/releases/download/v2.7.63/Mobile-IC-Checker-UPDATE-2.7.63.apk",
+  "md5": "e6a05dad0609e39b777b3d5ef318dd4c",
+  "notes": "Full-screen theme declaration - the app now uses the whole screen edge to edge."
 }
