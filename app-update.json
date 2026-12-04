@@ -1,7 +1,7 @@
 {
-  "versionCode": 85,
-  "versionName": "2.7.57",
-  "apkUrl": "https://github.com/jahirulsk3342/jrk-ic-data/releases/download/v2.7.57/Mobile-IC-Checker-UPDATE-2.7.57.apk",
-  "md5": "e39d95bc1779bcdf987d9e59282a9e46",
-  "notes": "Lock screen bottom now matches the theme gold colour - no white strip."
+  "versionCode": 86,
+  "versionName": "2.7.58",
+  "apkUrl": "https://github.com/jahirulsk3342/jrk-ic-data/releases/download/v2.7.58/Mobile-IC-Checker-UPDATE-2.7.58.apk",
+  "md5": "cad0b11f2f62a6adf3f6f15d388f7ed3",
+  "notes": "Lock screen colour fix - the gold colour now stays, no white strip at the bottom."
 }
