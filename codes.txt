@@ -2704,3 +2704,503 @@ THGBMAG8B4JBAWM | Kioxia | eMMC 4.5 | 32 | -- | 169FBGA | Verified
 MTFC64GAPALNA-AAT | Micron | eMMC 5.1 | 64 | -- | 100 TBGA | Verified
 KM9YC001XM | Samsung | uMCP (UFS 3.1 + LPDDR5) | 128 | 8 | BGA-297 | Verified
 KM9YC001XM-B627 | Samsung | uMCP (UFS 3.1 + LPDDR5) | 128 | 8 | BGA-297 | Verified
+HN8T15BZGKX016N | SK hynix | UFS 3.1 | 256 | -- | BGA-153 | Verified
+HN8G961ZGKX031N | SK hynix | UFS 2.2 | 64 | -- | BGA-153 | Verified
+HN8T15DJHQX109N | SK hynix | UFS 3.1 | 256 | -- | BGA-153 | Verified
+HN8T039JHQX099N | SK hynix | UFS 2.1 | 128 | -- | BGA-153 | Verified
+H9HR21JFA3MEVR-K6M | SK hynix | uMCP (UFS 3.1 + LPDDR5) | 256 | 8 | BGA-297 | Verified
+H9HP27ABKMMDAR-KMM | SK hynix | eMCP (eMMC + LPDDR4X) | 32 | 8 | BGA-254 | Verified
+H9HP19ABKMMDAR-KMM | SK hynix | eMCP (eMMC + LPDDR4X) | 16 | 8 | BGA-254 | Verified
+H9TQ52ADFTACUR-KUM | SK hynix | eMCP (eMMC + LPDDR3) | 64 | 6 | BGA-221 | Verified
+H28U78222MMR | SK hynix | UFS 2.2 | 64 | -- | BGA-153 | ANDAZA
+H28S8Q302CMR | SK hynix | UFS 2.1 | 128 | -- | BGA-153 | ANDAZA
+H9HQ22AECMMDAR | SK hynix | uMCP (UFS + LPDDR4X) | 256 | 6 | BGA-254 | ANDAZA
+H9TQ26ABLDMCUR-KUM | SK hynix | eMCP (eMMC + LPDDR3) | 32 | 2 | BGA-221 | ANDAZA
+H9TQ18ABJTMCUR-KUM | SK hynix | eMCP (eMMC + LPDDR3) | 16 | 2 | BGA-221 | ANDAZA
+H9TQ26AAETMCUR-KUM | SK hynix | eMCP (eMMC + LPDDR3) | 32 | 1.5 | BGA-221 | ANDAZA
+H9TQ17ADJTMCUR-KUM | SK hynix | eMCP (eMMC + LPDDR3) | 16 | 2 | BGA-221 | ANDAZA
+H9TP18A8JDMC-KGM | SK hynix | eMCP (eMMC + LPDDR2) | 16 | 1 | BGA-162 | ANDAZA
+H9TP17A8GTMC-KUM | SK hynix | eMCP (eMMC + LPDDR2) | 16 | 1 | BGA-162 | ANDAZA
+H9TP26ABLDMCNR-KGM | SK hynix | eMCP (eMMC + LPDDR2) | 32 | 2 | BGA-162 | ANDAZA
+H9TP32A8JDCCPR-KGM | SK hynix | eMCP (eMMC + LPDDR2) | 4 | 1 | BGA-162 | ANDAZA
+H9TP32A8JDMCPR-KGM | SK hynix | eMCP (eMMC + LPDDR2) | 4 | 1 | BGA-162 | ANDAZA
+H9HP16AECMMJAR-KMM | SK hynix | eMCP (eMMC + LPDDR4X) | 128 | 6 | BGA-254 | ANDAZA
+H28SAO301MMR | SK hynix | UFS 2.1 | 512 | -- | BGA-153 | Verified
+HN8T174EJKX075 | SK hynix | UFS 4.0 | 256 | -- | BGA-153 | Verified
+HN8T274EJKX130 | SK hynix | UFS 4.0 | 512 | -- | BGA-153 | Verified
+H9TP65A8JDAC | SK hynix | eMCP (eMMC + LPDDR2) | 8 | 1 | BGA-162 | ANDAZA
+H9TP64A8JDMCPR-KGM | SK hynix | eMCP (eMMC + LPDDR2) | 8 | 1 | BGA-162 | ANDAZA
+H26M31002GRR | SK hynix | eMMC | 4 | -- | BGA-153 | ANDAZA
+H26M41103HPRL | SK hynix | eMMC 5.0 | 8 | -- | BGA-153 | ANDAZA
+H26M64003DQRA | SK hynix | eMMC | 32 | -- | -- | ANDAZA
+H26M68002DCR | SK hynix | eMMC | 32 | -- | BGA-153 | ANDAZA
+H26M78003BFRA | SK hynix | eMMC | 64 | -- | -- | ANDAZA
+H9TQ17ABJTCC | SK hynix | eMCP (eMMC + LPDDR3) | 16 | 2 | BGA-221 | Verified
+H9TQ17A8GTACUR-KUM | SK hynix | eMCP (eMMC + LPDDR3) | 16 | 1 | BGA-221 | ANDAZA
+H9TQ32A6BTMCUR-KUM | SK hynix | eMCP (eMMC + LPDDR3) | 4 | 0.75 | BGA-221 | ANDAZA
+H9TP17ABLDMCNR-KGM | SK hynix | eMCP (eMMC + LPDDR2) | 16 | 2 | -- | ANDAZA
+H9HP26ACPMMDAR-KMM | SK hynix | eMCP (eMMC + LPDDR4X) | 32 | 4 | BGA-254 | ANDAZA
+H9HP53AECMMDAR | SK hynix | eMCP (eMMC + LPDDR4X) | 64 | 6 | BGA-254 | ANDAZA
+H9HQ21AECMADAR-KEM | SK hynix | uMCP (UFS 2.1 + LPDDR4X) | 256 | 6 | BGA-254 | ANDAZA
+H9HQ21AECMZDAR | SK hynix | uMCP (UFS 2.1 + LPDDR4X) | 256 | 6 | BGA-254 | ANDAZA
+H9HQ21AHDMMDAR-KEM | SK hynix | uMCP (UFS 2.1 + LPDDR4X) | 256 | 12 | BGA-254 | ANDAZA
+H9QG9G5AN6X154 | SK hynix | uMCP (UFS + LPDDR4X) | 64 | 4 | BGA-254 | ANDAZA
+H9QT0G5CN6X156 | SK hynix | uMCP (UFS + LPDDR4X) | 128 | 4 | BGA-254 | ANDAZA
+H9QT0G6CN6X146 | SK hynix | uMCP (UFS + LPDDR4X) | 128 | 8 | BGA-254 | ANDAZA
+H9QT0GECN6X145 | SK hynix | uMCP (UFS + LPDDR4X) | 128 | 6 | BGA-254 | ANDAZA
+H9QT1G6DN6X132 | SK hynix | uMCP (UFS + LPDDR4X) | 256 | 8 | BGA-254 | ANDAZA
+H9QT1GGBN6X129 | SK hynix | uMCP (UFS + LPDDR4X) | 256 | 12 | BGA-254 | ANDAZA
+H9RT0G6AS5X036 | SK hynix | uMCP (UFS + LPDDR5) | 128 | 8 | -- | ANDAZA
+H9RT0GEA65X030 | SK hynix | uMCP (UFS + LPDDR5) | 128 | 6 | -- | ANDAZA
+H9RT0GEM65X026N | SK hynix | uMCP (UFS + LPDDR4X) | 128 | 6 | -- | ANDAZA
+H9RT0GEM6XX023N | SK hynix | uMCP (UFS + LPDDR5) | 128 | 6 | -- | ANDAZA
+H9RT1G6AS5X037 | SK hynix | uMCP (UFS + LPDDR5) | 256 | 8 | -- | ANDAZA
+H28U72301CMR | SK hynix | UFS 2.1 | 64 | -- | BGA-153 | ANDAZA
+HN8G961ZGKX031 | SK hynix | UFS 2.2 | 64 | -- | BGA-153 | ANDAZA
+HN8G962EHKX037 | SK hynix | UFS 2.2 | 64 | -- | BGA-153 | ANDAZA
+HN8T05BZGKX015 | SK hynix | UFS 3.1 | 128 | -- | BGA-153 | ANDAZA
+HN8T05DEHKX073 | SK hynix | UFS 3.1 | 128 | -- | BGA-153 | ANDAZA
+HN8T061ZGKX012 | SK hynix | UFS 2.2 | 128 | -- | BGA-153 | ANDAZA
+HN8T15BZGKX016 | SK hynix | UFS 3.1 | 256 | -- | BGA-153 | ANDAZA
+HN8T162EHKX041 | SK hynix | UFS 2.2 | 256 | -- | BGA-153 | ANDAZA
+HN8T25BZGKX017 | SK hynix | UFS 3.1 | 512 | -- | BGA-153 | ANDAZA
+HN8T25DEHKX077 | SK hynix | UFS 3.1 | 512 | -- | BGA-153 | ANDAZA
+EMMC04G-MT32-01G02 | Kingston | eMMC 5.1 | 4 | -- | FBGA-153 | Verified
+EMMC04G-MT32-01G10 | Kingston | eMMC 5.1 | 4 | -- | FBGA-153 | Verified
+EMMC04G-MT32-02A02 | Kingston | eMMC 5.1 | 4 | -- | FBGA-153 | Verified
+EMMC04G-MT32-02A10 | Kingston | eMMC 5.1 | 4 | -- | FBGA-153 | Verified
+EMMC04G-MT32-02D10 | Kingston | eMMC 5.1 | 4 | -- | FBGA-153 | Verified
+EMMC04G-MT32-GA01 | Kingston | eMMC 5.1 | 4 | -- | FBGA-153 | Verified
+EMMC04G-WT32-01G02 | Kingston | eMMC 5.1 | 4 | -- | FBGA-153 | Verified
+EMMC04G-WT32-01G10 | Kingston | eMMC 5.1 | 4 | -- | FBGA-153 | Verified
+EMMC04G-WT32-02A02 | Kingston | eMMC 5.1 | 4 | -- | FBGA-153 | Verified
+EMMC04G-WT32-02A10 | Kingston | eMMC 5.1 | 4 | -- | FBGA-153 | Verified
+EMMC04G-CT32-01G10 | Kingston | eMMC 5.1 | 4 | -- | FBGA-153 | Verified
+EMMC04G-CT32-02DB0 | Kingston | eMMC 5.1 | 4 | -- | -- | Verified
+EMMC04G-AR0A-01004 | Kingston | eMMC 5.1 | 4 | -- | FBGA-153 | Verified
+EMMC04G-M627-G02U | Kingston | eMMC 5.0 | 4 | -- | FBGA-153 | Verified
+EMMC04G-M627-M06U | Kingston | eMMC 5.0 | 4 | -- | FBGA-153 | Verified
+EMMC04G-M657-X03U | Kingston | eMMC 5.1 | 4 | -- | FBGA-153 | Verified
+EMMC04G-M657-K03U | Kingston | eMMC 5.1 | 4 | -- | FBGA-153 | Verified
+EMMC04G-MK27-A01 | Kingston | eMMC 5.1 | 4 | -- | FBGA-153 | Verified
+EMMC04G-S627-X01U | Kingston | eMMC 5.1 | 4 | -- | FBGA-153 | Verified
+EMMC04G-W100 | Kingston | eMMC 5.0 | 4 | -- | FBGA-153 | Verified
+EMMC04G-W627-E01U | Kingston | eMMC 5.1 | 4 | -- | FBGA-153 | Verified
+EMMC04G-W627-M06U | Kingston | eMMC 5.1 | 4 | -- | FBGA-153 | Verified
+EMMC08G-M325-A01 | Kingston | eMMC 5.0 | 8 | -- | FBGA-153 | Verified
+EMMC08G-M325-A52 | Kingston | eMMC 5.0 | 8 | -- | FBGA-153 | Verified
+EMMC08G-M325-B52 | Kingston | eMMC 5.0 | 8 | -- | FBGA-153 | Verified
+EMMC08G-M325-X01U | Kingston | eMMC 5.0 | 8 | -- | FBGA-153 | Verified
+EMMC08G-S325-X51U | Kingston | eMMC | 8 | -- | FBGA-153 | Verified
+EMMC08G-W325-X01U | Kingston | eMMC 5.1 | 8 | -- | FBGA-153 | Verified
+EMMC08G-WV28-01J22 | Kingston | eMMC 5.1 | 8 | -- | FBGA-153 | Verified
+EMMC08G-WV28-03022 | Kingston | eMMC 5.1 | 8 | -- | FBGA-153 | Verified
+EMMC16G-M525-A52 | Kingston | eMMC | 16 | -- | FBGA-153 | Verified
+EMMC16G-M525-B52 | Kingston | eMMC | 16 | -- | FBGA-153 | Verified
+EMMC16G-S325-X51U | Kingston | eMMC | 16 | -- | FBGA-153 | Verified
+EMMC16G-TB29-70H01 | Kingston | eMMC 5.1 | 16 | -- | FBGA-153 | Verified
+EMMC16G-TB29-PE90 | Kingston | eMMC | 16 | -- | FBGA-153 | Verified
+EMMC16G-MW28-01E22 | Kingston | eMMC | 16 | -- | FBGA-153 | Verified
+EMMC16G-MW28-GA01 | Kingston | eMMC | 16 | -- | FBGA-153 | Verified
+EMMC16G-WW28-01E10 | Kingston | eMMC 5.1 | 16 | -- | FBGA-153 | Verified
+EMMC16G-WW28-01E22 | Kingston | eMMC 5.1 | 16 | -- | FBGA-153 | Verified
+EMMC16G-WW28-03022 | Kingston | eMMC 5.1 | 16 | -- | FBGA-153 | Verified
+EMMC16G-IB29-70H01 | Kingston | eMMC 5.1 | 16 | -- | FBGA-153 | Verified
+EMMC16G-IB29-90F01 | Kingston | eMMC 5.1 | 16 | -- | FBGA-153 | Verified
+EMMC32G-M525-A52 | Kingston | eMMC | 32 | -- | FBGA-153 | Verified
+EMMC32G-M525-B52 | Kingston | eMMC | 32 | -- | FBGA-153 | Verified
+EMMC32G-S325-X51U | Kingston | eMMC 5.1 | 32 | -- | FBGA-153 | Verified
+EMMC32G-TA28-A01 | Kingston | eMMC | 32 | -- | FBGA-153 | Verified
+EMMC32G-TX29-8AC02 | Kingston | eMMC 5.1 | 32 | -- | FBGA-153 | Verified
+EMMC32G-TX29-8AD01 | Kingston | eMMC 5.1 | 32 | -- | FBGA-153 | Verified
+EMMC32G-TX29-8AD11 | Kingston | eMMC 5.1 | 32 | -- | FBGA-153 | Verified
+EMMC32G-IX29-8AC01 | Kingston | eMMC 5.1 | 32 | -- | FBGA-153 | Verified
+EMMC32G-IX29-8AD01 | Kingston | eMMC 5.1 | 32 | -- | FBGA-153 | Verified
+EMMC32G-KC30-01B01 | Kingston | eMMC 5.1 | 32 | -- | FBGA-153 | Verified
+EMMC64G-M525-A52 | Kingston | eMMC | 64 | -- | FBGA-153 | Verified
+EMMC64G-M525-B52 | Kingston | eMMC | 64 | -- | FBGA-153 | Verified
+EMMC64G-M525-X01U | Kingston | eMMC | 64 | -- | FBGA-153 | Verified
+EMMC64G-TA28-A01 | Kingston | eMMC | 64 | -- | FBGA-153 | Verified
+EMMC64G-TX29-8AC02 | Kingston | eMMC 5.1 | 64 | -- | FBGA-153 | Verified
+EMMC64G-IX29-8AC01 | Kingston | eMMC 5.1 | 64 | -- | FBGA-153 | Verified
+EMMC64G-IY29-5B111 | Kingston | eMMC 5.1 | 64 | -- | FBGA-153 | Verified
+EMMC64G-TB9F-03B11 | Kingston | eMMC 5.1 | 64 | -- | FBGA-153 | Verified
+EMMC64G-TB9F-06011 | Kingston | eMMC 5.1 | 64 | -- | FBGA-153 | Verified
+EMMC128-TX29-8AC02 | Kingston | eMMC 5.1 | 128 | -- | FBGA-153 | Verified
+EMMC128-TA29-PZ90 | Kingston | eMMC | 128 | -- | FBGA-153 | Verified
+EMMC128G-M522-B34U | Kingston | eMMC | 128 | -- | FBGA-153 | Verified
+E32GS22AXC-01011 | Kingston | eMMC | 32 | -- | -- | ANDAZA
+08EM08-N3GMV36-02D10 | Kingston | eMCP (eMMC 5.1 + LPDDR3) | 8 | 1 | 221FBGA | Verified
+32EP16-M4FTC32-GA68 | Kingston | eMCP (eMMC + LPDDR4X) | 32 | 2 | -- | Verified
+04EMCP04-NL2DM627-B01 | Kingston | eMCP | 4 | 0.5 | -- | Verified
+04EPOP04-NL3DM627-B02 | Kingston | ePoP | 4 | 0.5 | -- | ANDAZA
+04EPOP08-NL3DM627 | Kingston | ePoP | 4 | 1 | -- | ANDAZA
+08EMCP04-NL2DT227-A01 | Kingston | eMCP | 8 | 0.5 | -- | Verified
+08EMCP04-NL3DT227-A01 | Kingston | eMCP | 8 | 0.5 | -- | Verified
+08EMCP08-NL3DT227-A01 | Kingston | eMCP | 8 | 1 | -- | Verified
+08EMCP08-NL3DT527-A01 | Kingston | eMCP | 8 | 1 | -- | Verified
+08EP08-N3GT227-GA08 | Kingston | ePoP | 8 | 1 | -- | ANDAZA
+16EMCP08-NL3DT527-A01 | Kingston | eMCP | 16 | 1 | -- | Verified
+16EMCP08-NL3DTB28-A20 | Kingston | eMCP | 16 | 1 | -- | Verified
+16EMCP16-EL3DT527-A01 | Kingston | eMCP | 16 | 2 | -- | Verified
+16EMCP16-EL3DT527-H01 | Kingston | eMCP | 16 | 2 | -- | Verified
+32EMCP24-EL3JTA28 | Kingston | eMCP | 32 | 3 | -- | Verified
+THGBMHG9C8LBAAG | Toshiba | eMMC 5.1 | 64 | -- | 153FBGA | Verified
+THGBMMG7C2LBAB7 | Toshiba | eMMC | 16 | -- | -- | ANDAZA
+THGBMMG7C2LBAAR | Toshiba | eMMC | 16 | -- | -- | ANDAZA
+THGBF7G9L4LBATR | Toshiba | UFS | 64 | -- | 153FBGA | ANDAZA
+AF008GEC5A-2001A2 | ATP | eMMC 5.1 | 8 | -- | FBGA-153 | Verified
+AF008GEC5A-2001A3 | ATP | eMMC 5.1 | 8 | -- | FBGA-153 | Verified
+AF008GEC5A-2001EX | ATP | eMMC 5.1 | 8 | -- | FBGA-153 | Verified
+AF008GEC5A-2001IX | ATP | eMMC 5.1 | 8 | -- | FBGA-153 | Verified
+AF010GEC5A-2002CX | ATP | eMMC 5.1 | 10 | -- | FBGA-153 | Verified
+AF010GEC5A-2002IX | ATP | eMMC 5.1 | 10 | -- | FBGA-153 | Verified
+AF010GEC5A-2004IX | ATP | eMMC 5.1 | 10 | -- | FBGA-153 | Verified
+AF032GEC5A-2001EX | ATP | eMMC 5.1 | 32 | -- | FBGA-153 | Verified
+AF032GEC5A-2001IX | ATP | eMMC 5.1 | 32 | -- | FBGA-153 | Verified
+AF032GEC5X-2001A2 | ATP | eMMC 5.1 | 32 | -- | FBGA-153 | Verified
+AF032GEC5X-2002CX | ATP | eMMC 5.1 | 32 | -- | FBGA-153 | Verified
+AF032GEC5X-2002IX | ATP | eMMC 5.1 | 32 | -- | FBGA-153 | Verified
+AF064GEC5A-2001A2 | ATP | eMMC 5.1 | 64 | -- | FBGA-153 | Verified
+AF064GEC5A-2001A3 | ATP | eMMC 5.1 | 64 | -- | FBGA-153 | Verified
+AF064GEC5A-2001EX | ATP | eMMC 5.1 | 64 | -- | FBGA-153 | Verified
+AF064GEC5A-2001IX | ATP | eMMC 5.1 | 64 | -- | FBGA-153 | Verified
+AF064GEC5X-2001A2 | ATP | eMMC 5.1 | 64 | -- | FBGA-153 | Verified
+AF064GEC5X-2001A3 | ATP | eMMC 5.1 | 64 | -- | FBGA-153 | Verified
+AF064GEC5X-2001EX | ATP | eMMC 5.1 | 64 | -- | FBGA-153 | Verified
+AF064GEC5X-2001IX | ATP | eMMC 5.1 | 64 | -- | FBGA-153 | Verified
+AF064GEC5X-2002CX | ATP | eMMC 5.1 | 64 | -- | FBGA-153 | Verified
+AF064GEC5X-2002IX | ATP | eMMC 5.1 | 64 | -- | FBGA-153 | Verified
+AF128GEC5X-2001A2 | ATP | eMMC 5.1 | 128 | -- | FBGA-153 | Verified
+AF128GEC5X-2001A3 | ATP | eMMC 5.1 | 128 | -- | FBGA-153 | Verified
+AF128GEC5X-2001EX | ATP | eMMC 5.1 | 128 | -- | FBGA-153 | Verified
+AF128GEC5X-2001IX | ATP | eMMC 5.1 | 128 | -- | FBGA-153 | Verified
+TS16GEMC310M | Transcend | eMMC 5.1 | 16 | -- | BGA-153 | Verified
+TS32GEMC410T | Transcend | eMMC 5.1 | 32 | -- | BGA-153 | Verified
+TS64GEMC410T | Transcend | eMMC 5.1 | 64 | -- | BGA-153 | Verified
+RS70BT7G4S16G | Rayson | eMMC 5.1 | 128 | -- | FBGA-153 | Verified
+RS70BT7G4S09F | Rayson | eMMC 5.1 | 128 | -- | BGA-153 | Verified
+RS70B08G3S03F | Rayson | eMMC 5.1 | 8 | -- | -- | ANDAZA
+BW3A2EYAKG-128G | Biwin | uMCP (UFS 3.1 + LPDDR5X) | 128 | 8 | FBGA-297 | Verified
+BW3A2EYAKG-256G | Biwin | uMCP (UFS 3.1 + LPDDR5X) | 256 | 8 | FBGA-297 | Verified
+BW3B1MYAKG-512G | Biwin | uMCP (UFS 3.1 + LPDDR5X) | 512 | 8 | FBGA-297 | Verified
+BWCTAK411G32G | Biwin | eMMC 5.1 | 32 | -- | FBGA-153 | Verified
+BWCTASC11P32G-B1 | Biwin | eMMC 5.1 | 32 | -- | FBGA-153 | ANDAZA
+BWCTASC21G08G | Biwin | eMMC 5.1 | 8 | -- | FBGA-153 | ANDAZA
+BWEFMA008GN9RE | Biwin | eMMC 5.1 | 8 | -- | FBGA-153 | ANDAZA
+BWEFMA016GN9RE | Biwin | eMMC 5.1 | 16 | -- | FBGA-153 | ANDAZA
+BWEFMA128GN1KC | Biwin | eMMC 5.1 | 128 | -- | FBGA-153 | ANDAZA
+FEMDRM008G-58A39 | FORESEE | eMMC 5.1 | 8 | -- | FBGA-153 | Verified
+EMMC08G-WV28 | Kingston | eMMC 5.1 | 8 | -- | BGA-153 | Verified
+EMMC16G-IB29-70E01 | Kingston | eMMC 5.1 | 16 | -- | BGA-153 | Verified
+UFS31A-128GATE | ADATA | UFS 3.1 | 128 | -- | BGA-153 | Verified
+UFS31A-256GATE | ADATA | UFS 3.1 | 256 | -- | BGA-153 | Verified
+UFS31A-512GATE | ADATA | UFS 3.1 | 512 | -- | BGA-153 | Verified
+DS55B64C5B1-EA | Dosilicon | eMMC 5.1 | 64 | -- | FBGA-153 | Verified
+MTFC128GAVATTC-AAT | Micron | UFS 3.1 | 128 | -- | 153-ball LFBGA | Verified
+MTFC128GAVATTC-AIT | Micron | UFS 3.1 | 128 | -- | 153-ball LFBGA | Verified
+MTFC256GAVATTC-AIT | Micron | UFS 3.1 | 256 | -- | 153-ball LFBGA | Verified
+MTFC32GASAONS-AAT | Micron | UFS 2.1 | 32 | -- | 153-ball FBGA | Verified
+MTFC64GASAONS-AAT | Micron | UFS 2.1 | 64 | -- | 153-ball FBGA | Verified
+MTFC128GASAONS-AAT | Micron | UFS 2.1 | 128 | -- | 153-ball FBGA | Verified
+MTFC64GASAONS-IT | Micron | UFS 2.1 | 64 | -- | 153-ball FBGA | Verified
+MTFC128GBCAVTC-AAT | Micron | UFS 3.1 | 128 | -- | 153-ball LFBGA | Verified
+MTFC128GBCAVTC-AIT | Micron | UFS 3.1 | 128 | -- | 153-ball LFBGA | Verified
+MTFC256GBCAVTC-AIT | Micron | UFS 3.1 | 256 | -- | 153-ball LFBGA | Verified
+MTFC512GBCAVTC-AAT | Micron | UFS 3.1 | 512 | -- | 153-ball LFBGA | Verified
+MTFC128GBCAVHF-WT | Micron | UFS 3.1 | 128 | -- | 153-ball WFBGA | Verified
+MTFC64GBCAVAL-AAT | Micron | UFS | 64 | -- | 153 VFBGA | Verified
+MTFC256GBGBCTD-AIT | Micron | UFS | 256 | -- | TFBGA-153 | Verified
+MTFC256GBGBCTD-AAT | Micron | UFS | 256 | -- | TFBGA-153 | Verified
+MTFC512GBGBCTD-AAT | Micron | UFS | 512 | -- | TFBGA-153 | Verified
+MTFC512GBGBCTD-AIT | Micron | UFS | 512 | -- | TFBGA-153 | Verified
+MTFC1TBGBCTD-AAT | Micron | UFS | 1024 | -- | TFBGA-153 | Verified
+MTFC32GBCAQTC-AAT | Micron | eMMC 5.1 | 32 | -- | BGA-153 | Verified
+MTFC32GBCAQTC-IT | Micron | eMMC 5.1 | 32 | -- | BGA-153 | Verified
+MTFC64GBCAQTC-IT | Micron | eMMC 5.1 | 64 | -- | BGA-153 | Verified
+MTFC64GBCAQTC-WT | Micron | eMMC 5.1 | 64 | -- | BGA-153 | Verified
+MTFC256GBCAQTC-IT | Micron | eMMC 5.1 | 256 | -- | BGA-153 | Verified
+MTFC32GASAQHD-AAT | Micron | eMMC 5.1 | 32 | -- | BGA-153 | Verified
+MTFC64GASAQHD-AAT | Micron | eMMC 5.1 | 64 | -- | BGA-153 | Verified
+MTFC128GASAQJP-AAT | Micron | eMMC 5.1 | 128 | -- | BGA-153 | Verified
+MTFC64GAZAQHD-AAT | Micron | eMMC 5.1 | 64 | -- | BGA-153 | Verified
+MTFC128GAXAQEA-WT | Micron | eMMC | 128 | -- | 153-ball WFBGA | Verified
+MTFC64GAXAQEA-WT | Micron | eMMC | 64 | -- | 153-ball WFBGA | Verified
+MTFC8GACAENS-AAT | Micron | eMMC 5.0 | 8 | -- | 153FBGA | Verified
+MTFC32GAKAEDQ-AAT | Micron | eMMC 5.0 | 32 | -- | 100 LBGA | Verified
+MTFC64GAJAECE-AIT | Micron | eMMC | 64 | -- | 169 LFBGA | Verified
+MTFC128GAJAECE-IT | Micron | eMMC | 128 | -- | 169 LFBGA | Verified
+MTFC64GAJAEDN-AAT | Micron | eMMC | 64 | -- | -- | Verified
+MTFC128GAJAEDN-AAT | Micron | eMMC | 128 | -- | 169 LFBGA | Verified
+MT29TZZZ8D5JKEZB-107 W.95Q | Micron | eMCP (eMMC + LPDDR3) | 8 | 1 | 221FBGA | Verified
+MT29TZZZ5D7DKFRL-107 W.9A7 | Micron | eMCP (eMMC + LPDDR3) | 32 | 2 | -- | Verified
+MT29TZZZ5D6YKFAH-107 W.96N | Micron | eMCP (eMMC + LPDDR3) | 16 | 2 | -- | Verified
+MT29TZZZ8D5JKEPD-125 W.95T | Micron | eMCP (eMMC + LPDDR3) | 8 | 1 | -- | Verified
+MT29VZZZ7D7DQKWL-053 W.97Y | Micron | eMCP (eMMC + LPDDR4X) | 32 | 3 | 254FBGA | Verified
+MT29VZZZ7C8DQFSL-046 W.9J8 | Micron | eMCP (eMMC + LPDDR4X) | 64 | 3 | 254FBGA | ANDAZA
+MT29VZZZ7D7HQKWL-062 W.G7A | Micron | eMCP (eMMC + LPDDR4X) | 32 | 3 | 254FBGA | ANDAZA
+MT29VZZZ7C7DQFSL-046 W.9J7 | Micron | eMCP (eMMC + LPDDR4X) | 32 | 3 | 254FBGA | ANDAZA
+MT29TZZZ8D6DKEZB-107 W.9H6 | Micron | eMCP (eMMC + LPDDR3) | 16 | 2 | -- | ANDAZA
+MT29TZZZAD7JKKFB-107 W.97R | Micron | eMCP (eMMC + LPDDR3) | 32 | 2 | -- | ANDAZA
+TYC0FH121642RA | Kioxia | eMCP (eMMC + LPDDR3) | 4 | 0.5 | 221FBGA | Verified
+THGBM1G6D4EBAI4 | Kioxia | eMMC | 8 | -- | 169FBGA | Verified
+THGBMUG6C1LBAIR | Kioxia | eMMC 5.1 | 8 | -- | 153FBGA | Verified
+THGBMTG5D1LBAIR | Kioxia | eMMC 5.0 | 4 | -- | 153FBGA | Verified
+THGBMAG9A8JBA4G | Kioxia | eMMC | 64 | -- | 153FBGA | ANDAZA
+THGBM3G5D1FBAIE | Kioxia | eMMC | 4 | -- | 153FBGA | ANDAZA
+MTFC32GLXDM-WT | Micron | eMMC | 32 | -- | 153-ball FBGA | Verified
+MTFC32GLXDI-WT | Micron | eMMC | 32 | -- | 169-ball LFBGA | Verified
+MTFC8GLWDM-AIT Z | Micron | eMMC | 8 | -- | -- | Verified
+MTFC32GBCAQDQ-AAT | Micron | eMMC 5.1 | 32 | -- | 100 LBGA | Verified
+MTFC128GBCAQTC-AIT | Micron | eMMC 5.1 | 128 | -- | 153-ball LFBGA | Verified
+MTFC128GBCAQTC-AAT | Micron | eMMC 5.1 | 128 | -- | 153-ball LFBGA | Verified
+MTFC256GBCAQTC-AAT | Micron | eMMC 5.1 | 256 | -- | 153-ball LFBGA | Verified
+MTFC512GBCAVTC-AIT | Micron | UFS 3.1 | 512 | -- | 153-ball LFBGA | Verified
+MTFC64GBCAVAL-AIT | Micron | UFS 3.1 | 64 | -- | 153-ball LFBGA | Verified
+MTFC64GJDDN-3M WT | Micron | eMMC | 64 | -- | 169-ball LFBGA | Verified
+MTFC64GJDDN-4M IT | Micron | eMMC | 64 | -- | 169-ball LFBGA | Verified
+MTFC64GJTDN-IT | Micron | eMMC | 64 | -- | 169-ball LFBGA | Verified
+MTFC64GJVDN-IT | Micron | eMMC | 64 | -- | 169-ball LFBGA | Verified
+MTFC64GJVDN-3F WT | Micron | eMMC | 64 | -- | 169-ball LFBGA | Verified
+KMWX10016M-B619 | Samsung | eMCP (eMMC 5.1 + LPDDR4X) | 32 | 4 | BGA-254 | Verified
+KMDX6001DM-B422 | Samsung | eMCP (eMMC 5.1 + LPDDR4X) | 32 | 4 | BGA-254 | Verified
+KMDV6001DB-B625 | Samsung | eMCP (eMMC 5.1 + LPDDR4X) | 128 | 4 | BGA-254 | Verified
+KMDP6001DA-B425T02 | Samsung | eMCP (eMMC 5.1 + LPDDR4X) | 64 | 4 | BGA-254 | Verified
+KM8B8001JM-BC01 | Samsung | uMCP (UFS + LPDDR4X) | 256 | 8 | BGA-254 | Verified
+KM8AA001JM-B623 | Samsung | uMCP (UFS + LPDDR4X) | 256 | 8 | BGA-254 | Verified
+KMQ8X000SA-B414 | Samsung | eMCP (eMMC + LPDDR3) | 16 | 1 | BGA-221 | Verified
+KMRNW0001M-B509 | Samsung | eMCP (eMMC + LPDDR3) | 8 | 2 | BGA-221 | Verified
+KMQ82000SM-B418 | Samsung | eMCP (eMMC + LPDDR3) | 16 | 1 | BGA-221 | Verified
+KMF820012M-B305 | Samsung | eMCP (eMMC + LPDDR3) | 16 | 1 | BGA-221 | Verified
+KMF310012M-B305 | Samsung | eMCP (eMMC + LPDDR3) | 16 | 1 | BGA-221 | Verified
+KMFJ20005A-B213 | Samsung | eMCP (eMMC + LPDDR3) | 4 | 0.5 | BGA-221 | Verified
+KMFJ20007M-B214 | Samsung | eMCP (eMMC + LPDDR3) | 4 | 0.75 | BGA-221 | Verified
+KMQN10006B-B318 | Samsung | eMCP (eMMC + LPDDR3) | 8 | 1.5 | BGA-221 | Verified
+KMQ310006B-B419 | Samsung | eMCP (eMMC + LPDDR3) | 16 | 1.5 | BGA-221 | Verified
+KMF5X0005C-B211 | Samsung | eMCP (eMMC + LPDDR3) | 4 | 0.5 | BGA-221 | Verified
+KMQE10013M-B318T07 | Samsung | eMCP (eMMC + LPDDR3) | 16 | 2 | BGA-221 | Verified
+KMQE10013M-B318T13 | Samsung | eMCP (eMMC + LPDDR3) | 16 | 2 | BGA-221 | Verified
+KMI8U000MA-B605 | Samsung | eMCP (eMMC + LPDDR2) | 16 | 2 | -- | Verified
+KMK5W000VM-B312 | Samsung | eMCP (eMMC + LPDDR2) | 4 | 1 | -- | Verified
+KMNJ2000ZM-B207 | Samsung | eMCP (eMMC + LPDDR2) | 4 | 0.5 | -- | Verified
+KMKJS000YA-B309 | Samsung | eMCP (eMMC + LPDDR2) | 4 | 0.75 | -- | Verified
+KMKUS000VM-B314 | Samsung | eMCP (eMMC + LPDDR2) | 8 | 1 | -- | Verified
+KMN9W000RM-B205 | Samsung | eMCP (eMMC + LPDDR2) | 2 | 0.25 | -- | Verified
+KMV6U000LM | Samsung | eMCP (eMMC + MDDR) | 64 | 0.0625 | -- | Verified
+KMV2U000LM | Samsung | eMCP (eMMC + MDDR) | 32 | 0.0625 | -- | Verified
+KMFJ20005B-A213 | Samsung | eMCP (eMMC + LPDDR3) | 4 | 0.5 | BGA-221 | ANDAZA
+KMFJ20005C-A213 | Samsung | eMCP (eMMC + LPDDR3) | 4 | 0.5 | BGA-221 | ANDAZA
+KMFJ20007B-A214 | Samsung | eMCP (eMMC + LPDDR3) | 4 | 0.75 | BGA-221 | ANDAZA
+KMI8X000MM-B606 | Samsung | eMCP (eMMC + LPDDR2) | 16 | 2 | -- | ANDAZA
+KMK5X000YM-B314 | Samsung | eMCP (eMMC + LPDDR2) | 4 | 0.75 | -- | ANDAZA
+KLMAG1REWF-B04P | Samsung | eMMC 5.1 | 16 | -- | BGA-153 | Verified
+KLMAG1REWF-B04Q | Samsung | eMMC 5.1 | 16 | -- | BGA-153 | Verified
+KLMBG1REWF-B04Q | Samsung | eMMC 5.1 | 32 | -- | BGA-153 | Verified
+KLMBG1REWF-B04P | Samsung | eMMC 5.1 | 32 | -- | BGA-153 | Verified
+KLMBG4GESD-B04Q | Samsung | eMMC 5.1 | 32 | -- | BGA-153 | Verified
+KLMCG1REWF-B04Q | Samsung | eMMC 5.1 | 64 | -- | BGA-153 | Verified
+KLMCG1REWF-B04P | Samsung | eMMC 5.1 | 64 | -- | BGA-153 | Verified
+KLMCG8GESD-B04P | Samsung | eMMC 5.1 | 64 | -- | BGA-153 | Verified
+KLMDG2REWF-B04Q | Samsung | eMMC 5.1 | 128 | -- | BGA-153 | Verified
+KLMDG2REWF-B04P | Samsung | eMMC 5.1 | 128 | -- | BGA-153 | Verified
+KLMEG4REWF-B04Q | Samsung | eMMC 5.1 | 256 | -- | BGA-153 | Verified
+KLMEG4REWF-B04P | Samsung | eMMC 5.1 | 256 | -- | BGA-153 | Verified
+KLUGGARHGB-B0E1 | Samsung | UFS 3.1 | 1024 | -- | BGA-153 | Verified
+KLUGGAR1FA-B2C1 | Samsung | UFS 2.1 | 1024 | -- | BGA-153 | Verified
+KLUEGAJ1ZD-B0CQ | Samsung | UFS 2.1 | 256 | -- | BGA-153 | Verified
+KLUEGAJ1ZD-B0CP | Samsung | UFS 2.1 | 256 | -- | BGA-153 | Verified
+KLUEG8U1YB-B0CQ | Samsung | UFS 2.1 | 256 | -- | BGA-153 | Verified
+KLUEG8U1YB-B0CP | Samsung | UFS 2.1 | 256 | -- | BGA-153 | Verified
+KLUDG4U1YB-B0CQ | Samsung | UFS 2.1 | 128 | -- | BGA-153 | Verified
+KLUDG4U1FB-B0C1 | Samsung | UFS 2.1 | 128 | -- | BGA-153 | Verified
+KLUCG4J1ZD-B0CQ | Samsung | UFS 2.1 | 64 | -- | BGA-153 | Verified
+KLUCG4J1ZD-B0CP | Samsung | UFS 2.1 | 64 | -- | BGA-153 | Verified
+KLUCG2U1YB-B0CQ | Samsung | UFS 2.1 | 64 | -- | BGA-153 | Verified
+KLUCG2U1YB-B0CP | Samsung | UFS 2.1 | 64 | -- | BGA-153 | Verified
+KLUCG2K1EA-B0C1 | Samsung | UFS 2.1 | 64 | -- | BGA-153 | Verified
+KLUBG4G1ZF-B0CP | Samsung | UFS 2.1 | 32 | -- | BGA-153 | Verified
+KLUEGAJ1ZD-C0CQ | Samsung | UFS 2.1 | 256 | -- | BGA-153 | Verified
+KLUEGAJ1ZD-C0CP | Samsung | UFS 2.1 | 256 | -- | BGA-153 | Verified
+KLUDG8J1ZD-C0CP | Samsung | UFS 2.1 | 128 | -- | BGA-153 | Verified
+KLUDG8J1ZD-C0CQ | Samsung | UFS 2.1 | 128 | -- | BGA-153 | Verified
+KLUCG4J1ZD-C0CP | Samsung | UFS 2.1 | 64 | -- | BGA-153 | Verified
+KLUBG4G1ZF-C0CQ | Samsung | UFS 2.1 | 32 | -- | BGA-153 | Verified
+KLUBG4G1ZF-C0CP | Samsung | UFS 2.1 | 32 | -- | BGA-153 | Verified
+KLUDG4UHGC-B0E1 | Samsung | UFS 3.1 | 128 | -- | BGA-153 | Verified
+KLUCG1RHVF-B0EQ | Samsung | UFS 3.1 | 64 | -- | BGA-153 | Verified
+KLUCG1R1JF-C0F1 | Samsung | UFS 2.2 | 64 | -- | BGA-153 | Verified
+KLUDG2RHYE-B0EQ | Samsung | UFS 3.1 | 128 | -- | BGA-153 | Verified
+KLUDG4RHVF-B0EQ | Samsung | UFS 3.1 | 128 | -- | BGA-153 | Verified
+KLUEGAJ1ZD-B0EQ | Samsung | UFS 2.1 | 256 | -- | BGA-153 | Verified
+KLUEG4RHYE-B0EQ | Samsung | UFS 3.1 | 256 | -- | BGA-153 | Verified
+KLUEG4RHVF-B0EQ | Samsung | UFS 3.1 | 256 | -- | BGA-153 | Verified
+KLUDG2R1JF-C0F1 | Samsung | UFS 2.2 | 128 | -- | BGA-153 | ANDAZA
+KLUEG2N1JB-C0F1 | Samsung | UFS 2.2 | 256 | -- | BGA-153 | ANDAZA
+KLUCG2U1DC-B0F1 | Samsung | UFS 2.2 | 64 | -- | BGA-153 | ANDAZA
+KLUDG2R1DE-B0F1 | Samsung | UFS 2.2 | 128 | -- | BGA-153 | ANDAZA
+KLUEG4R1DE-B0F1 | Samsung | UFS 2.2 | 256 | -- | BGA-153 | ANDAZA
+KMAG9001QM-B814 | Samsung | uMCP (UFS 3.1 + LPDDR5) | 128 | 6 | BGA-297 | Verified
+KMV2W000LM-B506 | Samsung | eMCP (eMMC + LPDDR3) | 32 | 3 | -- | ANDAZA
+KMK5X000VH-B314 | Samsung | eMCP (eMMC + LPDDR2) | 4 | 1 | -- | ANDAZA
+KMS5X000KM-B313 | Samsung | eMCP (eMMC + LPDDR2) | 4 | 0.5 | -- | ANDAZA
+KMV3W000LM-B310 | Samsung | eMCP (eMMC + LPDDR) | 16 | 0.5 | -- | ANDAZA
+KMR310008M-A611 | Samsung | eMCP (eMMC + LPDDR3) | 16 | 2 | -- | ANDAZA
+KMR7X0001M-B511 | Samsung | eMCP (eMMC + LPDDR3) | 16 | 2 | -- | ANDAZA
+KMR7X0001M-B510 | Samsung | eMCP (eMMC + LPDDR3) | 16 | 2 | -- | ANDAZA
+KMQ5X000SA-B315 | Samsung | eMCP (eMMC + LPDDR3) | 16 | 1 | -- | ANDAZA
+KM8V7001JA | Samsung | uMCP (UFS 2.1 + LPDDR4X) | 128 | 8 | BGA-254 | ANDAZA
+KLUFG4NHHB-F0G1 | Samsung | UFS 4.0 | 512 | -- | BGA-153 | ANDAZA
+KLMGG8UEMB-B0D1 | Samsung | eMMC 5.1 | 1024 | -- | BGA-153 | ANDAZA
+KLUEG8U1EM-B0B1 | Samsung | UFS 2.0 | 256 | -- | BGA-153 | Verified
+KLUDG8J1CB-B0B1 | Samsung | UFS 2.0 | 128 | -- | BGA-153 | Verified
+KLUEG8U1EM-B0C1 | Samsung | UFS 2.1 | 256 | -- | BGA-153 | Verified
+KLUDG8J1BB-B0B1 | Samsung | UFS 2.0 | 128 | -- | BGA-153 | Verified
+KLUDG8V1EE-B0C1 | Samsung | UFS 2.1 | 128 | -- | BGA-153 | Verified
+KLUCG1RHVF-B0EP | Samsung | UFS 3.1 | 64 | -- | BGA-153 | Verified
+KLMDG8VERF-B041 | Samsung | eMMC 5.1 | 128 | -- | BGA-153 | ANDAZA
+KLMDGAGEAC-B031 | Samsung | eMMC 5.0 | 128 | -- | BGA-153 | ANDAZA
+KLMCG8WEBD-B041 | Samsung | eMMC 5.1 | 64 | -- | BGA-153 | ANDAZA
+KLM4G1YEMD-B032 | Samsung | eMMC | 4 | -- | BGA-153 | ANDAZA
+KLMAG4FEJA-A003 | Samsung | eMMC | 16 | -- | BGA-169 | ANDAZA
+KLUAG2G1BD-B0B2 | Samsung | UFS 2.2 | 256 | -- | BGA-153 | ANDAZA
+KLUFG8RHDA-B2D1 | Samsung | UFS 3.1 | 512 | -- | -- | ANDAZA
+KLMAG6EEHM-B101T | Samsung | eMMC | 16 | -- | BGA-153 | ANDAZA
+KLMBG4GESD-C02PT18 | Samsung | eMMC 5.0 | 32 | -- | BGA-153 | ANDAZA
+KLUCG4J1ED-E0C1002 | Samsung | UFS 2.1 | 64 | -- | -- | ANDAZA
+KLUDG4U1EA-E0C1001 | Samsung | UFS 2.1 | 128 | -- | -- | ANDAZA
+KLUEG8U1EM-E0C1001 | Samsung | UFS 2.1 | 256 | -- | -- | ANDAZA
+KLUFG8RHDA-B2E1T01 | Samsung | UFS 3.1 | 512 | -- | -- | ANDAZA
+KLM8G1GETF-B041003 | Samsung | eMMC 5.1 | 8 | -- | BGA-153 | Verified
+KLUEG4RHYE-B0EP | Samsung | UFS 3.1 | 256 | -- | -- | ANDAZA
+KLUDG8UHGC-B0E1 | Samsung | UFS 3.1 | 128 | -- | BGA-153 | ANDAZA
+KLUCG4G1BD-E0B1 | Samsung | UFS 2.0 | 64 | -- | -- | ANDAZA
+KLUCG8G1BD-E0B1 | Samsung | UFS 2.0 | 64 | -- | BGA-153 | ANDAZA
+KLM4G1FETE-B041004 | Samsung | eMMC 5.1 | 4 | -- | BGA-153 | ANDAZA
+KLM4G1YE4C-B002 | Samsung | eMMC | 4 | -- | -- | ANDAZA
+KLMCG8GEND-B031001 | Samsung | eMMC 5.0 | 64 | -- | BGA-153 | ANDAZA
+KLM8G1GENS-B041 | Samsung | eMMC | 8 | -- | BGA-153 | ANDAZA
+KLMBG2JETD-B041004 | Samsung | eMMC 5.1 | 32 | -- | BGA-153 | ANDAZA
+SDINFDO4-128G | SanDisk | UFS 3.1 | 128 | -- | 254FBGA | Verified
+SDINEDK4-512G-P | SanDisk | UFS 3.0 | 512 | -- | 11.5x13 | Verified
+SDINFDQ6-64G-XA1 | SanDisk | UFS 3.1 | 64 | -- | FBGA-153 | Verified
+SDINFDQ6-64G-ZA1 | SanDisk | UFS 3.1 | 64 | -- | FBGA-153 | Verified
+SDINFDQ6-128G-XA1 | SanDisk | UFS 3.1 | 128 | -- | FBGA-153 | Verified
+SDINFDQ6-128G-ZA1 | SanDisk | UFS 3.1 | 128 | -- | FBGA-153 | Verified
+SDINFDQ6-256G-XA1 | SanDisk | UFS 3.1 | 256 | -- | FBGA-153 | Verified
+SDINFDQ6-256G-ZA1 | SanDisk | UFS 3.1 | 256 | -- | FBGA-153 | Verified
+SDINFDQ6-512G-XA1 | SanDisk | UFS 3.1 | 512 | -- | FBGA-153 | Verified
+SDINFDQ6-512G-ZA1 | SanDisk | UFS 3.1 | 512 | -- | FBGA-153 | Verified
+SDINDDH-16G-XA2 | SanDisk | UFS 2.1 | 16 | -- | BGA-153 | Verified
+SDINDDH-16G-ZA2 | SanDisk | UFS 2.1 | 16 | -- | BGA-153 | Verified
+SDINDDH-32G-XA2 | SanDisk | UFS 2.1 | 32 | -- | BGA-153 | Verified
+SDINDDH-32G-ZA2 | SanDisk | UFS 2.1 | 32 | -- | BGA-153 | Verified
+SDINDDH-64G-XA2 | SanDisk | UFS 2.1 | 64 | -- | BGA-153 | Verified
+SDINDDH-64G-ZA2 | SanDisk | UFS 2.1 | 64 | -- | BGA-153 | Verified
+SDINDDH-128G-XA2 | SanDisk | UFS 2.1 | 128 | -- | BGA-153 | Verified
+SDINDDH-128G-ZA2 | SanDisk | UFS 2.1 | 128 | -- | BGA-153 | Verified
+SDINDDH-256G-XA2 | SanDisk | UFS 2.1 | 256 | -- | BGA-153 | Verified
+SDINDDH-256G-ZA2 | SanDisk | UFS 2.1 | 256 | -- | BGA-153 | Verified
+SDINBDV4-32G | SanDisk | eMMC 5.1 | 32 | -- | -- | Verified
+SDINHFR4-512G-T | SanDisk | UFS 4.0 | 512 | -- | -- | ANDAZA
+UFS64G-TX17-GA3A | Kingston | UFS 3.1 | 64 | -- | FBGA-153 | Verified
+UFS64G-TX17-GA3A-DK | Kingston | UFS 3.1 | 64 | -- | FBGA-153 | Verified
+UFS128-TX17-GA3A-DK | Kingston | UFS 3.1 | 128 | -- | FBGA-153 | Verified
+UFS32G-TXA7-GA20 | Kingston | UFS 2.1 | 32 | -- | FBGA-153 | Verified
+UFS64G-TXA7-GA20 | Kingston | UFS 2.1 | 64 | -- | FBGA-153 | Verified
+UFS128-TXA7-GA20 | Kingston | UFS 2.1 | 128 | -- | FBGA-153 | Verified
+UFS64G-TY7B-04A21 | Kingston | UFS 2.2 | 64 | -- | FBGA-153 | Verified
+UFS128-TY7B-04A21 | Kingston | UFS 2.2 | 128 | -- | FBGA-153 | Verified
+UFS64G-TY7B-01A11 | Kingston | UFS 2.2 | 64 | -- | FBGA-153 | Verified
+UFS64G-CY14-02M01 | Kingston | UFS 3.1 | 64 | -- | FBGA-153 | Verified
+UFS64G-CY14-02J01 | Kingston | UFS 3.1 | 64 | -- | FBGA-153 | Verified
+UFS64G-CY14-02N01 | Kingston | UFS 3.1 | 64 | -- | FBGA-153 | Verified
+UFS128-CY14-02J01 | Kingston | UFS 3.1 | 128 | -- | FBGA-153 | Verified
+UFS128-CY14-02N01 | Kingston | UFS 3.1 | 128 | -- | FBGA-153 | Verified
+UFS256-CY14-02J01 | Kingston | UFS 3.1 | 256 | -- | FBGA-153 | Verified
+UFS256-CY14-02N01 | Kingston | UFS 3.1 | 256 | -- | FBGA-153 | Verified
+EMMC32G-TS0A-01001 | Kingston | eMMC 5.1 | 32 | -- | BGA-153 | Verified
+EMMC32G-TS0A-01002 | Kingston | eMMC 5.1 | 32 | -- | BGA-153 | Verified
+EMMC32G-TS0A-01011 | Kingston | eMMC 5.1 | 32 | -- | BGA-153 | Verified
+32EM16-M4JTQ0A-01011 | Kingston | eMCP (eMMC 5.1 + LPDDR4x) | 32 | 2 | 254 FBGA | Verified
+64EM32-M4GTY9B-5B101 | Kingston | eMCP (eMMC 5.1 + LPDDR4x) | 64 | 4 | 254 FBGA | Verified
+32EM16-M4CTX29-PA8B | Kingston | eMCP | 32 | 2 | -- | Verified
+32EM16-M4CTX29-8AD11 | Kingston | eMCP | 32 | 2 | -- | Verified
+32EM24-N3JTX29-8AC01 | Kingston | eMCP | 32 | 3 | -- | Verified
+32EM24-N3JTX29-8AD01 | Kingston | eMCP | 32 | 3 | -- | Verified
+64EM32-M4DTX29-8AC01 | Kingston | eMCP | 64 | 4 | -- | Verified
+64EM32-N3HTY29-5B111 | Kingston | eMCP | 64 | 4 | -- | Verified
+32EM32-M4KTQ0A-01011 | Kingston | eMCP (eMMC 5.1 + LPDDR4x) | 32 | 4 | -- | Verified
+16EM16-M4CTB29-70H01 | Kingston | eMCP (eMMC 5.1 + LPDDR4x) | 16 | 2 | -- | Verified
+16EMCP16-ML3GM610 | Kingston | eMCP | 16 | 2 | -- | Verified
+04EM04-N3GM627-GA06U | Kingston | eMCP (eMMC 5.1 + LPDDR3) | 4 | 0.5 | 221FBGA | Verified
+08EM08-N3GML36-01B00 | Kingston | eMCP (eMMC 5.1 + LPDDR3) | 8 | 1 | 221FBGA | Verified
+E128K81AXC-09001 | Kingston | eMMC 5.1 | 128 | -- | FBGA-153 | Verified
+E128K81AXC-09002 | Kingston | eMMC 5.1 | 128 | -- | FBGA-153 | Verified
+E256K81AXC-09001 | Kingston | eMMC 5.1 | 256 | -- | FBGA-153 | Verified
+E256K81AXC-09002 | Kingston | eMMC 5.1 | 256 | -- | FBGA-153 | Verified
+EMMC128-TX29-8AC01 | Kingston | eMMC 5.1 | 128 | -- | FBGA-153 | Verified
+EMMC128-TY29-5B101 | Kingston | eMMC 5.1 | 128 | -- | FBGA-153 | Verified
+EMMC128-TY29-5B102 | Kingston | eMMC 5.1 | 128 | -- | FBGA-153 | Verified
+EMMC128-TY29-5B111 | Kingston | eMMC 5.1 | 128 | -- | FBGA-153 | Verified
+EMMC128-IY29-5B101 | Kingston | eMMC 5.1 | 128 | -- | FBGA-153 | Verified
+EMMC128-IY29-5B102 | Kingston | eMMC 5.1 | 128 | -- | FBGA-153 | Verified
+EMMC128-IY29-5B111 | Kingston | eMMC 5.1 | 128 | -- | FBGA-153 | Verified
+EMMC256-TY29-5B101 | Kingston | eMMC 5.1 | 256 | -- | FBGA-153 | Verified
+EMMC256-TY29-5B102 | Kingston | eMMC 5.1 | 256 | -- | FBGA-153 | Verified
+EMMC256-TY29-5B111 | Kingston | eMMC 5.1 | 256 | -- | FBGA-153 | Verified
+EMMC256-IY29-5B101 | Kingston | eMMC 5.1 | 256 | -- | FBGA-153 | Verified
+EMMC256-IY29-5B102 | Kingston | eMMC 5.1 | 256 | -- | FBGA-153 | Verified
+EMMC256-IY29-5B111 | Kingston | eMMC 5.1 | 256 | -- | FBGA-153 | Verified
+EMMC64G-IY29-5B101 | Kingston | eMMC 5.1 | 64 | -- | FBGA-153 | Verified
+EMMC64G-TY29-5B111 | Kingston | eMMC 5.1 | 64 | -- | FBGA-153 | Verified
+EMMC08G-ML36-01B00 | Kingston | eMMC 5.1 | 8 | -- | BGA-153 | Verified
+EMMC04G-MK27-A01C | Kingston | eMMC | 4 | -- | FBGA-153 | Verified
+EMMC04G-MK27-C01C | Kingston | eMMC | 4 | -- | FBGA-153 | Verified
+EMMC08G-AR0A-01000 | Kingston | eMMC 5.1 | 8 | -- | -- | Verified
+EMMC08G-MV28-01J10 | Kingston | eMMC | 8 | -- | FBGA-153 | Verified
+EMMC16G-MW28-01E10 | Kingston | eMMC | 16 | -- | FBGA-153 | Verified
+08EP08-N3GTC32-GA67 | Kingston | ePoP (eMMC + LPDDR3) | 8 | 1 | -- | ANDAZA
+08EPOP08-NL3DT227 | Kingston | ePoP | 8 | 1 | -- | ANDAZA
+FEUDNN064G-C2G07 | FORESEE | UFS 2.2 | 64 | -- | FBGA-153 | Verified
+FEUDNN128G-C2G07 | FORESEE | UFS | 128 | -- | FBGA-153 | ANDAZA
+FEUDNN256G-C2G07 | FORESEE | UFS | 256 | -- | FBGA-153 | ANDAZA
+FEUDNN512G-C2G07 | FORESEE | UFS 3.1 | 512 | -- | FBGA-153 | Verified
+FEMDNN256G-C9C76 | FORESEE | eMMC 5.1 | 256 | -- | FBGA-153 | ANDAZA
+FEMDNN008G-C9A39 | FORESEE | eMMC 5.1 | 8 | -- | FBGA-153 | ANDAZA
+YMUS8B2TE2A2C1 | YMTC | UFS | 128 | -- | FBGA-153 | ANDAZA
+YMUS8B4TF1D1C1 | YMTC | UFS 3.1 | 128 | -- | BGA-153 | ANDAZA
+YMUSAB4TF3D1C1 | YMTC | UFS 3.1 | 512 | -- | BGA-153 | ANDAZA
+SDINBDC4-64G-B | SanDisk | eMMC 5.1 | 64 | -- | FBGA-153 | Verified
+SDINBDC4-128G-B | SanDisk | eMMC 5.1 | 128 | -- | FBGA-153 | Verified
+SDINBDC4-256G-B | SanDisk | eMMC 5.1 | 256 | -- | FBGA-153 | Verified
+SDINDDH6-16G-XA2 | SanDisk | UFS 2.1 | 16 | -- | BGA-153 | Verified
+SDINDDH6-32G-XA2 | SanDisk | UFS 2.1 | 32 | -- | BGA-153 | Verified
+SDINDDH6-64G-XA2 | SanDisk | UFS 2.1 | 64 | -- | BGA-153 | Verified
+SDINDDH6-128G-XA2 | SanDisk | UFS 2.1 | 128 | -- | BGA-153 | Verified
+SDINDDH6-256G-XA2 | SanDisk | UFS 2.1 | 256 | -- | BGA-153 | Verified
+SDINDDH6-16G-ZA2 | SanDisk | UFS 2.1 | 16 | -- | BGA-153 | Verified
+SDINDDH6-32G-ZA2 | SanDisk | UFS 2.1 | 32 | -- | BGA-153 | Verified
+SDINDDH6-64G-ZA2 | SanDisk | UFS 2.1 | 64 | -- | BGA-153 | Verified
+SDINDDH6-128G-ZA2 | SanDisk | UFS 2.1 | 128 | -- | BGA-153 | Verified
+SDINDDH6-256G-ZA2 | SanDisk | UFS 2.1 | 256 | -- | BGA-153 | Verified
+SDINDDH6-16G-I | SanDisk | UFS 2.1 | 16 | -- | BGA-153 | Verified
+SDINDDH6-32G-I | SanDisk | UFS 2.1 | 32 | -- | BGA-153 | Verified
+SDINDDH6-64G-I | SanDisk | UFS 2.1 | 64 | -- | BGA-153 | Verified
+SDINDDH6-128G-I | SanDisk | UFS 2.1 | 128 | -- | BGA-153 | Verified
+SDINDDH6-256G-I | SanDisk | UFS 2.1 | 256 | -- | BGA-153 | Verified
+SDINDDH6-16G-XI | SanDisk | UFS 2.1 | 16 | -- | BGA-153 | Verified
+SDINDDH6-32G-XI | SanDisk | UFS 2.1 | 32 | -- | BGA-153 | Verified
+SDINDDH6-64G-XI | SanDisk | UFS 2.1 | 64 | -- | BGA-153 | Verified
+SDINDDH6-128G-XI | SanDisk | UFS 2.1 | 128 | -- | BGA-153 | Verified
+SDINDDH6-256G-XI | SanDisk | UFS 2.1 | 256 | -- | BGA-153 | Verified
+SDINFDQ6-64G-XA | SanDisk | UFS 3.1 | 64 | -- | FBGA-153 | Verified
+SDINFDQ6-128G-XA | SanDisk | UFS 3.1 | 128 | -- | FBGA-153 | Verified
+SDINFDQ6-256G-XA | SanDisk | UFS 3.1 | 256 | -- | FBGA-153 | Verified
+SDINFDQ6-512G-XA | SanDisk | UFS 3.1 | 512 | -- | FBGA-153 | Verified
+SDINFDQ6-64G-ZA | SanDisk | UFS 3.1 | 64 | -- | FBGA-153 | Verified
+SDINFDQ6-512G-ZA | SanDisk | UFS 3.1 | 512 | -- | FBGA-153 | Verified
+THGLF0G9B8JBAIE | Toshiba | UFS | 64 | -- | 169FBGA | Verified
+THGAF4T0N8LBAIR | Toshiba | UFS 2.1 | 128 | -- | FBGA-153 | ANDAZA
+THGAF9G8L2LBAB7 | Kioxia | UFS | 32 | -- | -- | ANDAZA
+THGAF9T0L8LBAB8 | Kioxia | UFS | 128 | -- | -- | ANDAZA
+THGLF2G8J4LBATR | Kioxia | UFS | 32 | -- | -- | ANDAZA
