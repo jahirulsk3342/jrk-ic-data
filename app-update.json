@@ -1,7 +1,1 @@
-{
-  "versionCode": 100,
-  "versionName": "2.7.72",
-  "apkUrl": "https://github.com/jahirulsk3342/jrk-ic-data/releases/download/v2.7.72/Mobile-IC-Checker-UPDATE-2.7.72.apk",
-  "md5": "177a0ca07441088d23957279aefce9d1",
-  "notes": "Top bar scrolls with the page, a fully new Guide, cleaner inner pages."
-}
+{"versionCode":101,"versionName":"2.7.73","apkUrl":"https://github.com/jahirulsk3342/jrk-ic-data/releases/download/v2.7.73/Mobile-IC-Checker-UPDATE-2.7.73.apk","md5":"31cc86a85acaec57a05d523170705f7d","notes":"Profile fix: your account profile now loads properly and completes automatically if it was missing."}
