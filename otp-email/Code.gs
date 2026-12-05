@@ -10,7 +10,7 @@ function doPost(e) {
     var action = body.action;
     var email = (body.email || '').toString().trim().toLowerCase();
     if (!email || email.indexOf('@') < 1) return out({ ok: false, error: 'bad_email' });
-    if (action === 'send') return sendOtp(email);
+    if (action === 'send') return sendOtp(email, cleanName(body.name));
     if (action === 'verify') return verifyOtp(email, (body.code || '').toString().trim());
     return out({ ok: false, error: 'bad_action' });
   } catch (err) {
@@ -29,14 +29,26 @@ function key(email) {
 function hashCode(code) {
   return hex(Utilities.computeDigest(Utilities.DigestAlgorithm.SHA_256, 'jrk-otp:' + code));
 }
+function cleanName(v) {
+  var s = (v === null || v === undefined) ? '' : v.toString();
+  s = s.trim().replace(/\s+/g, ' ');
+  if (s.length > 60) s = s.slice(0, 60).trim();
+  return s;
+}
 
-function sendOtp(email) {
+function escHtml(s) {
+  return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+}
+
+function sendOtp(email, name) {
   var props = PropertiesService.getScriptProperties();
   var code = ('000000' + Math.floor(Math.random() * 1000000)).slice(-6);
   var rec = { h: hashCode(code), exp: Date.now() + EXPIRY_MS, att: 0 };
   props.setProperty(key(email), JSON.stringify(rec));
   var subject = 'JRK Mobile iC Checker - Your OTP Code';
-  var msg = 'Welcome to Mobile iC Checker - identify any mobile IC in seconds by code or photo scan, with RAM, storage and package details, bills and history in one app.' +
+  var msg = (name ? 'Hello ' + name + ',\n\n' : '') +
+    'Welcome to Mobile iC Checker - identify any mobile IC in seconds by code or photo scan, with RAM, storage and package details, bills and history in one app.' +
     '\n\nYour verification code is: ' + code +
     '\n\nThis code is valid for 10 minutes. Do not share it with anyone - our team will never ask for it.' +
     '\nDidn\'t request this code? Ignore this email.' +
@@ -48,6 +60,10 @@ function sendOtp(email) {
     '\nInstagram: https://www.instagram.com/mobile.ic.checker' +
     '\n\nNeed help? Write to us at jrkmobileservice@gmail.com' +
     '\n\n- JRK Mobile iC Checker';
+  var greet = name
+    ? '    <div style="font-size:21px;font-weight:800;color:#4A2C14;letter-spacing:.2px;">Hello ' + escHtml(name) + ',</div>\n' +
+      '    <div style="width:42px;height:4px;border-radius:2px;background:linear-gradient(90deg,#E8C766,#C99612);margin-top:7px;line-height:4px;font-size:1px;">&nbsp;</div>\n'
+    : '    <div style="width:42px;height:4px;border-radius:2px;background:linear-gradient(90deg,#E8C766,#C99612);line-height:4px;font-size:1px;">&nbsp;</div>\n';
   var html = '<div style="display:none;max-height:0;overflow:hidden;">Your Mobile iC Checker verification code — valid for 10 minutes.</div>\n' +
     '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background-color:#F6EEDA;font-family:\'Segoe UI\',\'Helvetica Neue\',Arial,sans-serif;">\n' +
     '<tr><td align="center" style="padding:14px 12px 18px 12px;">\n' +
@@ -61,7 +77,7 @@ function sendOtp(email) {
     '\n' +
     '  <!-- Welcome opener (service gets no name, so no personalised greeting) + feature row -->\n' +
     '  <tr><td style="padding:18px 34px 0 34px;">\n' +
-    '    <div style="width:42px;height:4px;border-radius:2px;background:linear-gradient(90deg,#E8C766,#C99612);line-height:4px;font-size:1px;">&nbsp;</div>\n' +
+    greet +
     '    <p style="margin:10px 0 0 0;font-size:16px;line-height:1.55;color:#5C4630;">\n' +
     '      Welcome to <b>Mobile iC Checker</b> — identify any mobile IC in seconds by code or\n' +
     '      photo scan, with RAM, storage and package details, bills and history in one app.\n' +
