@@ -1,1 +1,7 @@
-{"versionCode":105,"versionName":"2.7.77","apkUrl":"https://github.com/jahirulsk3342/jrk-ic-data/releases/download/v2.7.77/Mobile-IC-Checker-UPDATE-2.7.77.apk","md5":"c52a9942359115cbc8b97eb1db33c8a2","notes":"Follow Us social links, new About, Terms and Contact pages, and a footer on the Home page and drawer."}
+{
+  "versionCode": 106,
+  "versionName": "2.7.78",
+  "apkUrl": "https://github.com/jahirulsk3342/jrk-ic-data/releases/download/v2.7.78/Mobile-IC-Checker-UPDATE-2.7.78.apk",
+  "md5": "ed9401a2b2bea67174d30563bf712b26",
+  "notes": "Name in OTP email + Gmail change timer fix"
+}
