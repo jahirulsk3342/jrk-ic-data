@@ -2633,7 +2633,7 @@ FEMDMW032G-88A19 | FORESEE | eMMC 5.1 | 32 | -- | FBGA-153 | Verified
 FEMDMW064G-88A19 | FORESEE | eMMC 5.1 | 64 | -- | FBGA-153 | Verified
 FEMDRW008G-88A39 | FORESEE | eMMC 5.1 | 8 | -- | FBGA-153 | Verified
 FEMDRW016G-88A43 | FORESEE | eMMC 5.1 | 16 | -- | FBGA-153 | Verified
-KLUEG8U1EA-B0C1 | Samsung | UFS 2.1 | 256 | -- | -- | ANDAZA
+KLUEG8U1EA-B0C1 | Samsung | UFS 2.1 | 256 | -- | -- | Verified
 MT29VZZZCD9GQKPR-046 W.12L | Micron | eMCP | -- | -- | -- | ANDAZA
 SDINADB4-64G | SanDisk | eMMC 5.1 | 64 | -- | -- | ANDAZA
 SDIN8CE4-64G | SanDisk | eMMC | 64 | -- | -- | ANDAZA
@@ -2741,8 +2741,8 @@ H9TQ32A6BTMCUR-KUM | SK hynix | eMCP (eMMC + LPDDR3) | 4 | 0.75 | BGA-221 | ANDA
 H9TP17ABLDMCNR-KGM | SK hynix | eMCP (eMMC + LPDDR2) | 16 | 2 | -- | ANDAZA
 H9HP26ACPMMDAR-KMM | SK hynix | eMCP (eMMC + LPDDR4X) | 32 | 4 | BGA-254 | ANDAZA
 H9HP53AECMMDAR | SK hynix | eMCP (eMMC + LPDDR4X) | 64 | 6 | BGA-254 | Verified
-H9HQ21AECMADAR-KEM | SK hynix | uMCP (UFS 2.1 + LPDDR4X) | 256 | 6 | BGA-254 | ANDAZA
-H9HQ21AECMZDAR | SK hynix | uMCP (UFS 2.1 + LPDDR4X) | 256 | 6 | BGA-254 | ANDAZA
+H9HQ21AECMADAR-KEM | SK hynix | uMCP (UFS 2.1 + LPDDR4X) | 256 | 6 | BGA-254 | Verified
+H9HQ21AECMZDAR | SK hynix | uMCP (UFS 2.1 + LPDDR4X) | 256 | 6 | BGA-254 | Verified
 H9HQ21AHDMMDAR-KEM | SK hynix | uMCP (UFS 2.1 + LPDDR4X) | 256 | 12 | BGA-254 | ANDAZA
 H9QG9G5AN6X154 | SK hynix | uMCP (UFS + LPDDR4X) | 64 | 4 | BGA-254 | ANDAZA
 H9QT0G5CN6X156 | SK hynix | uMCP (UFS + LPDDR4X) | 128 | 4 | BGA-254 | ANDAZA
@@ -2829,7 +2829,7 @@ EMMC64G-TB9F-06011 | Kingston | eMMC 5.1 | 64 | -- | FBGA-153 | Verified
 EMMC128-TX29-8AC02 | Kingston | eMMC 5.1 | 128 | -- | FBGA-153 | Verified
 EMMC128-TA29-PZ90 | Kingston | eMMC | 128 | -- | FBGA-153 | Verified
 EMMC128G-M522-B34U | Kingston | eMMC | 128 | -- | FBGA-153 | Verified
-E32GS22AXC-01011 | Kingston | eMMC | 32 | -- | -- | ANDAZA
+E32GS22AXC-01011 | Kingston | eMMC | 32 | -- | -- | Verified
 08EM08-N3GMV36-02D10 | Kingston | eMCP (eMMC 5.1 + LPDDR3) | 8 | 1 | 221FBGA | Verified
 32EP16-M4FTC32-GA68 | Kingston | eMCP (eMMC + LPDDR4X) | 32 | 2 | -- | Verified
 04EMCP04-NL2DM627-B01 | Kingston | eMCP | 4 | 0.5 | -- | Verified
@@ -3165,8 +3165,8 @@ FEUDNN064G-C2G07 | FORESEE | UFS 2.2 | 64 | -- | FBGA-153 | Verified
 FEUDNN128G-C2G07 | FORESEE | UFS | 128 | -- | FBGA-153 | Verified
 FEUDNN256G-C2G07 | FORESEE | UFS | 256 | -- | FBGA-153 | Verified
 FEUDNN512G-C2G07 | FORESEE | UFS 3.1 | 512 | -- | FBGA-153 | Verified
-FEMDNN256G-C9C76 | FORESEE | eMMC 5.1 | 256 | -- | FBGA-153 | ANDAZA
-FEMDNN008G-C9A39 | FORESEE | eMMC 5.1 | 8 | -- | FBGA-153 | ANDAZA
+FEMDNN256G-C9C76 | FORESEE | eMMC 5.1 | 256 | -- | FBGA-153 | Verified
+FEMDNN008G-C9A39 | FORESEE | eMMC 5.1 | 8 | -- | FBGA-153 | Verified
 YMUS8B2TE2A2C1 | YMTC | UFS | 128 | -- | FBGA-153 | ANDAZA
 YMUS8B4TF1D1C1 | YMTC | UFS 3.1 | 128 | -- | BGA-153 | ANDAZA
 YMUSAB4TF3D1C1 | YMTC | UFS 3.1 | 512 | -- | BGA-153 | ANDAZA
@@ -3266,7 +3266,7 @@ AF032GEC5X-2001A3 | ATP | eMMC 5.1 | 32 | -- | FBGA-153 | Verified
 AF032GEC5X-2001EX | ATP | eMMC 5.1 | 32 | -- | FBGA-153 | Verified
 AF032GEC5X-2001IX | ATP | eMMC 5.1 | 32 | -- | FBGA-153 | Verified
 AF032GEC5X-2004IX | ATP | eMMC 5.1 | 32 | -- | FBGA-153 | Verified
-AF010GEC5A-2004CX | ATP | eMMC 5.1 | 10 | -- | FBGA-153 | ANDAZA
+AF010GEC5A-2004CX | ATP | eMMC 5.1 | 10 | -- | FBGA-153 | Verified
 KTMEGP3CTW01 | SMART Modular | eMMC 5.1 | 256 | -- | FBGA-153 | Verified
 KTMDGP4ATE01 | SMART Modular | eMMC 5.1 | 128 | -- | FBGA-153 | Verified
 KTMDGP3CTW01 | SMART Modular | eMMC 5.1 | 128 | -- | FBGA-153 | Verified
@@ -3467,7 +3467,7 @@ SDINBDV4-64G | SanDisk | eMMC 5.1 | 64 | -- | FBGA-153 | Verified
 SDINBDV4-128G | SanDisk | eMMC 5.1 | 128 | -- | FBGA-153 | Verified
 SDINBDV4-256G | SanDisk | eMMC 5.1 | 256 | -- | FBGA-153 | Verified
 SDINBDV4-32G-B | SanDisk | eMMC 5.1 | 32 | -- | FBGA-153 | ANDAZA
-SDINBDV4-32G-V | SanDisk | eMMC 5.1 | 32 | -- | FBGA-153 | ANDAZA
+SDINBDV4-32G-V | SanDisk | eMMC 5.1 | 32 | -- | FBGA-153 | Verified
 SDINBDV4-32GT | SanDisk | eMMC 5.1 | 32 | -- | FBGA-153 | ANDAZA
 SDINFDK4-64G | SanDisk | UFS 3.1 | 64 | -- | -- | ANDAZA
 SDIN7DP2-4G-T | SanDisk | eMMC | 4 | -- | 153FBGA | ANDAZA
@@ -3694,7 +3694,7 @@ SDINBDG4-16G-I | SanDisk | eMMC 5.1 | 16 | -- | 153FBGA | Verified
 SDIN8DE2-16G-XA | SanDisk | eMMC | 16 | -- | 153FBGA | ANDAZA
 SDINFDQ6-256-90ZA | SanDisk | UFS 3.1 | 256 | -- | -- | ANDAZA
 H9HP16AECMMD-ARKMM | SK hynix | eMCP (eMMC 5.1 + LPDDR4x) | 128 | 6 | BGA-254 | Verified
-MTFC32GJVED-3M WT | Micron | eMMC | 32 | -- | -- | ANDAZA
+MTFC32GJVED-3M WT | Micron | eMMC | 32 | -- | -- | Verified
 MTFC64GJTDN-4M IT | Micron | eMMC | 64 | -- | 169-ball LFBGA | Verified
 MTFC64GJTDN-3F WT | Micron | eMMC | 64 | -- | 169-ball LFBGA | Verified
 MTFC16GAKAEEF-AIT | Micron | eMMC | 16 | -- | -- | Verified
@@ -3730,12 +3730,12 @@ KMNJS000FM-B205003 | Samsung | eMCP (eMMC + LPDDR2) | 4 | 1 | -- | Verified
 KMKZS000VM-BA040Y8 | Samsung | eMCP (eMMC + LPDDR2) | 32 | 1 | 186FBGA | ANDAZA
 KMJJS000WM-B409 | Samsung | eMCP | 4 | -- | -- | ANDAZA
 KMJJS000WA-B409 | Samsung | eMCP | 4 | -- | -- | ANDAZA
-KMN5X000ZM-B209001 | Samsung | eMCP (eMMC + LPDDR2) | 4 | 0.5 | -- | ANDAZA
+KMN5X000ZM-B209001 | Samsung | eMCP (eMMC + LPDDR2) | 4 | 0.5 | -- | Verified
 KMK5X000VM-B314001 | Samsung | eMCP (eMMC + LPDDR2) | 4 | 1 | -- | ANDAZA
 KMQ820013M-B4190 | Samsung | eMCP (eMMC + LPDDR3) | 16 | 2 | -- | ANDAZA
 KMQ4Z0013M-B8090 | Samsung | eMCP (eMMC + LPDDR3) | 32 | 2 | -- | ANDAZA
 KMF720012M-B2140 | Samsung | eMCP (eMMC + LPDDR3) | 8 | 1 | -- | Verified
-KMNJS000ZM-B2057 | Samsung | eMCP (eMMC + LPDDR2) | 4 | 1 | -- | ANDAZA
+KMNJS000ZM-B2057 | Samsung | eMCP (eMMC + LPDDR2) | 4 | 0.5 | -- | Verified
 KMVIS000LM-B503 | Samsung | eMCP | 16 | -- | -- | ANDAZA
 KMCMG0000M-B998003 | Samsung | eMMC | 8 | -- | -- | ANDAZA
 KLM4G1YE4C | Samsung | eMMC 4.41 | 4 | -- | BGA-153 | Verified
@@ -4146,15 +4146,15 @@ H54G46BYYVX085 | SK Hynix | LPDDR4X RAM | -- | 2 | BGA-200 | Verified
 H54G46BYYPX085 | SK Hynix | LPDDR4X RAM | -- | 2 | BGA-200 | Verified
 H9HCNNNBKMMLHR-NMO | SK Hynix | LPDDR4X RAM | -- | 2 | BGA-200 | Verified
 H9HCNNNBKMMLHR-NMN | SK Hynix | LPDDR4X RAM | -- | 2 | BGA-200 | Verified
-H54G38AYRPX264 | SK Hynix | LPDDR4X RAM | -- | 1 | BGA-200 | ANDAZA
-H54G36AYRPX246 | SK Hynix | LPDDR4X RAM | -- | 1 | BGA-200 | ANDAZA
-H54G36AYRQX246 | SK Hynix | LPDDR4X RAM | -- | 1 | BGA-200 | ANDAZA
-H54G38AYRVX264 | SK Hynix | LPDDR4X RAM | -- | 1 | BGA-200 | ANDAZA
-H54G36AYRVX246 | SK Hynix | LPDDR4X RAM | -- | 1 | BGA-200 | ANDAZA
-H54G38AYRQX264 | SK Hynix | LPDDR4X RAM | -- | 1 | BGA-200 | ANDAZA
-H54G26AYRPX066 | SK Hynix | LPDDR4X RAM | -- | 0.5 | BGA-200 | ANDAZA
-H54G26AYRVX066 | SK Hynix | LPDDR4X RAM | -- | 0.5 | BGA-200 | ANDAZA
-H54G26AYRQX066 | SK Hynix | LPDDR4X RAM | -- | 0.5 | BGA-200 | ANDAZA
+H54G38AYRPX264 | SK Hynix | LPDDR4X RAM | -- | 1 | BGA-200 | Verified
+H54G36AYRPX246 | SK Hynix | LPDDR4X RAM | -- | 1 | BGA-200 | Verified
+H54G36AYRQX246 | SK Hynix | LPDDR4X RAM | -- | 1 | BGA-200 | Verified
+H54G38AYRVX264 | SK Hynix | LPDDR4X RAM | -- | 1 | BGA-200 | Verified
+H54G36AYRVX246 | SK Hynix | LPDDR4X RAM | -- | 1 | BGA-200 | Verified
+H54G38AYRQX264 | SK Hynix | LPDDR4X RAM | -- | 1 | BGA-200 | Verified
+H54G26AYRPX066 | SK Hynix | LPDDR4X RAM | -- | 0.5 | BGA-200 | Verified
+H54G26AYRVX066 | SK Hynix | LPDDR4X RAM | -- | 0.5 | BGA-200 | Verified
+H54G26AYRQX066 | SK Hynix | LPDDR4X RAM | -- | 0.5 | BGA-200 | Verified
 H9HCNNN4KMMLHR-NMP | SK Hynix | LPDDR4X RAM | -- | 0.5 | BGA-200 | Verified
 H9HCNNN4KMMLHR-NMO | SK Hynix | LPDDR4X RAM | -- | 0.5 | BGA-200 | Verified
 H9HCNNN4KMMLHR-NMN | SK Hynix | LPDDR4X RAM | -- | 0.5 | BGA-200 | Verified
@@ -4179,7 +4179,7 @@ H54G68CYRBX248 | SK Hynix | LPDDR4X RAM | -- | 8 | BGA-200 | Verified
 H54G46CYRBX267 | SK Hynix | LPDDR4X RAM | -- | 2 | BGA-200 | Verified
 H58G56CK8BX146N | SK Hynix | LPDDR5X RAM | -- | 4 | BGA-315 | Verified
 H58G56DK9BX068 | SK Hynix | LPDDR5X RAM | -- | 4 | BGA-315 | ANDAZA
-H58G66CK8BX147 | SK Hynix | LPDDR5X RAM | -- | 8 | BGA-315 | ANDAZA
+H58G66CK8BX147 | SK Hynix | LPDDR5X RAM | -- | 8 | BGA-315 | Verified
 H58G66DK9BX067 | SK Hynix | LPDDR5X RAM | -- | 8 | BGA-315 | ANDAZA
 H58G66BK8BX105 | SK Hynix | LPDDR5X RAM | -- | 8 | BGA-441 | ANDAZA
 H58G78CK8BX185N | SK Hynix | LPDDR5X RAM | -- | 16 | BGA-315 | Verified
@@ -4217,7 +4217,7 @@ HN8T171EJKX151 | SK Hynix | UFS 4.0 | 256 | -- | -- | ANDAZA
 H9CCNNN8GTMLAR-NTD | SK Hynix | LPDDR3 RAM | -- | 1 | BGA-178 | Verified
 H9CCNNN8GTMLAR-NUD | SK Hynix | LPDDR3 RAM | -- | 1 | BGA-178 | Verified
 H9CCNNN8JTALAR-NTM | SK Hynix | LPDDR3 RAM | -- | 1 | BGA-178 | Verified
-H9CCNNNBKTMLBR-NTD | SK Hynix | LPDDR3 RAM | -- | 2 | -- | ANDAZA
+H9CCNNNBKTMLBR-NTD | SK Hynix | LPDDR3 RAM | -- | 2 | -- | Verified
 H9TKNNN4KDMPRR-NCM | SK Hynix | LPDDR2 RAM | -- | 0.5 | BGA-240 | Verified
 H9TKNNN4KDMPRR-NYM | SK Hynix | LPDDR2 RAM | -- | 0.5 | BGA-240 | Verified
 H9HCNNN8KUMLHR-NLE | SK Hynix | LPDDR4 RAM | -- | 1 | BGA-200 | Verified
@@ -4369,9 +4369,9 @@ GLS85VM1032C-M-I-BZYE-ND216 | Greenliant | eMMC 5.1 | 32 | -- | -- | Verified
 GLS85VM1064C-M-I-BZYE-ND216 | Greenliant | eMMC 5.1 | 64 | -- | -- | Verified
 MX52LM04A11XVR | Macronix | eMMC 5.1 | 4 | -- | 153-BGA | Verified
 MX52LM08A11XVW | Macronix | eMMC 5.1 | 8 | -- | 153-BGA | Verified
-MX52LM08C31XVI | Macronix | eMMC 5.1 | 8 | -- | 153-BGA | ANDAZA
-MX52LT08D31XVW | Macronix | eMMC 5.1 | 8 | -- | 153-BGA | ANDAZA
-MX52LT16B31XVW | Macronix | eMMC 5.1 | 16 | -- | 153-BGA | ANDAZA
+MX52LM08C31XVI | Macronix | eMMC 5.1 | 8 | -- | 153-BGA | Verified
+MX52LT08D31XVW | Macronix | eMMC 5.1 | 8 | -- | 153-BGA | Verified
+MX52LT16B31XVW | Macronix | eMMC 5.1 | 16 | -- | 153-BGA | Verified
 SFEM005GB1ED1TO-I-5E-11P-STD | Swissbit | eMMC 5.1 | 5 | -- | BGA-153 | Verified
 SFEM010GB1ED1TO-I-5E-11P-STD | Swissbit | eMMC 5.1 | 10 | -- | BGA-153 | Verified
 SFEM010GB2ED1TO-I-5E-11P-STD | Swissbit | eMMC 5.1 | 10 | -- | BGA-153 | Verified
@@ -4842,7 +4842,7 @@ K4EBE304ED-EGCG | Samsung | LPDDR3 RAM | -- | 4 | 178FBGA | Verified
 K4EHE304EA-AGCF | Samsung | LPDDR3 RAM | -- | 3 | -- | ANDAZA
 K4EHE304EC-AGCF | Samsung | LPDDR3 RAM | -- | 3 | -- | Verified
 K4E2E304ED-AGCC | Samsung | LPDDR3 RAM | -- | 1.5 | -- | ANDAZA
-K4E2E304EE-AGCE | Samsung | LPDDR3 RAM | -- | 1.5 | -- | ANDAZA
+K4E2E304EE-AGCE | Samsung | LPDDR3 RAM | -- | 1.5 | -- | Verified
 K4E4E164EB-EGCE | Samsung | LPDDR3 RAM | -- | 0.5 | 178FBGA | Verified
 K4E4E164ED-EGCE | Samsung | LPDDR3 RAM | -- | 0.5 | 178FBGA | Verified
 K4E4E164EE-SGCE | Samsung | LPDDR3 RAM | -- | 0.5 | -- | Verified
