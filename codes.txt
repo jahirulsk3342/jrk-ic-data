@@ -4869,3 +4869,608 @@ K4FCE3Q4HB-KFCL | Samsung | LPDDR4 RAM | -- | 8 | -- | Verified
 K4UCE3Q4AB-KUCL | Samsung | LPDDR4X RAM | -- | 8 | -- | Verified
 K4UCE3Q4AB-KFCL | Samsung | LPDDR4X RAM | -- | 8 | -- | Verified
 K4U8E3S4AD-GHCL | Samsung | LPDDR4X RAM | -- | 1 | -- | Verified
+K3LKJKJ0CM-MFCP | Samsung | LPDDR5 | -- | 3GB | -- | Verified
+K3LKJKJ0CM-MUCP | Samsung | LPDDR5 | -- | 3GB | -- | Verified
+K3LK4K40CM-JHCP | Samsung | LPDDR5 | -- | 12GB | -- | Verified
+K3LK4K40CM-JUCP | Samsung | LPDDR5 | -- | 12GB | -- | Verified
+K3LK4K40CM-JFCP | Samsung | LPDDR5 | -- | -- | -- | Verified
+K3LKCKC0BM-MUCP | Samsung | LPDDR5 | -- | -- | -- | Verified
+K3LK8K80CM-MHCP | Samsung | LPDDR5 | -- | -- | -- | Verified
+K3LK2K20CM-JUCP | Samsung | LPDDR5 | -- | -- | -- | Verified
+K3KL4L40FM-JFCV | Samsung | LPDDR5X | -- | 12GB | -- | Verified
+K3KL4L40FM-EUCV | Samsung | LPDDR5X | -- | 12GB | -- | Verified
+K3KL3L30DM-JUCU | Samsung | LPDDR5X | -- | 8GB | -- | Verified
+K3KL5L50CM-BGCU | Samsung | LPDDR5X | -- | 16GB | -- | Verified
+K3KLALA0DM-MUCU | Samsung | LPDDR5X | -- | 16GB | -- | Verified
+K3KLALA0DM-MFCU | Samsung | LPDDR5X | -- | 16GB | -- | Verified
+K3KL5L50DM-JHCU | Samsung | LPDDR5X | -- | 16GB | -- | Verified
+K3KLALA0DM-MGCU | Samsung | LPDDR5X | -- | -- | -- | Verified
+K3KL6L60GM-MFCT | Samsung | LPDDR5X | -- | -- | -- | Verified
+K4U6E3S4AB-KUCL | Samsung | LPDDR4X | -- | 2GB | -- | Verified
+K4UCE3Q4AB-KHCL | Samsung | LPDDR4X | -- | 8GB | -- | Verified
+K4UCE3Q4AA-MGCR | Samsung | LPDDR4X | -- | 8GB | -- | Verified
+K3UHDHD0BM-AFCL | Samsung | LPDDR4X | -- | -- | -- | Verified
+K4U2E3S4AA-THCL | Samsung | LPDDR4X | -- | -- | -- | Verified
+K4UHE3D4AA-GFCL | Samsung | LPDDR4X | -- | 3GB | -- | Verified
+K4UBE3D4AM-GUCL | Samsung | LPDDR4X | -- | 4GB | 200 FBGA | Verified
+K4F6E3S4HB-KUCL | Samsung | LPDDR4 | -- | 2GB | -- | Verified
+K3RG8G80MM-MGCJ | Samsung | LPDDR4 | -- | 8GB | 366 FBGA | Verified
+K3RG3G30MM-MGCH | Samsung | LPDDR4 | -- | 3GB | 366 FBGA | Verified
+K3RG2G20BM-MGCH | Samsung | LPDDR4 | -- | 4GB | 366 FBGA | Verified
+K3QF1F10EM-AGCE | Samsung | LPDDR3 | -- | 1GB | 253 FBGA | Verified
+K3QF1F10EM-BGCE | Samsung | LPDDR3 | -- | 1GB | 216 FBGA | Verified
+K3QF1F10EM-FGCE | Samsung | LPDDR3 | -- | 1GB | 256 FBGA | Verified
+K3QF2F20EM-AGCE | Samsung | LPDDR3 | -- | 2GB | 253 FBGA | Verified
+K3QF2F20EM-BGCE | Samsung | LPDDR3 | -- | 2GB | 216 FBGA | Verified
+K3QF2F20EM-FGCE | Samsung | LPDDR3 | -- | 2GB | 256 FBGA | Verified
+K3QF2F20EM-QGCE | Samsung | LPDDR3 | -- | 2GB | 216 FBGA | Verified
+K3QF6F60MM-BGCE | Samsung | LPDDR3 | -- | 3GB | 216 FBGA | Verified
+K3QF6F60MM-FGCE | Samsung | LPDDR3 | -- | 3GB | 256 FBGA | Verified
+K3QF6F60MM-QGCE | Samsung | LPDDR3 | -- | 3GB | 216 FBGA | Verified
+K3MF9F90MM-MGCE | Samsung | LPDDR3 | -- | 3GB | 504 FBGA | Verified
+K3QF1F10DM-AGCE | Samsung | LPDDR3 | -- | 1GB | 253 FBGA | Verified
+K3QF1F10DA-QGCE | Samsung | LPDDR3 | -- | 1GB | 216 FBGA | Verified
+K3QF2F20DM-AGCE | Samsung | LPDDR3 | -- | 2GB | 253 FBGA | Verified
+K3QF2F20DM-FGCE | Samsung | LPDDR3 | -- | 2GB | 256 FBGA | Verified
+K3QF2F20DA-QGCE | Samsung | LPDDR3 | -- | 2GB | 216 FBGA | Verified
+K3QF6F60AM-FGCF | Samsung | LPDDR3 | -- | 3GB | 256 FBGA | Verified
+K3MF8F80DM-MGCE | Samsung | LPDDR3 | -- | 2GB | 504 FBGA | Verified
+K4P2G324ED-AGC1 | Samsung | LPDDR2 | -- | 256MB | 168 FBGA | Verified
+K4P4G324EQ-AGC2 | Samsung | LPDDR2 | -- | 512MB | 168 FBGA | Verified
+K4P4G324EQ-FGC2 | Samsung | LPDDR2 | -- | 512MB | 134 FBGA | Verified
+K4P8G304EQ-AGC2 | Samsung | LPDDR2 | -- | 1GB | 168 FBGA | Verified
+K4P8G304EQ-PGC2 | Samsung | LPDDR2 | -- | 1GB | 216 FBGA | Verified
+K3PE7E70QM-BGC2 | Samsung | LPDDR2 | -- | 1GB | 216 FBGA | Verified
+K3PE7E70QM-CGC2 | Samsung | LPDDR2 | -- | 1GB | 220 FBGA | Verified
+K3PE0E00QM-BGC2 | Samsung | LPDDR2 | -- | 2GB | 216 FBGA | Verified
+K3PE0E00QM-CGC2 | Samsung | LPDDR2 | -- | 2GB | 220 FBGA | Verified
+K4P2E304EQ-AGC2 | Samsung | LPDDR2 | -- | 1.5GB | 168 FBGA | Verified
+K4PAG304EQ-AGC2 | Samsung | LPDDR2 | -- | 2GB | 168 FBGA | Verified
+K4X51163PK-FGD8 | Samsung | MDDR | -- | 64MB | 60 FBGA | Verified
+K4X51323PK-8GD8 | Samsung | MDDR | -- | 64MB | 90 FBGA | Verified
+K4X2G323PD-8GD8 | Samsung | MDDR | -- | 256MB | 90 FBGA | Verified
+K4X4G303PD-AGD8 | Samsung | MDDR | -- | 512MB | 168 FBGA | Verified
+K4X1G323PF-8GD8 | Samsung | MDDR | -- | 128MB | 90 FBGA | Verified
+KLUBG1R1VF-B0FQ | Samsung | UFS 2.2 | 32 | -- | 153 FBGA | Verified
+KLUCG1R1VF-B0FQ | Samsung | UFS 2.2 | 64 | -- | 153 FBGA | Verified
+KLUEG4RHVF-B0EP | Samsung | UFS 3.1 | 256 | -- | 153 FBGA | Verified
+KLMBG4WE4A | Samsung | eMMC 4.41 | 32 | -- | 169 FBGA | Verified
+KLM4G1FE3B | Samsung | eMMC 4.41 | 4 | -- | 153 FBGA | Verified
+KLMAG4FE3B | Samsung | eMMC 4.41 | 16 | -- | 169 FBGA | Verified
+KLMBG8FE3B | Samsung | eMMC 4.41 | 32 | -- | 169 FBGA | Verified
+HN8G939JHQX101 | SKHynix | UFS 2.1 | 64 | -- | BGA-153 | Verified
+HN8G939JHVX101 | SKHynix | UFS 2.1 | 64 | -- | BGA-153 | Verified
+HN8T039JHQX099 | SKHynix | UFS 2.1 | 128 | -- | BGA-153 | Verified
+HN8T039JHVX099 | SKHynix | UFS 2.1 | 128 | -- | BGA-153 | Verified
+HN8T139JHQX113 | SKHynix | UFS 2.1 | 256 | -- | BGA-153 | Verified
+HN8T139JHVX113 | SKHynix | UFS 2.1 | 256 | -- | BGA-153 | Verified
+HN8G95DJHQX148 | SKHynix | UFS 3.1 | 64 | -- | BGA-153 | Verified
+HN8G95DJHVX148 | SKHynix | UFS 3.1 | 64 | -- | BGA-153 | Verified
+HN8T05DJHQX105 | SKHynix | UFS 3.1 | 128 | -- | BGA-153 | Verified
+HN8T05DJHVX105 | SKHynix | UFS 3.1 | 128 | -- | BGA-153 | Verified
+HN8T15DJHQX109 | SKHynix | UFS 3.1 | 256 | -- | BGA-153 | Verified
+HN8T15DJHVX109 | SKHynix | UFS 3.1 | 256 | -- | BGA-153 | Verified
+HN8T25DJHQX111 | SKHynix | UFS 3.1 | 512 | -- | BGA-153 | Verified
+HN8T25DJHVX111 | SKHynix | UFS 3.1 | 512 | -- | BGA-153 | Verified
+H9CKNNNBPTMRLR-NTM | SKHynix | LPDDR3 RAM | -- | 2 | BGA-216 | Verified
+H9CKNNNBPTMRLR-NKM | SKHynix | LPDDR3 RAM | -- | 2 | BGA-216 | Verified
+H9CKNNNBPTMRLR-NTH | SKHynix | LPDDR3 RAM | -- | 2 | BGA-216 | Verified
+H9CKNNNBPTMRLR-NKH | SKHynix | LPDDR3 RAM | -- | 2 | BGA-216 | Verified
+H26M11001BAR | SKHynix | eMMC | 1 | -- | BGA-169 | Verified
+H9CKNNNDATMRPR-NUH | SKHynix | LPDDR3 RAM | -- | 3 | BGA-256 | Verified
+H58GG6MK6GX037N | SKHynix | LPDDR5 RAM | -- | 12 | BGA-496 | Verified
+H9JKNNNHA3MVJR-N6H | SKHynix | LPDDR5 RAM | -- | 12 | BGA-436 | Verified
+H9JKNNNFB3MVJR-N6H | SKHynix | LPDDR5 RAM | -- | 8 | BGA-436 | Verified
+H9HCNNN4KMMLHR-NMI | SKHynix | LPDDR4X RAM | -- | 0.5 | BGA-200 | Verified
+H9HKNNNHCMMUDR-NEH | SKHynix | LPDDR4X RAM | -- | 12 | BGA-376 | Verified
+H9HKNNNFBMBUDR-NEH | SKHynix | LPDDR4X RAM | -- | 8 | BGA-376 | Verified
+H9HKNNNEBMBUDR-NEH | SKHynix | LPDDR4X RAM | -- | 6 | BGA-376 | Verified
+H9HKNNNCRMAUDR-NEH | SKHynix | LPDDR4X RAM | -- | 4 | BGA-376 | Verified
+H9HCNNNCPUMLHR-NMI | SKHynix | LPDDR4 RAM | -- | 4 | BGA-200 | Verified
+H9HCNNNBPUMLHR-NLI | SKHynix | LPDDR4 RAM | -- | 2 | BGA-200 | Verified
+H9HCNNNBKUBLHR-NEN | SKHynix | LPDDR4 RAM | -- | 2 | BGA-200 | Verified
+H9HCNNNBKUBLHR-NEO | SKHynix | LPDDR4 RAM | -- | 2 | BGA-200 | Verified
+H9HCNNNBKUBLHR-NEP | SKHynix | LPDDR4 RAM | -- | 2 | BGA-200 | Verified
+H58G76BK8HX095N | SKHynix | LPDDR5X RAM | -- | 16 | BGA-496 | Verified
+H9TKNNN8KDMPQR-NDM | SKHynix | LPDDR2 RAM | -- | 1 | BGA-216 | Verified
+H9TKNNN8KDMPQR-NGM | SKHynix | LPDDR2 RAM | -- | 1 | BGA-216 | Verified
+HN8T161ZGKX013 | SKHynix | UFS 2.2 | 256 | -- | BGA-153 | Verified
+HN8T261ZGKX014 | SKHynix | UFS 2.2 | 512 | -- | BGA-153 | Verified
+H58G66BK8VX105 | SKHynix | LPDDR5X RAM | -- | 8 | BGA-441 | Verified
+H58G66BK8QX105 | SKHynix | LPDDR5X RAM | -- | 8 | BGA-441 | Verified
+H58G66BK8PX105 | SKHynix | LPDDR5X RAM | -- | 8 | BGA-441 | Verified
+MTFC256GBAAVHF-WT | Micron | UFS | 256 | -- | -- | Verified
+MTFC32GASAONS-IT | Micron | UFS 2.1 | 32 | -- | 153-ball FBGA | Verified
+MT62F1G64D4K2-018VWT-D | Micron | LPDDR5 RAM | -- | 8 | -- | Verified
+MT62F1G64D4ZV-026-WT-C | Micron | LPDDR5X RAM | -- | 8 | -- | Verified
+MT62F1G64D4CZ-023-WT-F | Micron | LPDDR5X RAM | -- | 8 | -- | Verified
+MT62F1536M64D8GK-018-WT-D | Micron | LPDDR5 RAM | -- | 12 | -- | Verified
+MT62F1536M64D8ZA-020-WT-D | Micron | LPDDR5 RAM | -- | 12 | -- | Verified
+MT62F1G64D4EK-020FAAT-D | Micron | LPDDR5 RAM | -- | 8 | -- | Verified
+MT62F2G64D8K2-018VWT-D | Micron | LPDDR5 RAM | -- | 16 | -- | Verified
+MT62F1G64D4ZV-026-WT-B | Micron | LPDDR5 RAM | -- | 8 | -- | Verified
+MT62F2G64D8ZX-018-WT-F | Micron | LPDDR5 RAM | -- | 16 | -- | Verified
+MT62F1G16D1DS-023-IT-ES-B | Micron | LPDDR5X RAM | -- | 2 | -- | Verified
+MT62F2G64D8ZA-020-WT-C | Micron | LPDDR5 RAM | -- | 16 | -- | Verified
+MT62F2G64D8ZX-020VWT-F | Micron | LPDDR5 RAM | -- | 16 | -- | Verified
+MT62F768M32D2DS-020FAAT-D | Micron | LPDDR5 RAM | -- | 3 | -- | Verified
+MT62F1G64D4DH-020-WT-F | Micron | LPDDR5 RAM | -- | 8 | -- | Verified
+MT62F3G64DBZA-018-WT-F | Micron | LPDDR5 RAM | -- | 24 | -- | Verified
+MT62F8G32DADV-026D-D | Micron | LPDDR5 RAM | -- | 32 | -- | Verified
+MT62F768M64D4AE-036-WT-A | Micron | LPDDR5X RAM | -- | 6 | -- | Verified
+MT62F1G32D2DS-023-DWT-A | Micron | LPDDR5X RAM | -- | 4 | -- | Verified
+MT62F768M64D4EK-023-WT | Micron | LPDDR5 RAM | -- | 6 | -- | Verified
+MT53E1536M32D4DE-046-AAT-B | Micron | LPDDR4 RAM | -- | 6 | -- | Verified
+MT53E1024M32D4BA-046-AAT-D | Micron | LPDDR4 RAM | -- | 4 | -- | Verified
+MT53E2G64D8EG-046-WT-A | Micron | LPDDR4 RAM | -- | 16 | -- | Verified
+MT53E768M16D1ZW-046-IT-C | Micron | LPDDR4 RAM | -- | 1.5 | -- | Verified
+MT53E768M64D4HJ-046-AIT-B | Micron | LPDDR4 RAM | -- | 6 | -- | Verified
+MT53E512M32D1FW-046-AAT-B | Micron | LPDDR4 RAM | -- | 2 | -- | Verified
+MT53E128M32D2DS-046-WT | Micron | LPDDR4 RAM | -- | 0.5 | -- | Verified
+MT53E256M32D1KS-046-IT | Micron | LPDDR4 RAM | -- | 1 | -- | Verified
+MT53E768M32D4DT-046-AIT | Micron | LPDDR4 RAM | -- | 3 | -- | Verified
+MT53E256M32D2DS-046-IT | Micron | LPDDR4 RAM | -- | 1 | -- | Verified
+MT53E512M16D1FW-046-AIT-D | Micron | LPDDR4 RAM | -- | 1 | -- | Verified
+MT53D1G64D8JL-046-WT-F | Micron | LPDDR4X RAM | -- | 8 | -- | Verified
+MT53D4G16D8AL-062-WT-E | Micron | LPDDR4X RAM | -- | 8 | -- | Verified
+MT53D512M16D1DS-046-IT-D | Micron | LPDDR4X RAM | -- | 1 | -- | Verified
+MT53D1024M64D8PM-053-WT | Micron | LPDDR4X RAM | -- | 8 | -- | Verified
+MT53D512M32D2DS-046-IT | Micron | LPDDR4X RAM | -- | 2 | -- | Verified
+MT53B256M32D1DS-062-AAT | Micron | LPDDR4 RAM | -- | 1 | -- | Verified
+MT53E1G32D2CY-046-AUT-A | Micron | LPDDR4 RAM | -- | 4 | -- | Verified
+MT53E1536M32D4DE-046-AIT | Micron | LPDDR4 RAM | -- | 6 | -- | Verified
+MT53E768M32D2FW-046-AIT-B | Micron | LPDDR4 RAM | -- | 3 | -- | Verified
+MT52L256M64D2PP-107-WT | Micron | LPDDR3 RAM | -- | 2 | -- | Verified
+MT52L256M64D2PD-107-WT-B | Micron | LPDDR3 RAM | -- | 2 | -- | Verified
+MT52L512M32D2PU-107-WT-B | Micron | LPDDR3 RAM | -- | 2 | -- | Verified
+MT29C1G12MAACVAMD-5 IT | Micron | MCP (NAND + LPDDR) | 0.125 | -- | -- | Verified
+MT29C1G12MAADVAMD-5-E-IT | Micron | MCP (NAND + LPDDR) | 0.125 | -- | -- | Verified
+MT29C1G12MAACAFAKD-6-IT | Micron | MCP (NAND + LPDDR) | 0.125 | -- | -- | Verified
+MT29C1G12MAACAEAMD-6 IT | Micron | MCP (NAND + LPDDR) | 0.125 | -- | -- | Verified
+MT29RZ4B2DZZHHWD-18I.84F | Micron | MCP | -- | -- | -- | Verified
+MT30AZZZDD9ZTPWL-031-W | Micron | uMCP (UFS 3.1 + LPDDR5) | 128 | 12 | -- | Verified
+MT30AZZZDDA0TPQS-031-WM.19Q | Micron | uMCP (UFS 3.1 + LPDDR5) | 256 | 12 | -- | Verified
+MT29VZZZBD8FQKSM-046-W | Micron | uMCP (UFS + LPDDR4X) | 64 | 6 | -- | Verified
+MT29VZZZBD81SLSL-046-W.22D | Micron | uMCP (UFS 2.2 + LPDDR4X) | 64 | 6 | -- | Verified
+MT62F768M32D2DS-020-AAT-D | Micron | LPDDR5 RAM | -- | 3 | -- | Verified
+MT62F512M32D1DS-026-WT-E | Micron | LPDDR5 RAM | -- | 2 | -- | Verified
+MT62F768M64D4EK-023-WT-C | Micron | LPDDR5X RAM | -- | 6 | -- | Verified
+MT62F512M32D1DS-020AUT-E | Micron | LPDDR5 RAM | -- | 2 | -- | Verified
+MT62F512M64D4EK-031-FAUT-B | Micron | LPDDR5X RAM | -- | 4 | -- | Verified
+MT62F512M32D1DS-023-AAT-E | Micron | LPDDR5X RAM | -- | 2 | -- | Verified
+MT62F512M64D2CZ-023-AAT-E | Micron | LPDDR5X RAM | -- | 4 | -- | Verified
+MT62F512M32D1DS-023-AUT-E | Micron | LPDDR5X RAM | -- | 2 | -- | Verified
+MT62F768M64D4EK-026RFWT-C | Micron | LPDDR5 RAM | -- | 6 | -- | Verified
+MT62F3G64DBFH-018VWT-F | Micron | LPDDR5 RAM | -- | 24 | -- | Verified
+MT62F4G32D8DV-023FAUT-C | Micron | LPDDR5X RAM | -- | 16 | -- | Verified
+MT62F4G32D8DV-020AIT-F | Micron | LPDDR5 RAM | -- | 16 | -- | Verified
+MT62F2G32D4DS-020FAUT-F | Micron | LPDDR5 RAM | -- | 8 | -- | Verified
+MT62F4G32D8DV-023-FAAT-C | Micron | LPDDR5X RAM | -- | 16 | -- | Verified
+MT62F3G32D8DV-020AIT-D | Micron | LPDDR5 RAM | -- | 12 | -- | Verified
+MT62F2G32D8DR-031-WT-B | Micron | LPDDR5 RAM | -- | 8 | -- | Verified
+MT62F2G64D8EK-020FAAT-F | Micron | LPDDR5 RAM | -- | 16 | -- | Verified
+MT62F2G64D8EK-020FAIT-D | Micron | LPDDR5 RAM | -- | 16 | -- | Verified
+MT62F3G32D8DV-023-WT | Micron | LPDDR5 RAM | -- | 12 | -- | Verified
+MT53D2G32D4BF-046-WT-A | Micron | LPDDR4X RAM | -- | 8 | -- | Verified
+MT53E1G64D4HJ-046-WT | Micron | LPDDR4 RAM | -- | 8 | -- | Verified
+MTFC8GLWDQ-3L-AIT-A | Micron | eMMC | 8 | -- | -- | Verified
+MTFC32GAZAQDW-AAT | Micron | eMMC | 32 | -- | -- | Verified
+MTFC32GAZAQHD-AAT | Micron | eMMC | 32 | -- | -- | Verified
+MT29RZ1CVCZZHGTN-25-I | Micron | MCP | -- | -- | -- | Verified
+MT29RZ2B1DZZHGSP-25W | Micron | MCP | -- | -- | -- | Verified
+MT29RZ4B2DZZHHWD-18-I | Micron | MCP | -- | -- | -- | Verified
+MT29GZ5A5BPGGA-53AIT.87J | Micron | MCP | -- | -- | -- | Verified
+MT29GZ6A6BPIET-53IT.112 | Micron | eMCP | -- | -- | -- | Verified
+MT53B768M32D4NQ-062-AIT-B | Micron | LPDDR4 RAM | -- | 3 | -- | Verified
+MT53B512M64D4NH-062-WT | Micron | LPDDR4 RAM | -- | 4 | -- | Verified
+MT53D768M64D4SQ-046-WT | Micron | LPDDR4X RAM | -- | 6 | -- | Verified
+MT62F1G32D2DS-023-FAAT | Micron | LPDDR5 RAM | -- | 4 | -- | Verified
+MT62F1G32D2DS-023-AUT | Micron | LPDDR5 RAM | -- | 4 | -- | Verified
+MT62F1G32D2DS-023-WT-D | Micron | LPDDR5X RAM | -- | 4 | -- | Verified
+MT62F1536M32D4JZ-020-WT-D | Micron | LPDDR5 RAM | -- | 6 | -- | Verified
+MT62F12G32DADV-026D-B | Micron | LPDDR5 RAM | -- | 48 | -- | Verified
+MT62F1G64D4EK-020AAT-D | Micron | LPDDR5 RAM | -- | 8 | -- | Verified
+MT62F1G64D8EJ-031-IT-B | Micron | LPDDR5X RAM | -- | 8 | -- | Verified
+MT62F1G64D4EH-023-AIT | Micron | LPDDR5 RAM | -- | 8 | -- | Verified
+MT62F1G64D4ZX-023-WT-C | Micron | LPDDR5X RAM | -- | 8 | -- | Verified
+MT62F1G64D4ZV-026-WT-A | Micron | LPDDR5X RAM | -- | 8 | -- | Verified
+MT29GZ6A6BPIET-046IT.112 | Micron | eMCP | -- | -- | -- | Verified
+MT29GZ5A5BPGGA-046AAT.87J | Micron | MCP | -- | -- | -- | Verified
+MT29RZ2B1DZZHGWD-18I.83G | Micron | MCP | -- | -- | -- | Verified
+MT29AZ5A3CHHWD-18AAT.84F | Micron | MCP | -- | -- | -- | Verified
+MT53E1G64D4SQ-053-AIT-A | Micron | LPDDR4 RAM | -- | 8 | -- | Verified
+MT53E512M32D1NP-053-RS-WT-B | Micron | LPDDR4 RAM | -- | 2 | -- | Verified
+MT53E1G64D4SP-046-WT | Micron | LPDDR4 RAM | -- | 8 | -- | Verified
+MT53E1G16D1ZW-046-WT | Micron | LPDDR4 RAM | -- | 2 | -- | Verified
+MTFC256GBCAQTC-WT | Micron | eMMC | 256 | -- | -- | Verified
+MTFC128GAZAQJP-AIT | Micron | eMMC | 128 | -- | -- | Verified
+MT52L1G64D8QC-093-WT-B | Micron | LPDDR3 RAM | -- | 8 | -- | Verified
+MT30AZZZDDA0TPQS-026-W.19Q | Micron | uMCP (UFS 3.1 + LPDDR5) | 256 | 12 | -- | Verified
+MT62F2G64D8AJ-023-WT | Micron | LPDDR5 RAM | -- | 16 | -- | Verified
+MT62F2G64D8CL-026-WT | Micron | LPDDR5 RAM | -- | 16 | -- | Verified
+MT62F3G64DBFH-020-WT-F | Micron | LPDDR5 RAM | -- | 24 | -- | Verified
+MT62F2G64D8EK-023-FAAT | Micron | LPDDR5 RAM | -- | 16 | -- | Verified
+MT53E2G32D4DE-046-AIT-A | Micron | LPDDR4 RAM | -- | 8 | -- | Verified
+MT53E2G32D4DE-046-AUT | Micron | LPDDR4 RAM | -- | 8 | -- | Verified
+MT53E1536M64D8HJ-046-AIT-B | Micron | LPDDR4 RAM | -- | 12 | -- | Verified
+MT53E128M32D2FW-046-IT-A | Micron | LPDDR4 RAM | -- | 0.5 | -- | Verified
+MTFC128GAWATEA-WT | Micron | UFS | 128 | -- | -- | Verified
+MT29C4G48MAAGBAAKS-5-WT | Micron | MCP (NAND + LPDDR) | 0.5 | 0.25 | -- | Verified
+MT29C4G48MAZBBAKB-48-IT | Micron | MCP (NAND + LPDDR) | 0.5 | 0.25 | -- | Verified
+MT62F768M64D4EK-020-WT-D | Micron | LPDDR5 RAM | -- | 6 | -- | Verified
+MT62F768M32D2DS-020-AUT-D | Micron | LPDDR5 RAM | -- | 3 | -- | Verified
+MT62F1G64D4ZX-020-WT-F | Micron | LPDDR5 RAM | -- | 8 | -- | Verified
+MT53E768M32D4DE-046-AAT-E | Micron | LPDDR4 RAM | -- | 3 | -- | Verified
+MT53E768M32D4DE-053-AIT-E | Micron | LPDDR4 RAM | -- | 3 | -- | Verified
+MT53B512M32D2NP-062-AUT-C | Micron | LPDDR4 RAM | -- | 2 | -- | Verified
+MT62F4G32D8DV-020AUT-D | Micron | LPDDR5 RAM | -- | 16 | -- | Verified
+MT62F4G32D8DV-023-WT | Micron | LPDDR5 RAM | -- | 16 | -- | Verified
+MT62F3G32D8DV-026-WT | Micron | LPDDR5 RAM | -- | 12 | -- | Verified
+MTFC32GAZAQHD-AIT | Micron | eMMC | 32 | -- | -- | Verified
+MT62F1G64D8EK-031-FAUT-B | Micron | LPDDR5X RAM | -- | 8 | -- | Verified
+MT62F512M64D2CZ-023FAIT-E | Micron | LPDDR5X RAM | -- | 4 | -- | Verified
+MT62F512M64D2CZ-020FAIT-E | Micron | LPDDR5 RAM | -- | 4 | -- | Verified
+MT62F512M64D2CZ-023-AUT-E | Micron | LPDDR5X RAM | -- | 4 | -- | Verified
+THGAF4G8N2LBAIR | Kioxia | UFS 2.1 | 32 | -- | 153FBGA | Verified
+THGAF9G9L4LBAB8 | Kioxia | UFS 2.1 | 64 | -- | 153FBGA | Verified
+THGAF9T1LBLBABY | Kioxia | UFS 2.1 | 256 | -- | 169FBGA | Verified
+THGAM0G3D1DBAI5 | Kioxia | eMMC 4.2 | 1 | -- | 153FBGA | Verified
+THGAM0G4D2DBAI5 | Kioxia | eMMC 4.2 | 2 | -- | 153FBGA | Verified
+THGAM0G5D2DBAI4 | Kioxia | eMMC 4.2 | 4 | -- | 169FBGA | Verified
+THGAM0G6D4DBAI4 | Kioxia | eMMC 4.2 | 8 | -- | 169FBGA | Verified
+THGAM0G7D8DBAI6 | Kioxia | eMMC 4.2 | 16 | -- | 169FBGA | Verified
+THGBM1G3D1EBAI8 | Kioxia | eMMC 4.3 | 1 | -- | 153FBGA | Verified
+THGBM1G7D8EBAI0 | Kioxia | eMMC 4.3 | 16 | -- | 169FBGA | Verified
+THGBM2G4D1FBAI8 | Kioxia | eMMC 4.4 | 2 | -- | 153FBGA | Verified
+THGBM2G8D8FBAI8 | Kioxia | eMMC 4.4 | 32 | -- | 169FBGA | Verified
+THGBM2G9D8FBAIF | Kioxia | eMMC 4.4 | 64 | -- | 237FBGA | Verified
+THGBM2T0DBFBAIF | Kioxia | eMMC 4.4 | 128 | -- | 237FBGA | Verified
+THGBM3G4D1FBAI8 | Kioxia | eMMC 4.41 | 2 | -- | 153FBGA | Verified
+THGBM3G5D2FBAI8 | Kioxia | eMMC 4.41 | 4 | -- | 169FBGA | Verified
+THGBM5G5A1JBAIT | Kioxia | eMMC 4.41 | 4 | -- | 153FBGA | Verified
+THGBM5G8B4JBAIM | Kioxia | eMMC 4.41 | 32 | -- | 169FBGA | Verified
+THGBM5G9A8JBAIG | Kioxia | eMMC 4.41 | 64 | -- | 153FBGA | Verified
+THGBM7G8T4JBAIR | Kioxia | eMMC | 32 | -- | 153FBGA | Verified
+THGBM7G9T8JBAIG | Kioxia | eMMC | 64 | -- | 153FBGA | Verified
+THGBMAG5A1JBAIT | Kioxia | eMMC 4.5 | 4 | -- | 153FBGA | Verified
+THGBMAG7B2JBAIM | Kioxia | eMMC 4.5 | 16 | -- | 169FBGA | Verified
+THGBMAG8B4JBAIM | Kioxia | eMMC 4.5 | 32 | -- | 169FBGA | Verified
+THGBMAG9B8JBAIE | Kioxia | eMMC 4.5 | 64 | -- | 169FBGA | Verified
+THGBMFG9C8LBAIG | Kioxia | eMMC 5.0 | 64 | -- | BGA-153 | Verified
+THGBMFG9C8LBAIX | Kioxia | eMMC 5.0 | 64 | -- | 153FBGA | Verified
+THGBMFT0CBLBAIS | Kioxia | eMMC 5.0 | 128 | -- | BGA-153 | Verified
+THGBMHG7C2LBAB7 | Kioxia | eMMC 5.1 | 16 | -- | BGA-153 | Verified
+THGBMHG7C2LBAW7 | Kioxia | eMMC 5.1 | 16 | -- | 153FBGA | Verified
+THGLF2G8C4KBADR | Kioxia | UFS 2.0 | 32 | -- | 153FBGA | Verified
+THGLF2G9C8KBADG | Kioxia | UFS 2.0 | 64 | -- | 153FBGA | Verified
+SDIN2B2-2G | SanDisk | eMMC | 2 | -- | -- | Verified
+SDIN2C1-512M | SanDisk | eMMC | 0.5 | -- | 169FBGA | Verified
+SDIN5C1-16G-L | SanDisk | eMMC 4.41 | 16 | -- | 169FBGA | Verified
+SDIN5C1-32G-L | SanDisk | eMMC 4.41 | 32 | -- | 169FBGA | Verified
+SDIN5C1-64G-L | SanDisk | eMMC 4.41 | 64 | -- | 169FBGA | Verified
+SDIN5C1-8G-L | SanDisk | eMMC 4.41 | 8 | -- | 169FBGA | Verified
+SDIN5C2-4G | SanDisk | eMMC 4.41 | 4 | -- | 169FBGA | Verified
+SDIN5D1-16G-L | SanDisk | eMMC 4.41 | 16 | -- | BGA-153 | Verified
+SDIN5D2-16G-L | SanDisk | eMMC 4.41 | 16 | -- | BGA-153 | Verified
+SDIN5D2-8G-L | SanDisk | eMMC 4.41 | 8 | -- | BGA-153 | Verified
+SDIN7DU2-8G-I | SanDisk | eMMC 4.51 | 8 | -- | BGA-153 | Verified
+SDIN8CE4-64G-XA | SanDisk | eMMC 4.51 | 64 | -- | 169FBGA | Verified
+SDIN8CE4-64G-XI | SanDisk | eMMC 4.51 | 64 | -- | -- | Verified
+SDIN8DE1-8G-XA | SanDisk | eMMC 4.51 | 8 | -- | BGA-153 | Verified
+SDIN8DE2-16G-I | SanDisk | eMMC 4.51 | 16 | -- | BGA-153 | Verified
+SDIN8DE2-32G-XI | SanDisk | eMMC 4.51 | 32 | -- | BGA-153 | Verified
+SDIN8DE4-32G-XA | SanDisk | eMMC 4.51 | 32 | -- | BGA-153 | Verified
+SDIN8DE4-32G-XI | SanDisk | eMMC 4.51 | 32 | -- | BGA-153 | Verified
+SDIN8DE4-64G-I | SanDisk | eMMC 4.51 | 64 | -- | BGA-153 | Verified
+SDINADB4-8G | SanDisk | eMMC 5.1 | 8 | -- | BGA-153 | Verified
+SDINADF4-16G-L | SanDisk | eMMC 5.1 | 16 | -- | BGA-153 | Verified
+SDINADF4-64G-L | SanDisk | eMMC 5.1 | 64 | -- | BGA-153 | Verified
+SDINBDA4-128-V | SanDisk | eMMC 5.1 | 128 | -- | BGA-153 | Verified
+SDINBDA4-256-V | SanDisk | eMMC 5.1 | 256 | -- | BGA-153 | Verified
+SDINBDA4-32-V | SanDisk | eMMC 5.1 | 32 | -- | BGA-153 | Verified
+SDINBDA4-64-V | SanDisk | eMMC 5.1 | 64 | -- | BGA-153 | Verified
+SDINBDC4-128G | SanDisk | eMMC 5.1 | 128 | -- | BGA-153 | Verified
+SDINBDC4-256G | SanDisk | eMMC 5.1 | 256 | -- | BGA-153 | Verified
+SDINBDC4-64G | SanDisk | eMMC 5.1 | 64 | -- | BGA-153 | Verified
+SDINBDG4-16G-XI | SanDisk | eMMC 5.1 | 16 | -- | BGA-153 | Verified
+SDINBDG4-8G-XI | SanDisk | eMMC 5.1 | 8 | -- | BGA-153 | Verified
+SDINBDV4-128G-B | SanDisk | eMMC 5.1 | 128 | -- | BGA-153 | ANDAZA
+SDINBDV4-128G-V | SanDisk | eMMC 5.1 | 128 | -- | BGA-153 | Verified
+SDINBDV4-256G-B | SanDisk | eMMC 5.1 | 256 | -- | BGA-153 | ANDAZA
+SDINBDV4-256G-V | SanDisk | eMMC 5.1 | 256 | -- | BGA-153 | Verified
+SDINBDV4-64G-B | SanDisk | eMMC 5.1 | 64 | -- | BGA-153 | ANDAZA
+SDINBDV4-64G-V | SanDisk | eMMC 5.1 | 64 | -- | BGA-153 | Verified
+SDINDDH6-256G-XI2 | SanDisk | UFS 2.1 | 256 | -- | BGA-153 | ANDAZA
+SDINDDH6-32G-I2 | SanDisk | UFS 2.1 | 32 | -- | BGA-153 | ANDAZA
+SDINDDH6-32G-XI2 | SanDisk | UFS 2.1 | 32 | -- | BGA-153 | ANDAZA
+SDINDDH6-64G-I2 | SanDisk | UFS 2.1 | 64 | -- | BGA-153 | ANDAZA
+SDINFDO4-128G-B | SanDisk | UFS 3.1 | 128 | -- | BGA-153 | ANDAZA
+SDINFDO4-256G-B | SanDisk | UFS 3.1 | 256 | -- | BGA-153 | ANDAZA
+SDINFDO4-512G-B | SanDisk | UFS 3.1 | 512 | -- | BGA-153 | ANDAZA
+SDINFDQ6-512G-XI | SanDisk | UFS 3.1 | 512 | -- | BGA-153 | ANDAZA
+SDINFEO2-256G | SanDisk | UFS 3.1 | 256 | -- | BGA-153 | Verified
+SDINHDL6-1T00-XI | SanDisk | UFS 4.1 | 1024 | -- | BGA-153 | ANDAZA
+SDINHDL6-256G-XI | SanDisk | UFS 4.1 | 256 | -- | BGA-153 | ANDAZA
+SDINHDL6-512G-XI | SanDisk | UFS 4.1 | 512 | -- | BGA-153 | ANDAZA
+EMMC04G-AR0A | Kingston | eMMC 5.1 | 4 | -- | -- | Verified
+EMMC08G-AR0A | Kingston | eMMC 5.1 | 8 | -- | -- | Verified
+04EP04-N3GM627 | Kingston | ePoP (eMMC + LPDDR3) | 4 | 0.5 | FBGA-136 | Verified
+04EP08-N3GM627 | Kingston | ePoP (eMMC + LPDDR3) | 4 | 1 | FBGA-136 | Verified
+08EP08-N3GTC32 | Kingston | ePoP (eMMC + LPDDR3) | 8 | 1 | FBGA-136 | Verified
+32EP08-N3GTC32 | Kingston | ePoP (eMMC + LPDDR3) | 32 | 1 | FBGA-136 | Verified
+08EP08-M4ETC32 | Kingston | ePoP (eMMC + LPDDR4x) | 8 | 1 | FBGA-144 | Verified
+08CP08-M4ETC32 | Kingston | ePoP (eMMC + LPDDR4x) | 8 | 1 | FBGA-144 | Verified
+16EP08-M4ETC32 | Kingston | ePoP (eMMC + LPDDR4x) | 16 | 1 | FBGA-144 | Verified
+32EP08-M4ETC32 | Kingston | ePoP (eMMC + LPDDR4x) | 32 | 1 | FBGA-144 | Verified
+16EP16-M4FTC32 | Kingston | ePoP (eMMC + LPDDR4x) | 16 | 2 | FBGA-144 | Verified
+32EP16-M4FTC32 | Kingston | ePoP (eMMC + LPDDR4x) | 32 | 2 | FBGA-144 | Verified
+32CP16-M4FTC32 | Kingston | ePoP (eMMC + LPDDR4x) | 32 | 2 | FBGA-144 | Verified
+D0811PM2FDGUK | Kingston | LPDDR4 RAM | -- | 1 | FBGA-200 | Verified
+B1621PM2FDGUK | Kingston | LPDDR4 RAM | -- | 2 | FBGA-200 | Verified
+D0811PM2FDGUKW | Kingston | LPDDR4 RAM | -- | 1 | FBGA-200 | Verified
+B1621PM2FDGUKW | Kingston | LPDDR4 RAM | -- | 2 | FBGA-200 | Verified
+UC341 | YMTC | UFS 3.1 | -- | -- | -- | Verified
+F70ME0101D-RDWA | FORESEE | nMCP (NAND + LPDDR2) | 0.125 | 0.125 | BGA-162 | Verified
+BWU3AKG16D128G | Biwin | UFS 3.1 | 128 | -- | FBGA-153 | Verified
+BWU3AKG26D256G | Biwin | UFS 3.1 | 256 | -- | FBGA-153 | Verified
+BWU3AKG46D512G | Biwin | UFS 3.1 | 512 | -- | FBGA-153 | Verified
+BWU2A0516B064G | Biwin | UFS 2.2 | 64 | -- | FBGA-153 | Verified
+BWU2A0526B128G | Biwin | UFS 2.2 | 128 | -- | FBGA-153 | Verified
+BWU2A0546B256G | Biwin | UFS 2.2 | 256 | -- | FBGA-153 | Verified
+BWU2ANY46B512G | Biwin | UFS 2.2 | 512 | -- | FBGA-153 | Verified
+BWCMAB811G04G | Biwin | eMMC 5.1 | 4 | -- | FBGA-153 | Verified
+BWCMMQ511G08G | Biwin | eMMC 5.1 | 8 | -- | FBGA-153 | Verified
+BWCTAKL11X128G | Biwin | eMMC 5.1 | 128 | -- | FBGA-153 | Verified
+BWCTAKL41X512G | Biwin | eMMC 5.1 | 512 | -- | FBGA-153 | Verified
+BWEFMI008GN929 | Biwin | eMMC 5.1 | 8 | -- | FBGA-153 | Verified
+BWEFMI016GN929 | Biwin | eMMC 5.1 | 16 | -- | FBGA-153 | Verified
+BWEFMI064GN929 | Biwin | eMMC 5.1 | 64 | -- | FBGA-153 | Verified
+BWEFMI128GN929 | Biwin | eMMC 5.1 | 128 | -- | FBGA-153 | Verified
+BWCMAQB11T08GI | Biwin | eMMC 5.1 | 8 | -- | FBGA-153 | Verified
+BWCMAQB11T16GI | Biwin | eMMC 5.1 | 16 | -- | FBGA-153 | Verified
+BWEFMA064GN1KC | Biwin | eMMC 5.1 | 64 | -- | FBGA-153 | Verified
+BWEFMI032GN2RJ | Biwin | eMMC 5.1 | 32 | -- | FBGA-153 | Verified
+BWEFMI064GN223 | Biwin | eMMC 5.1 | 64 | -- | FBGA-153 | Verified
+BWEFMI128GN223 | Biwin | eMMC 5.1 | 128 | -- | FBGA-153 | Verified
+TCUFMA128GNAC8 | Biwin | UFS 3.1 | 128 | -- | BGA-153 | Verified
+TCUFMA256GNAC8 | Biwin | UFS 3.1 | 256 | -- | BGA-153 | Verified
+TCUFMA512GNAC8 | Biwin | UFS 3.1 | 512 | -- | BGA-153 | Verified
+BW2A2KZC02-64G | Biwin | uMCP (UFS 2.2 + LPDDR4X) | 64 | 4 | FBGA-254 | Verified
+BW2A2LEI02-128G | Biwin | uMCP (UFS 2.2 + LPDDR4X) | 128 | 6 | FBGA-254 | Verified
+BW2A2MZC02-128G | Biwin | uMCP (UFS 2.2 + LPDDR4X) | 128 | 8 | FBGA-254 | Verified
+BW2A2MZC02-256G | Biwin | uMCP (UFS 2.2 + LPDDR4X) | 256 | 8 | FBGA-254 | Verified
+BW2A2MZCNY-512G | Biwin | uMCP (UFS 2.2 + LPDDR4X) | 512 | 8 | FBGA-254 | Verified
+BWCD24NL-04G | Biwin | ePoP (eMMC 5.1 + LPDDR3) | 4 | 0.5 | FBGA-136 | Verified
+BWCD28NL-08G | Biwin | ePoP (eMMC 5.1 + LPDDR3) | 8 | 1 | FBGA-136 | Verified
+BWCD28NP-32G | Biwin | ePoP (eMMC 5.1 + LPDDR3) | 32 | 1 | FBGA-136 | Verified
+BWCK1EZH-32G-X | Biwin | ePoP (eMMC 5.1 + LPDDR4X) | 32 | 2 | FBGA-144 | Verified
+BWCL1EZC-32G-X | Biwin | ePoP (eMMC 5.1 + LPDDR4X) | 32 | 2 | FBGA-144 | Verified
+BWCK1EZC05-64G | Biwin | ePoP (eMMC 5.1 + LPDDR4X) | 64 | 2 | FBGA-144 | Verified
+BWCK1KZC02-64G | Biwin | ePoP (eMMC 5.1 + LPDDR4X) | 64 | 4 | FBGA-144 | Verified
+BWCSAEYA02-64G | Biwin | ePoP (eMMC 5.1 + LPDDR5X) | 64 | 2 | FBGA-201 | Verified
+BWCSAFEJ02-64G | Biwin | ePoP (eMMC 5.1 + LPDDR5X) | 64 | 3 | FBGA-201 | Verified
+BWCSAKYA02-64G | Biwin | ePoP (eMMC 5.1 + LPDDR5X) | 64 | 4 | FBGA-201 | Verified
+BWMZCX32H2A-64G-X | Biwin | LPDDR4/4X RAM | -- | 8 | FBGA-200 | Verified
+BWCGBX32N2A-64G-X | Biwin | LPDDR4/4X RAM | -- | 8 | FBGA-200 | Verified
+BWMEIX32H2A-48G-X | Biwin | LPDDR4/4X RAM | -- | 6 | FBGA-200 | Verified
+BWMZCX32H2A-32G-X | Biwin | LPDDR4/4X RAM | -- | 4 | FBGA-200 | Verified
+BWCGBX32N2A-32G-X | Biwin | LPDDR4/4X RAM | -- | 4 | FBGA-200 | Verified
+BWMEIX32H2A-24G-X | Biwin | LPDDR4/4X RAM | -- | 3 | FBGA-200 | Verified
+BWMZEX32H2A-16G-X | Biwin | LPDDR4/4X RAM | -- | 2 | FBGA-200 | Verified
+BWMZFX32H2A-16G-X | Biwin | LPDDR4/4X RAM | -- | 1 | FBGA-200 | Verified
+BWMZAX32H2A-16GI-X | Biwin | LPDDR4X RAM | -- | 2 | FBGA-200 | Verified
+BWMZCX32H2A-32GI-X | Biwin | LPDDR4X RAM | -- | 4 | FBGA-200 | Verified
+BWMEIX32H2A-48GI-X | Biwin | LPDDR4X RAM | -- | 6 | FBGA-200 | Verified
+BWMZCX32H2A-64GI-X | Biwin | LPDDR4X RAM | -- | 8 | FBGA-200 | Verified
+BWMYAX32P8A-32G | Biwin | LPDDR5/5X RAM | -- | 4 | FBGA-315 | Verified
+BWMYAX32P8A-64G | Biwin | LPDDR5/5X RAM | -- | 8 | FBGA-315 | Verified
+FMN4ST2TCF-25IF | Dosilicon | MCP (NAND + LPDDR2) | 0.5 | 0.25 | FBGA-162 | Verified
+FMN4ET2TCF-25IF | Dosilicon | MCP (NAND + LPDDR2) | 0.5 | 0.25 | FBGA-162 | Verified
+FMN4ST2SCF-25IF | Dosilicon | MCP (NAND + LPDDR2) | 0.5 | 0.25 | FBGA-162 | Verified
+FMN4ET2SCF-25IF | Dosilicon | MCP (NAND + LPDDR2) | 0.5 | 0.25 | FBGA-162 | Verified
+FMN4ST2TCF-25IH | Dosilicon | MCP (NAND + LPDDR2) | 0.5 | 0.25 | FBGA-162 | Verified
+FMN4ET2TCF-25IH | Dosilicon | MCP (NAND + LPDDR2) | 0.5 | 0.25 | FBGA-162 | Verified
+FMN4ST2SCF-25IH | Dosilicon | MCP (NAND + LPDDR2) | 0.5 | 0.25 | FBGA-162 | Verified
+FMN4ET2SCF-25IH | Dosilicon | MCP (NAND + LPDDR2) | 0.5 | 0.25 | FBGA-162 | Verified
+RS768M32LG5D2FDB-31BT | Rayson | LPDDR5 RAM | -- | 3 | FBGA-315 | Verified
+RS1536M32LG5D4FDB-31BT | Rayson | LPDDR5 RAM | -- | 6 | FBGA-315 | Verified
+RS1G32LO5D2FDB-31BT | Rayson | LPDDR5/5X RAM | -- | 4 | FBGA-315 | Verified
+RS1G64LP5D4FGD-23BT | Rayson | LPDDR5/5X RAM | -- | 8 | FBGA-496 | Verified
+RS2G64LP5D8FGD-23BT | Rayson | LPDDR5/5X RAM | -- | 16 | FBGA-496 | Verified
+RS3G32LG5D8FDB-31BT | Rayson | LPDDR5/5X RAM | -- | 12 | FBGA-315 | Verified
+ATL4X2G32M1D-46IT | Rayson | LPDDR4/4X RAM | -- | 2 | FBGA-200 | Verified
+ATL4X4G32M1D-46IT | Rayson | LPDDR4/4X RAM | -- | 4 | FBGA-200 | Verified
+RS256M32LZ4D2BNP-62BT | Rayson | LPDDR4/4X RAM | -- | 1 | FBGA-200 | Verified
+RS1G32LO4D2BDS-53BT | Rayson | LPDDR4/4X RAM | -- | 4 | FBGA-200 | Verified
+RS1536M32LB4D4BDT-53BT | Rayson | LPDDR4/4X RAM | -- | 6 | FBGA-200 | Verified
+RS512M32LO4D1BDS-53BT | Rayson | LPDDR4/4X RAM | -- | 2 | FBGA-200 | Verified
+RS512M32LX4D2BNR-53BT | Rayson | LPDDR4/4X RAM | -- | 2 | FBGA-200 | Verified
+RS2G32LV4D4BDT-46IT | Rayson | LPDDR4/4X RAM | -- | 8 | FBGA-200 | Verified
+RS4G32LR4D8BNR-46BT | Rayson | LPDDR4X RAM | -- | 16 | FBGA-200 | Verified
+FEMDME032G-D8A43 | FORESEE | eMMC 5.1 | 32 | -- | FBGA-153 | Verified
+FEMDME064G-D8H09 | FORESEE | eMMC 5.1 | 64 | -- | FBGA-153 | Verified
+FEMDMW128G-88A19 | FORESEE | eMMC 5.1 | 128 | -- | FBGA-153 | Verified
+FEMDRW004G-88A39 | FORESEE | eMMC 5.1 | 4 | -- | FBGA-153 | Verified
+FLXCE002G-61 | FORESEE | LPDDR4X RAM | -- | 2 | BGA-200 | Verified
+FLXCE004G-61 | FORESEE | LPDDR4X RAM | -- | 4 | BGA-200 | Verified
+FLXCE006G-61 | FORESEE | LPDDR4X RAM | -- | 6 | BGA-200 | Verified
+FLXCE0008-61 | FORESEE | LPDDR4X RAM | -- | 8 | BGA-200 | Verified
+FL4CE002G-61 | FORESEE | LPDDR4 RAM | -- | 2 | BGA-200 | Verified
+FL4CE004G-61 | FORESEE | LPDDR4 RAM | -- | 4 | BGA-200 | Verified
+F70ME0101F-RW | FORESEE | nMCP (NAND + LPDDR2) | 0.125 | 0.125 | FBGA-162 | Verified
+F70ME0101F-RWT | FORESEE | nMCP (NAND + LPDDR2) | 0.125 | 0.125 | FBGA-162 | Verified
+F70ME0201F-RWT | FORESEE | nMCP (NAND + LPDDR2) | 0.25 | 0.125 | FBGA-162 | Verified
+F70ME0202A-RWT | FORESEE | nMCP (NAND + LPDDR2) | 0.25 | 0.25 | FBGA-162 | Verified
+F70ME0402A-RWT | FORESEE | nMCP (NAND + LPDDR2) | 0.5 | 0.25 | FBGA-162 | Verified
+F70NH0406A-SWT | FORESEE | nMCP (NAND + LPDDR4/4x) | 0.5 | 0.75 | WFBGA-149 | Verified
+F70NH0406A-SAT | FORESEE | nMCP (NAND + LPDDR4/4x) | 0.5 | 0.75 | WFBGA-149 | Verified
+F70NH0408A-SWT | FORESEE | nMCP (NAND + LPDDR4/4x) | 0.5 | 1 | WFBGA-149 | Verified
+F70NH0408A-SAT | FORESEE | nMCP (NAND + LPDDR4/4x) | 0.5 | 1 | WFBGA-149 | Verified
+F70NH0806A-SWT | FORESEE | nMCP (NAND + LPDDR4/4x) | 1 | 0.75 | WFBGA-149 | Verified
+F70NH0806A-SAT | FORESEE | nMCP (NAND + LPDDR4/4x) | 1 | 0.75 | -- | Verified
+F70NH0808A-SWT | FORESEE | nMCP (NAND + LPDDR4/4x) | 1 | 1 | -- | Verified
+F70NH0808A-SAT | FORESEE | nMCP (NAND + LPDDR4/4x) | 1 | 1 | -- | Verified
+FAPEA3216-58C2930 | FORESEE | ePoP (eMMC 5.1 + LPDDR4x) | 32 | 2 | FBGA-144 | Verified
+FAPEA6416-A3N1130 | FORESEE | ePoP (eMMC 5.1 + LPDDR4x) | 64 | 2 | FBGA-144 | Verified
+RS1G32LX4D4BNR-53BT | Rayson | LPDDR4/4X RAM | -- | 4 | FBGA-200 | Verified
+UC260 | YMTC | UFS 2.2 | -- | -- | BGA-153 | Verified
+EC150 | YMTC | eMMC 5.1 | -- | -- | BGA-153 | Verified
+FMN1SD5SBB-50IA | Dosilicon | MCP (NAND + LPDDR) | 0.125 | 0.0625 | FBGA-130 | Verified
+FMN1ED5SBB-50IA | Dosilicon | MCP (NAND + LPDDR) | 0.125 | 0.0625 | FBGA-130 | Verified
+EMMC16G-W525 | Kingston | eMMC 5.1 | 16 | -- | FBGA-153 | Verified
+BWEFMA032GN2RE | Biwin | eMMC 5.1 | 32 | -- | FBGA-153 | Verified
+SFEM032GB1ED1TO-A-5E-111-STD | Swissbit | eMMC 5.1 | 32 | -- | FBGA-153 | Verified
+SFEM064GB1ED1TO-A-6F-111-STD | Swissbit | eMMC 5.1 | 64 | -- | FBGA-153 | Verified
+SFEM128GB1ED1TO-A-7G-111-STD | Swissbit | eMMC 5.1 | 128 | -- | FBGA-153 | Verified
+SFEM256GB1ED1TO-A-8H-111-STD | Swissbit | eMMC 5.1 | 256 | -- | FBGA-153 | Verified
+SFEM004GB2ED1TO-I-5E-111-STD | Swissbit | eMMC 5.1 | 4 | -- | FBGA-153 | Verified
+SFEM008GB2ED1TO-I-5E-111-STD | Swissbit | eMMC 5.1 | 8 | -- | FBGA-153 | Verified
+SFEM064GB2ED1TO-I-6F-111-STD | Swissbit | eMMC 5.1 | 64 | -- | FBGA-153 | Verified
+SFEM128GB2ED1TO-I-7G-111-STD | Swissbit | eMMC 5.1 | 128 | -- | FBGA-153 | Verified
+SFEM064GB2ED1TB-I-CE-111-STD | Swissbit | eMMC 5.1 | 64 | -- | FBGA-153 | Verified
+SFEM128GB2ED1TB-I-EF-111-STD | Swissbit | eMMC 5.1 | 128 | -- | FBGA-153 | Verified
+SFEM256GB2ED1TB-I-VG-111-STD | Swissbit | eMMC 5.1 | 256 | -- | FBGA-153 | Verified
+SFEM256GB2ED1TB-A-VG-121-STD | Swissbit | eMMC 5.1 | 256 | -- | FBGA-153 | Verified
+FM8G00EMCV3RBF3 | ATP Electronics | eMMC 5.1 | 8 | -- | FBGA-153 | Verified
+FM16G0EMCV3RBF3 | ATP Electronics | eMMC 5.1 | 16 | -- | FBGA-153 | Verified
+FM16G0EMCV3RBFC | ATP Electronics | eMMC 5.1 | 16 | -- | FBGA-153 | Verified
+FM16G0EMCV3RBFI | ATP Electronics | eMMC 5.1 | 16 | -- | FBGA-153 | Verified
+IS22ES04G-JQLA1 | ISSI | eMMC 5.0 | 4 | -- | FBGA-100 | Verified
+IS22ES04G-JCLA1 | ISSI | eMMC 5.0 | 4 | -- | FBGA-153 | Verified
+IS21ES08G-JQLI | ISSI | eMMC 5.0 | 8 | -- | FBGA-100 | Verified
+IS22ES08G-JQLA1 | ISSI | eMMC 5.0 | 8 | -- | FBGA-100 | Verified
+IS22ES08G-JCLA1 | ISSI | eMMC 5.0 | 8 | -- | FBGA-153 | Verified
+IS21ES16G-JQLI | ISSI | eMMC 5.0 | 16 | -- | FBGA-100 | Verified
+IS22ES16G-JQLA1 | ISSI | eMMC 5.0 | 16 | -- | FBGA-100 | Verified
+IS21ES16G-JCLI | ISSI | eMMC 5.0 | 16 | -- | FBGA-153 | Verified
+IS22ES16G-JCLA1 | ISSI | eMMC 5.0 | 16 | -- | FBGA-153 | Verified
+IS21ES32G-JQLI | ISSI | eMMC 5.0 | 32 | -- | FBGA-100 | Verified
+IS22ES32G-JQLA1 | ISSI | eMMC 5.0 | 32 | -- | FBGA-100 | Verified
+IS21ES32G-JCLI | ISSI | eMMC 5.0 | 32 | -- | FBGA-153 | Verified
+IS22ES32G-JCLA1 | ISSI | eMMC 5.0 | 32 | -- | FBGA-153 | Verified
+IS21ES64G-JQLI | ISSI | eMMC 5.0 | 64 | -- | FBGA-100 | Verified
+IS22ES64G-JQLA1 | ISSI | eMMC 5.0 | 64 | -- | FBGA-100 | Verified
+IS21ES64G-JCLI | ISSI | eMMC 5.0 | 64 | -- | FBGA-153 | Verified
+IS22ES64G-JCLA1 | ISSI | eMMC 5.0 | 64 | -- | FBGA-153 | Verified
+IS43LQ32256A-075BLI | ISSI | LPDDR4/LPDDR4X | -- | 1 | FBGA-200 | Verified
+IS46LQ32256A-075BLA1 | ISSI | LPDDR4/LPDDR4X | -- | 1 | FBGA-200 | Verified
+W948D6FBHX5I | Winbond | LPDDR | -- | 0.03125 | VFBGA-60 | Verified
+W948D2FBJX5E | Winbond | LPDDR | -- | 0.03125 | VFBGA-90 | Verified
+W949D6DBHX5E | Winbond | LPDDR | -- | 0.0625 | VFBGA-60 | Verified
+W949D2DBJX5E | Winbond | LPDDR | -- | 0.0625 | VFBGA-90 | Verified
+W94AD6KBHX5E | Winbond | LPDDR | -- | 0.125 | VFBGA-60 | Verified
+W94AD2KBJX5E | Winbond | LPDDR | -- | 0.125 | VFBGA-90 | Verified
+W978H6KBVX2E | Winbond | LPDDR2 | -- | 0.03125 | VFBGA-134 | Verified
+W978H2KBVX2E | Winbond | LPDDR2 | -- | 0.03125 | VFBGA-134 | Verified
+W979H6KBVX2E | Winbond | LPDDR2 | -- | 0.0625 | VFBGA-134 | Verified
+W979H2KBVX2E | Winbond | LPDDR2 | -- | 0.0625 | VFBGA-134 | Verified
+W97AH2KBVX2E | Winbond | LPDDR2 | -- | 0.125 | VFBGA-134 | Verified
+W97AH6KBVX2E | Winbond | LPDDR2 | -- | 0.125 | VFBGA-134 | Verified
+W97BH2MBVA1E | Winbond | LPDDR2 | -- | 0.25 | VFBGA-134 | Verified
+W97BH6MBVA1E | Winbond | LPDDR2 | -- | 0.25 | VFBGA-134 | Verified
+W639H6RBVABI | Winbond | LPDDR3 | -- | 0.0625 | VFBGA-178 | Verified
+W639H6RBVACI | Winbond | LPDDR3 | -- | 0.0625 | VFBGA-178 | Verified
+W66AP6NBHAFI | Winbond | LPDDR4 | -- | 0.125 | VFBGA-100 | Verified
+W66AP6NBHAGI | Winbond | LPDDR4 | -- | 0.125 | VFBGA-100 | Verified
+W66AP6NBQAFI | Winbond | LPDDR4 | -- | 0.125 | TFBGA-200 | Verified
+W66AQ6NBHAFI | Winbond | LPDDR4X | -- | 0.125 | VFBGA-100 | Verified
+W66AQ6NBQAFI | Winbond | LPDDR4X | -- | 0.125 | TFBGA-200 | Verified
+NT6AN512M16AV-J2I | Nanya | LPDDR4 | -- | 1 | FBGA-200 | Verified
+NT6AN512T32AV-J1I | Nanya | LPDDR4 | -- | 2 | FBGA-200 | Verified
+NT6AN512T32AV-J2I | Nanya | LPDDR4 | -- | 2 | FBGA-200 | Verified
+NT6AN1024F32AV-J2I | Nanya | LPDDR4 | -- | 4 | FBGA-200 | Verified
+NT6DM32M16BD-T1 | Nanya | LPDDR | -- | 0.0625 | FBGA-60 | Verified
+NT6DM32M16BD-T3 | Nanya | LPDDR | -- | 0.0625 | FBGA-60 | Verified
+NT6DM16M32BC-T1 | Nanya | LPDDR | -- | 0.0625 | FBGA-90 | Verified
+NT6DM16M32BC-T3 | Nanya | LPDDR | -- | 0.0625 | FBGA-90 | Verified
+AE1FJ04GAK-000MDB | ADATA | eMMC | 4 | -- | -- | Verified
+AE1FH08GAK-000MDA | ADATA | eMMC | 8 | -- | -- | Verified
+AE1FM16GAK-000WAC | ADATA | eMMC | 16 | -- | -- | Verified
+AE1FM32GBK-000WAC | ADATA | eMMC | 32 | -- | -- | Verified
+AE1FM64GCK-000WBC | ADATA | eMMC | 64 | -- | -- | Verified
+AE1HQ64GCK-000WBB | ADATA | eMMC | 64 | -- | -- | Verified
+AEM564TDAS-9FMR | ADATA | eMMC 5.1 | 64 | -- | FBGA-153 | Verified
+AEM516PDAS-9FMR | ADATA | eMMC 5.1 | 16 | -- | -- | Verified
+AEM564TDAS-7LMR | ADATA | eMMC 5.1 | 64 | -- | -- | Verified
+TS8GEMC310M | Transcend | eMMC 5.1 | 8 | -- | BGA-153 | Verified
+AD351216B-AB | APMemory | LPDDR3 | -- | 0.0625 | FBGA-134 | Verified
+AD351232B-AB | APMemory | LPDDR3 | -- | 0.0625 | FBGA-134 | Verified
+M54D5123216A-1.8BKG | ESMT | LPDDR2 | -- | 0.0625 | BGA-134 | Verified
+M54D5123216A-2.5BKG | ESMT | LPDDR2 | -- | 0.0625 | BGA-134 | Verified
+M54D1G1664A-1.8BKG2G | ESMT | LPDDR2 | -- | 0.125 | BGA-134 | Verified
+M54D1G1664A-2.5BKG2G | ESMT | LPDDR2 | -- | 0.125 | BGA-134 | Verified
+M54D2G16128A-1.8BKG | ESMT | LPDDR2 | -- | 0.25 | BGA-134 | Verified
+M54D2G16128A-2.5BKG | ESMT | LPDDR2 | -- | 0.25 | BGA-134 | Verified
+M54D2G16128A-3BKG | ESMT | LPDDR2 | -- | 0.25 | BGA-134 | Verified
+AS4C128M16MD4 | Alliance Memory | LPDDR4 | -- | 0.25 | FBGA-200 | Verified
+AS4C64M32MD4 | Alliance Memory | LPDDR4 | -- | 0.25 | FBGA-200 | Verified
+AS4C256M16MD4 | Alliance Memory | LPDDR4 | -- | 0.5 | FBGA-200 | Verified
+AS4C128M32MD4 | Alliance Memory | LPDDR4 | -- | 0.5 | FBGA-200 | Verified
+AS4C256M32MD4 | Alliance Memory | LPDDR4 | -- | 1 | FBGA-200 | Verified
+AS4C128M16MD4V | Alliance Memory | LPDDR4X | -- | 0.25 | FBGA-200 | Verified
+AS4C256M16MD4V | Alliance Memory | LPDDR4X | -- | 0.5 | FBGA-200 | Verified
+AS4C256M32MD4V | Alliance Memory | LPDDR4X | -- | 1 | FBGA-200 | Verified
+AS4C512M16MD4V | Alliance Memory | LPDDR4X | -- | 1 | FBGA-200 | Verified
+AS4C1G16MD4V | Alliance Memory | LPDDR4X | -- | 2 | FBGA-200 | Verified
+AS4C512M32MD4V | Alliance Memory | LPDDR4X | -- | 2 | FBGA-200 | Verified
+AS4C1G32MD4V | Alliance Memory | LPDDR4X | -- | 4 | FBGA-200 | Verified
+AS4C256M32MD4V-062BAN | Alliance Memory | LPDDR4X | -- | 1 | FBGA-200 | Verified
+AS4C512M16MD4VA-046BIN | Alliance Memory | LPDDR4X | -- | 1 | FBGA-200 | Verified
+AS4C1G16MD4VA-046BIN | Alliance Memory | LPDDR4X | -- | 2 | FBGA-200 | Verified
+AS4C128M16MD2A-25BIN | Alliance Memory | LPDDR2 | -- | 0.25 | FBGA-134 | Verified
+AS4C64M32MD2A-25BIN | Alliance Memory | LPDDR2 | -- | 0.25 | FBGA-134 | Verified
+AS4C128M32MD2A-18BIN | Alliance Memory | LPDDR2 | -- | 0.5 | FBGA-134 | Verified
+AS4C128M32MD2A-25BIN | Alliance Memory | LPDDR2 | -- | 0.5 | FBGA-134 | Verified
+AS4C64M16MD2A-25BIN | Alliance Memory | LPDDR2 | -- | 0.125 | FBGA-134 | Verified
+AS4C32M32MD2A-25BIN | Alliance Memory | LPDDR2 | -- | 0.125 | FBGA-134 | Verified
+AS4C8M32MD2A-25BPCN | Alliance Memory | LPDDR2 | -- | 0.03125 | FBGA-168 | Verified
+AS4C64M32MD1A-5BIN | Alliance Memory | LPDDR | -- | 0.25 | FBGA-90 | Verified
+AS4C32M16MD1A-5BCN | Alliance Memory | LPDDR | -- | 0.0625 | FBGA-60 | Verified
+SFEM032GB2ED1TO-A-5E-111-STD | Swissbit | eMMC 5.1 | 32 | -- | FBGA-153 | Verified
+SFEM064GB2ED1TO-A-6F-111-STD | Swissbit | eMMC 5.1 | 64 | -- | FBGA-153 | Verified
+SFEM128GB2ED1TO-A-7G-111-STD | Swissbit | eMMC 5.1 | 128 | -- | FBGA-153 | Verified
+SFEM064GB2ED1TB-A-CE-111-STD | Swissbit | eMMC 5.1 | 64 | -- | FBGA-153 | Verified
+SFEM128GB2ED1TB-A-EF-111-STD | Swissbit | eMMC 5.1 | 128 | -- | FBGA-153 | Verified
+SFEM256GB2ED1TB-A-VG-111-STD | Swissbit | eMMC 5.1 | 256 | -- | FBGA-153 | Verified
+SFEM064GB2ED1TB-A-CE-121-STD | Swissbit | eMMC 5.1 | 64 | -- | FBGA-153 | Verified
+SFEM128GB2ED1TB-I-EF-121-STD | Swissbit | eMMC 5.1 | 128 | -- | FBGA-153 | Verified
+SFEM128GB2ED1TB-A-EF-121-STD | Swissbit | eMMC 5.1 | 128 | -- | FBGA-153 | Verified
+SFEM256GB2ED1TB-I-VG-121-STD | Swissbit | eMMC 5.1 | 256 | -- | FBGA-153 | Verified
+W947D6HBHX5E | Winbond | LPDDR | -- | 0.015625 | VFBGA-60 | Verified
+W947D2HBJX5E | Winbond | LPDDR | -- | 0.015625 | VFBGA-90 | Verified
+W948D6KBHX5E | Winbond | LPDDR | -- | 0.03125 | VFBGA-60 | Verified
+W948V6KBHX5E | Winbond | LPDDR | -- | 0.03125 | VFBGA-60 | Verified
+W949D6DBHX5I | Winbond | LPDDR | -- | 0.0625 | VFBGA-60 | Verified
+W949D2DBJX5I | Winbond | LPDDR | -- | 0.0625 | VFBGA-90 | Verified
+W949D6DBHA5K | Winbond | LPDDR | -- | 0.0625 | VFBGA-60 | Verified
+W949D2DBJA5K | Winbond | LPDDR | -- | 0.0625 | VFBGA-90 | Verified
+W94AD6KBHX6E | Winbond | LPDDR | -- | 0.125 | VFBGA-60 | Verified
+W94AD2KBJX6E | Winbond | LPDDR | -- | 0.125 | VFBGA-90 | Verified
+W94AD6KBHX5I | Winbond | LPDDR | -- | 0.125 | VFBGA-60 | Verified
+W94AD2KBJX5I | Winbond | LPDDR | -- | 0.125 | VFBGA-90 | Verified
+W94AD6KBHA5K | Winbond | LPDDR | -- | 0.125 | VFBGA-60 | Verified
+W94AD2KBJA5K | Winbond | LPDDR | -- | 0.125 | VFBGA-90 | Verified
+W978H6KBVX1E | Winbond | LPDDR2 | -- | 0.03125 | VFBGA-134 | Verified
+W978H2KBVX1E | Winbond | LPDDR2 | -- | 0.03125 | VFBGA-134 | Verified
+W979H6KBVX1E | Winbond | LPDDR2 | -- | 0.0625 | VFBGA-134 | Verified
+W979H2KBVX1E | Winbond | LPDDR2 | -- | 0.0625 | VFBGA-134 | Verified
+W979H6RBVX2I | Winbond | LPDDR2 | -- | 0.0625 | VFBGA-134 | Verified
+W979H6RBVX1I | Winbond | LPDDR2 | -- | 0.0625 | VFBGA-134 | Verified
+W97AH6NBVA1E | Winbond | LPDDR2 | -- | 0.125 | VFBGA-134 | Verified
+W97AH6NBVA2E | Winbond | LPDDR2 | -- | 0.125 | VFBGA-134 | Verified
+W97AH2NBVA1E | Winbond | LPDDR2 | -- | 0.125 | VFBGA-134 | Verified
+W97AH2NBVA2E | Winbond | LPDDR2 | -- | 0.125 | VFBGA-134 | Verified
+W97BH2MBVA2E | Winbond | LPDDR2 | -- | 0.25 | VFBGA-134 | Verified
+W97BH6MBVA2E | Winbond | LPDDR2 | -- | 0.25 | VFBGA-134 | Verified
+W639H6RBVADI | Winbond | LPDDR3 | -- | 0.0625 | VFBGA-178 | Verified
+W66AP6NBQAGI | Winbond | LPDDR4 | -- | 0.125 | TFBGA-200 | Verified
+W66AP6NBUAFI | Winbond | LPDDR4 | -- | 0.125 | WFBGA-200 | Verified
+W66AP6NBUAGI | Winbond | LPDDR4 | -- | 0.125 | WFBGA-200 | Verified
+W66AQ6NBHAGI | Winbond | LPDDR4X | -- | 0.125 | VFBGA-100 | Verified
+W66AQ6NBQAGI | Winbond | LPDDR4X | -- | 0.125 | TFBGA-200 | Verified
+NT6DM32M16BD-T1I | Nanya | LPDDR | -- | 0.0625 | FBGA-60 | Verified
+NT6DM32M16BD-T3I | Nanya | LPDDR | -- | 0.0625 | FBGA-60 | Verified
+NT6DM16M32BC-T1I | Nanya | LPDDR | -- | 0.0625 | FBGA-90 | Verified
+NT6DM16M32BC-T3I | Nanya | LPDDR | -- | 0.0625 | FBGA-90 | Verified
+AS4C512M16MD4V-053BIN | Alliance Memory | LPDDR4X | -- | 1 | FBGA-200 | Verified
+AS4C512M32MD4V-053BIN | Alliance Memory | LPDDR4X | -- | 2 | FBGA-200 | Verified
